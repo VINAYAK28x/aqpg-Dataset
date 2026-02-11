@@ -1,0 +1,133 @@
+{"idx":801,"topic_id":"DS_T42","topic_text":"Quicksort worst-case analysis","chunk_id":"DS_C115","chunk_text":"Quicksort worst-case time complexity is O(n^2), occurring when partitions are highly unbalanced.","label":1}
+{"idx":802,"topic_id":"DS_T42","topic_text":"Quicksort worst-case analysis","chunk_id":"DS_C116","chunk_text":"Mergesort guarantees O(n log n) time.","label":0}
+{"idx":803,"topic_id":"DS_T42","topic_text":"Quicksort worst-case analysis","chunk_id":"DS_C117","chunk_text":"Heapsort uses a binary heap.","label":0}
+
+{"idx":804,"topic_id":"DS_T43","topic_text":"Counting sort characteristics","chunk_id":"DS_C118","chunk_text":"Counting sort runs in linear time when the range of keys is small and is not comparison-based.","label":1}
+{"idx":805,"topic_id":"DS_T43","topic_text":"Counting sort characteristics","chunk_id":"DS_C119","chunk_text":"Radix sort processes digits.","label":0}
+{"idx":806,"topic_id":"DS_T43","topic_text":"Counting sort characteristics","chunk_id":"DS_C120","chunk_text":"Bucket sort distributes elements.","label":0}
+
+{"idx":807,"topic_id":"OS_T30","topic_text":"Process creation and termination","chunk_id":"OS_C88","chunk_text":"Process creation involves allocating resources and initializing PCB, while termination releases resources.","label":1}
+{"idx":808,"topic_id":"OS_T30","topic_text":"Process creation and termination","chunk_id":"OS_C89","chunk_text":"Thread creation shares address space.","label":0}
+{"idx":809,"topic_id":"OS_T30","topic_text":"Process creation and termination","chunk_id":"OS_C90","chunk_text":"Scheduling selects processes.","label":0}
+
+{"idx":810,"topic_id":"OS_T31","topic_text":"Zombie and orphan processes","chunk_id":"OS_C91","chunk_text":"Zombie processes have completed execution but still have an entry in the process table, while orphan processes lose their parent.","label":1}
+{"idx":811,"topic_id":"OS_T31","topic_text":"Zombie and orphan processes","chunk_id":"OS_C92","chunk_text":"Deadlock involves circular wait.","label":0}
+{"idx":812,"topic_id":"OS_T31","topic_text":"Zombie and orphan processes","chunk_id":"OS_C93","chunk_text":"Starvation delays execution.","label":0}
+
+{"idx":813,"topic_id":"DBMS_T30","topic_text":"Relational algebra vs SQL","chunk_id":"DB_C88","chunk_text":"Relational algebra is procedural while SQL is declarative for querying relational databases.","label":1}
+{"idx":814,"topic_id":"DBMS_T30","topic_text":"Relational algebra vs SQL","chunk_id":"DB_C89","chunk_text":"Relational calculus is non-procedural.","label":0}
+{"idx":815,"topic_id":"DBMS_T30","topic_text":"Relational algebra vs SQL","chunk_id":"DB_C90","chunk_text":"Normalization removes redundancy.","label":0}
+
+{"idx":816,"topic_id":"DBMS_T31","topic_text":"Write-ahead logging principle","chunk_id":"DB_C91","chunk_text":"Write-ahead logging ensures log records are written to stable storage before database updates are applied.","label":1}
+{"idx":817,"topic_id":"DBMS_T31","topic_text":"Write-ahead logging principle","chunk_id":"DB_C92","chunk_text":"Checkpoints reduce recovery time.","label":0}
+{"idx":818,"topic_id":"DBMS_T31","topic_text":"Write-ahead logging principle","chunk_id":"DB_C93","chunk_text":"Indexes improve performance.","label":0}
+
+{"idx":819,"topic_id":"CN_T30","topic_text":"Stop-and-wait protocol","chunk_id":"CN_C88","chunk_text":"Stop-and-wait protocol sends one frame at a time and waits for acknowledgment before sending the next.","label":1}
+{"idx":820,"topic_id":"CN_T30","topic_text":"Stop-and-wait protocol","chunk_id":"CN_C89","chunk_text":"Sliding window improves throughput.","label":0}
+{"idx":821,"topic_id":"CN_T30","topic_text":"Stop-and-wait protocol","chunk_id":"CN_C90","chunk_text":"Piggybacking carries ACKs.","label":0}
+
+{"idx":822,"topic_id":"CN_T31","topic_text":"Selective repeat ARQ","chunk_id":"CN_C91","chunk_text":"Selective repeat ARQ retransmits only lost or corrupted frames, improving efficiency.","label":1}
+{"idx":823,"topic_id":"CN_T31","topic_text":"Selective repeat ARQ","chunk_id":"CN_C92","chunk_text":"Go-back-N retransmits multiple frames.","label":0}
+{"idx":824,"topic_id":"CN_T31","topic_text":"Selective repeat ARQ","chunk_id":"CN_C93","chunk_text":"Error detection identifies corruption.","label":0}
+
+{"idx":825,"topic_id":"CO_T21","topic_text":"Hardwired vs microprogrammed control","chunk_id":"CO_C59","chunk_text":"Hardwired control uses fixed logic circuits, while microprogrammed control uses control memory for flexibility.","label":1}
+{"idx":826,"topic_id":"CO_T21","topic_text":"Hardwired vs microprogrammed control","chunk_id":"CO_C60","chunk_text":"ALU performs arithmetic.","label":0}
+{"idx":827,"topic_id":"CO_T21","topic_text":"Hardwired vs microprogrammed control","chunk_id":"CO_C61","chunk_text":"ISA defines instructions.","label":0}
+
+{"idx":828,"topic_id":"CO_T22","topic_text":"Cache mapping techniques","chunk_id":"CO_C62","chunk_text":"Cache mapping techniques include direct, associative and set-associative mapping.","label":1}
+{"idx":829,"topic_id":"CO_T22","topic_text":"Cache mapping techniques","chunk_id":"CO_C63","chunk_text":"Cache replacement selects victims.","label":0}
+{"idx":830,"topic_id":"CO_T22","topic_text":"Cache mapping techniques","chunk_id":"CO_C64","chunk_text":"Main memory stores programs.","label":0}
+
+{"idx":831,"topic_id":"SE_T29","topic_text":"Software configuration items","chunk_id":"SE_C85","chunk_text":"Software configuration items include code, documents and data that are controlled and versioned.","label":1}
+{"idx":832,"topic_id":"SE_T29","topic_text":"Software configuration items","chunk_id":"SE_C86","chunk_text":"Change management tracks modifications.","label":0}
+{"idx":833,"topic_id":"SE_T29","topic_text":"Software configuration items","chunk_id":"SE_C87","chunk_text":"Testing verifies behavior.","label":0}
+
+{"idx":834,"topic_id":"SE_T30","topic_text":"Cleanroom software engineering","chunk_id":"SE_C88","chunk_text":"Cleanroom software engineering emphasizes defect prevention through formal methods and statistical testing.","label":1}
+{"idx":835,"topic_id":"SE_T30","topic_text":"Cleanroom software engineering","chunk_id":"SE_C89","chunk_text":"Agile promotes iterative delivery.","label":0}
+{"idx":836,"topic_id":"SE_T30","topic_text":"Cleanroom software engineering","chunk_id":"SE_C90","chunk_text":"Waterfall follows sequential phases.","label":0}
+
+{"idx":837,"topic_id":"AI_T19","topic_text":"Problem reduction approach","chunk_id":"AI_C54","chunk_text":"Problem reduction decomposes a problem into smaller subproblems organized as an AND-OR graph.","label":1}
+{"idx":838,"topic_id":"AI_T19","topic_text":"Problem reduction approach","chunk_id":"AI_C55","chunk_text":"State space search explores paths.","label":0}
+{"idx":839,"topic_id":"AI_T19","topic_text":"Problem reduction approach","chunk_id":"AI_C56","chunk_text":"Planning sequences actions.","label":0}
+
+{"idx":840,"topic_id":"ML_T18","topic_text":"Naive Bayes classifier assumptions","chunk_id":"ML_C51","chunk_text":"Naive Bayes assumes conditional independence among features given the class label.","label":1}
+{"idx":841,"topic_id":"ML_T18","topic_text":"Naive Bayes classifier assumptions","chunk_id":"ML_C52","chunk_text":"Decision trees split on attributes.","label":0}
+{"idx":842,"topic_id":"ML_T18","topic_text":"Naive Bayes classifier assumptions","chunk_id":"ML_C53","chunk_text":"SVM maximizes margin.","label":0}
+
+{"idx":843,"topic_id":"CD_T10","topic_text":"Compiler error handling","chunk_id":"CD_C28","chunk_text":"Compiler error handling detects, reports and recovers from lexical, syntax and semantic errors.","label":1}
+{"idx":844,"topic_id":"CD_T10","topic_text":"Compiler error handling","chunk_id":"CD_C29","chunk_text":"Optimization improves code.","label":0}
+{"idx":845,"topic_id":"CD_T10","topic_text":"Compiler error handling","chunk_id":"CD_C30","chunk_text":"Code generation emits target code.","label":0}
+
+{"idx":846,"topic_id":"TOC_T9","topic_text":"Closure properties of regular languages","chunk_id":"TOC_C24","chunk_text":"Regular languages are closed under union, intersection, complement and concatenation.","label":1}
+{"idx":847,"topic_id":"TOC_T9","topic_text":"Closure properties of regular languages","chunk_id":"TOC_C25","chunk_text":"Context-free languages are not closed under intersection.","label":0}
+{"idx":848,"topic_id":"TOC_T9","topic_text":"Closure properties of regular languages","chunk_id":"TOC_C26","chunk_text":"Decidability studies algorithmic solvability.","label":0}
+
+{"idx":849,"topic_id":"TOC_T10","topic_text":"Pumping lemma for regular languages","chunk_id":"TOC_C27","chunk_text":"Pumping lemma is used to prove that a language is not regular.","label":1}
+{"idx":850,"topic_id":"TOC_T10","topic_text":"Pumping lemma for regular languages","chunk_id":"TOC_C28","chunk_text":"Myhill-Nerode theorem characterizes regular languages.","label":0}
+
+{"idx":851,"topic_id":"DS_T44","topic_text":"Radix sort working principle","chunk_id":"DS_C121","chunk_text":"Radix sort processes keys digit by digit using a stable intermediate sorting method such as counting sort.","label":1}
+{"idx":852,"topic_id":"DS_T44","topic_text":"Radix sort working principle","chunk_id":"DS_C122","chunk_text":"Heap sort uses a binary heap.","label":0}
+{"idx":853,"topic_id":"DS_T44","topic_text":"Radix sort working principle","chunk_id":"DS_C123","chunk_text":"Comparison sorts compare elements.","label":0}
+
+{"idx":854,"topic_id":"DS_T45","topic_text":"Lower bound and upper bound analysis","chunk_id":"DS_C124","chunk_text":"Lower and upper bounds describe the best-case and worst-case limits on algorithm time complexity.","label":1}
+{"idx":855,"topic_id":"DS_T45","topic_text":"Lower bound and upper bound analysis","chunk_id":"DS_C125","chunk_text":"Amortized analysis averages cost.","label":0}
+{"idx":856,"topic_id":"DS_T45","topic_text":"Lower bound and upper bound analysis","chunk_id":"DS_C126","chunk_text":"Asymptotic notation compares growth.","label":0}
+
+{"idx":857,"topic_id":"OS_T32","topic_text":"Critical section problem","chunk_id":"OS_C94","chunk_text":"The critical section problem ensures mutual exclusion, progress and bounded waiting in concurrent systems.","label":1}
+{"idx":858,"topic_id":"OS_T32","topic_text":"Critical section problem","chunk_id":"OS_C95","chunk_text":"Deadlock involves circular wait.","label":0}
+{"idx":859,"topic_id":"OS_T32","topic_text":"Critical section problem","chunk_id":"OS_C96","chunk_text":"Context switching saves state.","label":0}
+
+{"idx":860,"topic_id":"OS_T33","topic_text":"Semaphores and mutex locks","chunk_id":"OS_C97","chunk_text":"Semaphores and mutex locks are synchronization primitives used to control access to shared resources.","label":1}
+{"idx":861,"topic_id":"OS_T33","topic_text":"Semaphores and mutex locks","chunk_id":"OS_C98","chunk_text":"Monitors provide high-level synchronization.","label":0}
+{"idx":862,"topic_id":"OS_T33","topic_text":"Semaphores and mutex locks","chunk_id":"OS_C99","chunk_text":"Scheduling allocates CPU time.","label":0}
+
+{"idx":863,"topic_id":"DBMS_T32","topic_text":"Serializability theory","chunk_id":"DB_C94","chunk_text":"Serializability theory ensures that concurrent transaction schedules are equivalent to some serial execution.","label":1}
+{"idx":864,"topic_id":"DBMS_T32","topic_text":"Serializability theory","chunk_id":"DB_C95","chunk_text":"Isolation levels control visibility.","label":0}
+{"idx":865,"topic_id":"DBMS_T32","topic_text":"Serializability theory","chunk_id":"DB_C96","chunk_text":"Locking protocols enforce order.","label":0}
+
+{"idx":866,"topic_id":"DBMS_T33","topic_text":"Deferred vs immediate update","chunk_id":"DB_C97","chunk_text":"Deferred update applies database changes after commit, while immediate update applies changes before commit.","label":1}
+{"idx":867,"topic_id":"DBMS_T33","topic_text":"Deferred vs immediate update","chunk_id":"DB_C98","chunk_text":"Undo and redo support recovery.","label":0}
+{"idx":868,"topic_id":"DBMS_T33","topic_text":"Deferred vs immediate update","chunk_id":"DB_C99","chunk_text":"Checkpoints limit log scanning.","label":0}
+
+{"idx":869,"topic_id":"CN_T32","topic_text":"Sliding window flow control","chunk_id":"CN_C94","chunk_text":"Sliding window flow control allows multiple frames to be in transit before acknowledgments are received.","label":1}
+{"idx":870,"topic_id":"CN_T32","topic_text":"Sliding window flow control","chunk_id":"CN_C95","chunk_text":"Stop-and-wait sends one frame.","label":0}
+{"idx":871,"topic_id":"CN_T32","topic_text":"Sliding window flow control","chunk_id":"CN_C96","chunk_text":"Congestion control manages traffic.","label":0}
+
+{"idx":872,"topic_id":"CN_T33","topic_text":"Go-Back-N ARQ protocol","chunk_id":"CN_C97","chunk_text":"Go-Back-N ARQ retransmits a sequence of frames starting from the erroneous frame upon detection of loss.","label":1}
+{"idx":873,"topic_id":"CN_T33","topic_text":"Go-Back-N ARQ protocol","chunk_id":"CN_C98","chunk_text":"Selective repeat retransmits selectively.","label":0}
+{"idx":874,"topic_id":"CN_T33","topic_text":"Go-Back-N ARQ protocol","chunk_id":"CN_C99","chunk_text":"Error detection checks integrity.","label":0}
+
+{"idx":875,"topic_id":"CO_T23","topic_text":"Virtual memory organization","chunk_id":"CO_C65","chunk_text":"Virtual memory organization uses paging and address translation to provide large logical address spaces.","label":1}
+{"idx":876,"topic_id":"CO_T23","topic_text":"Virtual memory organization","chunk_id":"CO_C66","chunk_text":"Cache memory speeds access.","label":0}
+{"idx":877,"topic_id":"CO_T23","topic_text":"Virtual memory organization","chunk_id":"CO_C67","chunk_text":"Registers store operands.","label":0}
+
+{"idx":878,"topic_id":"CO_T24","topic_text":"Cache replacement policies","chunk_id":"CO_C68","chunk_text":"Cache replacement policies such as LRU, FIFO and Random select cache blocks to evict on a miss.","label":1}
+{"idx":879,"topic_id":"CO_T24","topic_text":"Cache replacement policies","chunk_id":"CO_C69","chunk_text":"Cache mapping defines placement.","label":0}
+{"idx":880,"topic_id":"CO_T24","topic_text":"Cache replacement policies","chunk_id":"CO_C70","chunk_text":"Main memory stores data.","label":0}
+
+{"idx":881,"topic_id":"SE_T31","topic_text":"Software reuse strategies","chunk_id":"SE_C91","chunk_text":"Software reuse strategies involve using existing components, frameworks and libraries to reduce development effort.","label":1}
+{"idx":882,"topic_id":"SE_T31","topic_text":"Software reuse strategies","chunk_id":"SE_C92","chunk_text":"Component-based design structures systems.","label":0}
+{"idx":883,"topic_id":"SE_T31","topic_text":"Software reuse strategies","chunk_id":"SE_C93","chunk_text":"Testing validates components.","label":0}
+
+{"idx":884,"topic_id":"SE_T32","topic_text":"DevOps principles","chunk_id":"SE_C94","chunk_text":"DevOps principles emphasize collaboration, automation and continuous integration and delivery.","label":1}
+{"idx":885,"topic_id":"SE_T32","topic_text":"DevOps principles","chunk_id":"SE_C95","chunk_text":"Agile focuses on iterations.","label":0}
+{"idx":886,"topic_id":"SE_T32","topic_text":"DevOps principles","chunk_id":"SE_C96","chunk_text":"Waterfall follows phases.","label":0}
+
+{"idx":887,"topic_id":"AI_T20","topic_text":"Expert systems architecture","chunk_id":"AI_C57","chunk_text":"Expert systems architecture consists of a knowledge base, inference engine and user interface.","label":1}
+{"idx":888,"topic_id":"AI_T20","topic_text":"Expert systems architecture","chunk_id":"AI_C58","chunk_text":"Learning systems adapt models.","label":0}
+{"idx":889,"topic_id":"AI_T20","topic_text":"Expert systems architecture","chunk_id":"AI_C59","chunk_text":"Search algorithms explore states.","label":0}
+
+{"idx":890,"topic_id":"ML_T19","topic_text":"K-means clustering algorithm","chunk_id":"ML_C54","chunk_text":"K-means clustering partitions data into k clusters by minimizing within-cluster variance.","label":1}
+{"idx":891,"topic_id":"ML_T19","topic_text":"K-means clustering algorithm","chunk_id":"ML_C55","chunk_text":"Hierarchical clustering builds trees.","label":0}
+{"idx":892,"topic_id":"ML_T19","topic_text":"K-means clustering algorithm","chunk_id":"ML_C56","chunk_text":"DBSCAN finds density clusters.","label":0}
+
+{"idx":893,"topic_id":"CD_T11","topic_text":"Compiler optimization phases","chunk_id":"CD_C31","chunk_text":"Compiler optimization phases perform machine-independent and machine-dependent optimizations to improve code efficiency.","label":1}
+{"idx":894,"topic_id":"CD_T11","topic_text":"Compiler optimization phases","chunk_id":"CD_C32","chunk_text":"Parsing checks grammar.","label":0}
+{"idx":895,"topic_id":"CD_T11","topic_text":"Compiler optimization phases","chunk_id":"CD_C33","chunk_text":"Lexical analysis tokenizes input.","label":0}
+
+{"idx":896,"topic_id":"TOC_T11","topic_text":"Recursively enumerable languages","chunk_id":"TOC_C29","chunk_text":"Recursively enumerable languages are accepted by Turing machines that may not halt on all inputs.","label":1}
+{"idx":897,"topic_id":"TOC_T11","topic_text":"Recursively enumerable languages","chunk_id":"TOC_C30","chunk_text":"Recursive languages always halt.","label":0}
+{"idx":898,"topic_id":"TOC_T11","topic_text":"Recursively enumerable languages","chunk_id":"TOC_C31","chunk_text":"Regular languages are decidable.","label":0}
+
+{"idx":899,"topic_id":"TOC_T12","topic_text":"Halting problem","chunk_id":"TOC_C32","chunk_text":"The halting problem determines whether a program will terminate on a given input and is undecidable.","label":1}
+{"idx":900,"topic_id":"TOC_T12","topic_text":"Halting problem","chunk_id":"TOC_C33","chunk_text":"Rice’s theorem generalizes undecidability.","label":0}

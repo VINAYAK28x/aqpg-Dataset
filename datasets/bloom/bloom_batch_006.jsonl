@@ -1,0 +1,119 @@
+{"idx":501,"question":"Define hash table.","label":"Remember"}
+{"idx":502,"question":"What is a thread in operating systems?","label":"Remember"}
+{"idx":503,"question":"Define ACID properties.","label":"Remember"}
+{"idx":504,"question":"What is a routing protocol?","label":"Remember"}
+{"idx":505,"question":"Define addressing mode.","label":"Remember"}
+
+{"idx":506,"question":"Explain why chaining is used in hash tables.","label":"Understand"}
+{"idx":507,"question":"Explain how multithreading improves CPU utilization.","label":"Understand"}
+{"idx":508,"question":"Explain the role of checkpoints in database recovery.","label":"Understand"}
+{"idx":509,"question":"Explain how link-state routing builds routing tables.","label":"Understand"}
+{"idx":510,"question":"Explain the difference between RISC and CISC architectures.","label":"Understand"}
+
+{"idx":511,"question":"Apply linear probing to resolve collisions in the given hash table.","label":"Apply"}
+{"idx":512,"question":"Apply priority scheduling to determine CPU allocation.","label":"Apply"}
+{"idx":513,"question":"Apply two-phase commit protocol in a distributed transaction scenario.","label":"Apply"}
+{"idx":514,"question":"Apply distance vector routing to update routing information.","label":"Apply"}
+{"idx":515,"question":"Apply code optimization techniques to remove redundant expressions.","label":"Apply"}
+
+{"idx":516,"question":"Analyze the performance of open addressing versus chaining.","label":"Analyze"}
+{"idx":517,"question":"Analyze the causes of deadlock in multithreaded systems.","label":"Analyze"}
+{"idx":518,"question":"Analyze the impact of fragmentation in distributed databases.","label":"Analyze"}
+{"idx":519,"question":"Analyze the differences between TCP congestion control phases.","label":"Analyze"}
+{"idx":520,"question":"Analyze how pipeline hazards reduce CPU efficiency.","label":"Analyze"}
+
+{"idx":521,"question":"Evaluate the effectiveness of quadratic probing over linear probing.","label":"Evaluate"}
+{"idx":522,"question":"Evaluate the impact of virtual memory on system performance.","label":"Evaluate"}
+{"idx":523,"question":"Evaluate the trade-offs between replication and fragmentation in distributed databases.","label":"Evaluate"}
+{"idx":524,"question":"Evaluate the suitability of UDP for real-time streaming.","label":"Evaluate"}
+{"idx":525,"question":"Evaluate the benefits of cache replacement policies like LRU.","label":"Evaluate"}
+
+{"idx":526,"question":"Design a hash function for string keys.","label":"Create"}
+{"idx":527,"question":"Design a scheduling mechanism for real-time systems.","label":"Create"}
+{"idx":528,"question":"Design a distributed database schema ensuring transparency.","label":"Create"}
+{"idx":529,"question":"Design a congestion avoidance algorithm.","label":"Create"}
+{"idx":530,"question":"Design a pipeline architecture to minimize stalls.","label":"Create"}
+
+{"idx":531,"question":"Define NP-complete problem.","label":"Remember"}
+{"idx":532,"question":"What is deadlock detection?","label":"Remember"}
+{"idx":533,"question":"Define transaction isolation level.","label":"Remember"}
+{"idx":534,"question":"What is selective repeat ARQ?","label":"Remember"}
+{"idx":535,"question":"Define lexical analyzer.","label":"Remember"}
+
+{"idx":536,"question":"Explain why dynamic programming avoids recomputation.","label":"Understand"}
+{"idx":537,"question":"Explain how aging prevents starvation.","label":"Understand"}
+{"idx":538,"question":"Explain the difference between strict and basic timestamp ordering.","label":"Understand"}
+{"idx":539,"question":"Explain how congestion window growth works in TCP.","label":"Understand"}
+{"idx":540,"question":"Explain the role of symbol table in semantic analysis.","label":"Understand"}
+
+{"idx":541,"question":"Apply Dijkstra’s algorithm using adjacency list representation.","label":"Apply"}
+{"idx":542,"question":"Apply semaphore solution to prevent race condition.","label":"Apply"}
+{"idx":543,"question":"Apply BCNF decomposition to remove redundancy.","label":"Apply"}
+{"idx":544,"question":"Apply Hamming code to detect and correct a single-bit error.","label":"Apply"}
+{"idx":545,"question":"Apply recursive descent parsing for the given expression.","label":"Apply"}
+
+{"idx":546,"question":"Analyze the time complexity of dynamic programming for knapsack problem.","label":"Analyze"}
+{"idx":547,"question":"Analyze how page replacement policies affect thrashing.","label":"Analyze"}
+{"idx":548,"question":"Analyze the effect of indexing on large-scale transaction processing.","label":"Analyze"}
+{"idx":549,"question":"Analyze differences between connection-oriented and connectionless services.","label":"Analyze"}
+{"idx":550,"question":"Analyze why some languages are not context-free.","label":"Analyze"}
+
+{"idx":551,"question":"Evaluate the suitability of B-trees for indexing large databases.","label":"Evaluate"}
+{"idx":552,"question":"Evaluate the impact of multiprocessor systems on throughput.","label":"Evaluate"}
+{"idx":553,"question":"Evaluate the effectiveness of two-phase commit protocol.","label":"Evaluate"}
+{"idx":554,"question":"Evaluate the trade-offs between link-state and distance-vector routing.","label":"Evaluate"}
+{"idx":555,"question":"Evaluate the advantages of superscalar processors.","label":"Evaluate"}
+
+{"idx":556,"question":"Design an algorithm to implement LRU cache.","label":"Create"}
+{"idx":557,"question":"Design a synchronization mechanism for critical section using test-and-set.","label":"Create"}
+{"idx":558,"question":"Design a database schema for a student information system.","label":"Create"}
+{"idx":559,"question":"Design a reliable transport protocol with congestion control.","label":"Create"}
+{"idx":560,"question":"Design a deterministic pushdown automaton for the given language.","label":"Create"}
+
+{"idx":561,"question":"Define heap data structure.","label":"Remember"}
+{"idx":562,"question":"What is starvation?","label":"Remember"}
+{"idx":563,"question":"Define distributed transaction.","label":"Remember"}
+{"idx":564,"question":"What is congestion control?","label":"Remember"}
+{"idx":565,"question":"Define syntax-directed translation.","label":"Remember"}
+
+{"idx":566,"question":"Explain why B-trees are balanced search trees.","label":"Understand"}
+{"idx":567,"question":"Explain how priority inversion can be resolved.","label":"Understand"}
+{"idx":568,"question":"Explain the difference between replication and redundancy.","label":"Understand"}
+{"idx":569,"question":"Explain how ARP resolves IP addresses.","label":"Understand"}
+{"idx":570,"question":"Explain the working of instruction fetch-decode-execute cycle.","label":"Understand"}
+
+{"idx":571,"question":"Apply heapify operation on the given array.","label":"Apply"}
+{"idx":572,"question":"Apply deadlock detection algorithm using wait-for graph.","label":"Apply"}
+{"idx":573,"question":"Apply relational algebra to compute join results.","label":"Apply"}
+{"idx":574,"question":"Apply Go-Back-N protocol to recover lost frames.","label":"Apply"}
+{"idx":575,"question":"Apply data flow analysis for constant propagation.","label":"Apply"}
+
+{"idx":576,"question":"Analyze the efficiency of quicksort versus heap sort.","label":"Analyze"}
+{"idx":577,"question":"Analyze how virtual memory improves multiprogramming.","label":"Analyze"}
+{"idx":578,"question":"Analyze the performance impact of transaction isolation levels.","label":"Analyze"}
+{"idx":579,"question":"Analyze differences between IPv4 and IPv6 addressing.","label":"Analyze"}
+{"idx":580,"question":"Analyze why some context-free grammars are ambiguous.","label":"Analyze"}
+
+{"idx":581,"question":"Evaluate the effectiveness of dynamic programming in optimization problems.","label":"Evaluate"}
+{"idx":582,"question":"Evaluate the trade-offs of paging versus segmentation.","label":"Evaluate"}
+{"idx":583,"question":"Evaluate the impact of distributed databases on consistency.","label":"Evaluate"}
+{"idx":584,"question":"Evaluate the role of congestion avoidance in TCP.","label":"Evaluate"}
+{"idx":585,"question":"Evaluate the advantages of out-of-order execution.","label":"Evaluate"}
+
+{"idx":586,"question":"Design an algorithm to detect strongly connected components using Kosaraju’s method.","label":"Create"}
+{"idx":587,"question":"Design a starvation-free scheduling algorithm.","label":"Create"}
+{"idx":588,"question":"Design a recovery protocol using undo-redo logging.","label":"Create"}
+{"idx":589,"question":"Design a routing protocol for hierarchical networks.","label":"Create"}
+{"idx":590,"question":"Design a compiler optimization to eliminate dead code.","label":"Create"}
+
+{"idx":591,"question":"Define context-free grammar.","label":"Remember"}
+{"idx":592,"question":"What is deadlock avoidance?","label":"Remember"}
+{"idx":593,"question":"Define referential integrity.","label":"Remember"}
+{"idx":594,"question":"What is subnetting?","label":"Remember"}
+{"idx":595,"question":"Define code generation.","label":"Remember"}
+
+{"idx":596,"question":"Explain why hash tables provide average O(1) lookup.","label":"Understand"}
+{"idx":597,"question":"Explain how demand paging works.","label":"Understand"}
+{"idx":598,"question":"Explain the difference between 3NF and BCNF.","label":"Understand"}
+{"idx":599,"question":"Explain how TCP three-way handshake establishes connection.","label":"Understand"}
+{"idx":600,"question":"Explain why Turing machines are more powerful than finite automata.","label":"Understand"}

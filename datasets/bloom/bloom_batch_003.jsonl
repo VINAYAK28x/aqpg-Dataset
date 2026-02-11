@@ -1,0 +1,119 @@
+{"idx":201,"question":"Define stack and list two basic operations.","label":"Remember"}
+{"idx":202,"question":"What is a race condition?","label":"Remember"}
+{"idx":203,"question":"Define primary key and foreign key.","label":"Remember"}
+{"idx":204,"question":"What is packet loss in computer networks?","label":"Remember"}
+{"idx":205,"question":"Define pipelining in computer architecture.","label":"Remember"}
+
+{"idx":206,"question":"Explain why recursion can be implemented using a stack.","label":"Understand"}
+{"idx":207,"question":"Explain how round-robin scheduling improves response time.","label":"Understand"}
+{"idx":208,"question":"Explain the concept of lossless join decomposition.","label":"Understand"}
+{"idx":209,"question":"Explain the purpose of flow control in transport protocols.","label":"Understand"}
+{"idx":210,"question":"Explain why ambiguity in grammar is undesirable in compilers.","label":"Understand"}
+
+{"idx":211,"question":"Apply infix to postfix conversion using stack for the given expression.","label":"Apply"}
+{"idx":212,"question":"Apply priority scheduling to compute average waiting time for the given processes.","label":"Apply"}
+{"idx":213,"question":"Apply BCNF decomposition to the given relation.","label":"Apply"}
+{"idx":214,"question":"Apply Bellman–Ford algorithm to find shortest paths in the given graph.","label":"Apply"}
+{"idx":215,"question":"Apply shift-reduce parsing for the given grammar.","label":"Apply"}
+
+{"idx":216,"question":"Analyze the time and space complexity of binary search.","label":"Analyze"}
+{"idx":217,"question":"Analyze how deadlock can occur due to hold-and-wait condition.","label":"Analyze"}
+{"idx":218,"question":"Analyze the effect of partial dependency on database anomalies.","label":"Analyze"}
+{"idx":219,"question":"Analyze differences between virtual circuit and datagram networks.","label":"Analyze"}
+{"idx":220,"question":"Analyze why regular languages are insufficient to model nested constructs.","label":"Analyze"}
+
+{"idx":221,"question":"Evaluate the suitability of linked lists over arrays for dynamic data.","label":"Evaluate"}
+{"idx":222,"question":"Evaluate the effectiveness of deadlock detection over prevention.","label":"Evaluate"}
+{"idx":223,"question":"Evaluate the advantages of normalization up to BCNF.","label":"Evaluate"}
+{"idx":224,"question":"Evaluate UDP performance for multimedia streaming.","label":"Evaluate"}
+{"idx":225,"question":"Evaluate the impact of instruction pipelining on CPU throughput.","label":"Evaluate"}
+
+{"idx":226,"question":"Design an algorithm to reverse a linked list.","label":"Create"}
+{"idx":227,"question":"Design a solution using semaphores to solve producer–consumer problem.","label":"Create"}
+{"idx":228,"question":"Design an ER diagram for a library management system.","label":"Create"}
+{"idx":229,"question":"Design a simple stop-and-wait protocol for reliable data transfer.","label":"Create"}
+{"idx":230,"question":"Design a regular expression for identifiers in a programming language.","label":"Create"}
+
+{"idx":231,"question":"Define queue and mention its applications.","label":"Remember"}
+{"idx":232,"question":"What is context switching?","label":"Remember"}
+{"idx":233,"question":"Define transaction atomicity.","label":"Remember"}
+{"idx":234,"question":"What is throughput in networking?","label":"Remember"}
+{"idx":235,"question":"Define lexical analysis.","label":"Remember"}
+
+{"idx":236,"question":"Explain why heap sort is not a stable sorting algorithm.","label":"Understand"}
+{"idx":237,"question":"Explain how aging helps prevent starvation.","label":"Understand"}
+{"idx":238,"question":"Explain the difference between clustered and non-clustered indexes.","label":"Understand"}
+{"idx":239,"question":"Explain the working of sliding window flow control.","label":"Understand"}
+{"idx":240,"question":"Explain the role of intermediate code in compiler design.","label":"Understand"}
+
+{"idx":241,"question":"Apply breadth-first search to traverse the given graph.","label":"Apply"}
+{"idx":242,"question":"Apply deadlock detection using resource allocation graph.","label":"Apply"}
+{"idx":243,"question":"Apply SQL aggregation functions to the given table.","label":"Apply"}
+{"idx":244,"question":"Apply CRC computation for the given data and generator polynomial.","label":"Apply"}
+{"idx":245,"question":"Apply top-down parsing for the given grammar.","label":"Apply"}
+
+{"idx":246,"question":"Analyze the performance difference between stack and heap memory allocation.","label":"Analyze"}
+{"idx":247,"question":"Analyze how multilevel indexing improves query performance.","label":"Analyze"}
+{"idx":248,"question":"Analyze the impact of window size on network throughput.","label":"Analyze"}
+{"idx":249,"question":"Analyze why LR parsers are more powerful than LL parsers.","label":"Analyze"}
+{"idx":250,"question":"Analyze the limitations of greedy algorithms.","label":"Analyze"}
+
+{"idx":251,"question":"Evaluate the performance of binary search versus linear search.","label":"Evaluate"}
+{"idx":252,"question":"Evaluate the effectiveness of round-robin scheduling for time-sharing systems.","label":"Evaluate"}
+{"idx":253,"question":"Evaluate the trade-offs between normalization and denormalization.","label":"Evaluate"}
+{"idx":254,"question":"Evaluate the impact of packet switching on network reliability.","label":"Evaluate"}
+{"idx":255,"question":"Evaluate the suitability of context-free grammars for programming languages.","label":"Evaluate"}
+
+{"idx":256,"question":"Design an algorithm to detect cycles in an undirected graph.","label":"Create"}
+{"idx":257,"question":"Design a deadlock avoidance solution using Banker’s algorithm.","label":"Create"}
+{"idx":258,"question":"Design a relational schema for an e-commerce application.","label":"Create"}
+{"idx":259,"question":"Design a congestion control strategy for a wide-area network.","label":"Create"}
+{"idx":260,"question":"Design a deterministic finite automaton for the given regular language.","label":"Create"}
+
+{"idx":261,"question":"Define binary tree and its types.","label":"Remember"}
+{"idx":262,"question":"What is starvation in operating systems?","label":"Remember"}
+{"idx":263,"question":"Define multivalued dependency.","label":"Remember"}
+{"idx":264,"question":"What is jitter in networking?","label":"Remember"}
+{"idx":265,"question":"Define syntax analysis.","label":"Remember"}
+
+{"idx":266,"question":"Explain why quicksort is not a stable sorting algorithm.","label":"Understand"}
+{"idx":267,"question":"Explain how preemption affects process scheduling.","label":"Understand"}
+{"idx":268,"question":"Explain the difference between conflict serializability and view serializability.","label":"Understand"}
+{"idx":269,"question":"Explain the working of distance vector routing algorithm.","label":"Understand"}
+{"idx":270,"question":"Explain why pushdown automata are more powerful than finite automata.","label":"Understand"}
+
+{"idx":271,"question":"Apply Kruskal’s algorithm to find the minimum spanning tree.","label":"Apply"}
+{"idx":272,"question":"Apply semaphore operations to solve the readers–writers problem.","label":"Apply"}
+{"idx":273,"question":"Apply 2NF decomposition to the given relation.","label":"Apply"}
+{"idx":274,"question":"Apply Dijkstra’s algorithm to compute shortest path tree.","label":"Apply"}
+{"idx":275,"question":"Apply LR parsing technique for the given grammar.","label":"Apply"}
+
+{"idx":276,"question":"Analyze the time complexity of heap operations.","label":"Analyze"}
+{"idx":277,"question":"Analyze how deadlock prevention differs from deadlock avoidance.","label":"Analyze"}
+{"idx":278,"question":"Analyze the effects of transitive dependency in databases.","label":"Analyze"}
+{"idx":279,"question":"Analyze the causes of packet delay variation.","label":"Analyze"}
+{"idx":280,"question":"Analyze why some context-free languages are inherently ambiguous.","label":"Analyze"}
+
+{"idx":281,"question":"Evaluate the advantages of adjacency list over adjacency matrix.","label":"Evaluate"}
+{"idx":282,"question":"Evaluate the effectiveness of priority scheduling with aging.","label":"Evaluate"}
+{"idx":283,"question":"Evaluate the performance impact of indexing on large databases.","label":"Evaluate"}
+{"idx":284,"question":"Evaluate routing protocols used in large-scale networks.","label":"Evaluate"}
+{"idx":285,"question":"Evaluate the importance of syntax-directed translation in compilers.","label":"Evaluate"}
+
+{"idx":286,"question":"Design an algorithm to solve the knapsack problem using dynamic programming.","label":"Create"}
+{"idx":287,"question":"Design a synchronization solution for bounded buffer problem.","label":"Create"}
+{"idx":288,"question":"Design a database schema for a hospital management system.","label":"Create"}
+{"idx":289,"question":"Design a routing algorithm to handle link failures.","label":"Create"}
+{"idx":290,"question":"Design a pushdown automaton for the given context-free grammar.","label":"Create"}
+
+{"idx":291,"question":"Define NP-hard problem.","label":"Remember"}
+{"idx":292,"question":"What is paging in operating systems?","label":"Remember"}
+{"idx":293,"question":"Define join dependency.","label":"Remember"}
+{"idx":294,"question":"What is NAT in computer networks?","label":"Remember"}
+{"idx":295,"question":"Define code optimization.","label":"Remember"}
+
+{"idx":296,"question":"Explain how virtual memory improves system utilization.","label":"Understand"}
+{"idx":297,"question":"Explain the difference between static and dynamic scheduling.","label":"Understand"}
+{"idx":298,"question":"Explain how deadlock detection differs from deadlock recovery.","label":"Understand"}
+{"idx":299,"question":"Explain the difference between regular and context-free grammars.","label":"Understand"}
+{"idx":300,"question":"Explain why NP-hard problems are difficult to solve.","label":"Understand"}

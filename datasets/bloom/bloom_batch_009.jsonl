@@ -1,0 +1,119 @@
+{"idx":801,"question":"Define articulation point in a graph.","label":"Remember"}
+{"idx":802,"question":"What is mutual exclusion?","label":"Remember"}
+{"idx":803,"question":"Define distributed query processing.","label":"Remember"}
+{"idx":804,"question":"What is a port number in networking?","label":"Remember"}
+{"idx":805,"question":"Define instruction cycle.","label":"Remember"}
+
+{"idx":806,"question":"Explain why articulation points are critical in network reliability.","label":"Understand"}
+{"idx":807,"question":"Explain how test-and-set instruction ensures mutual exclusion.","label":"Understand"}
+{"idx":808,"question":"Explain the role of two-phase commit in distributed databases.","label":"Understand"}
+{"idx":809,"question":"Explain how TCP ensures congestion avoidance.","label":"Understand"}
+{"idx":810,"question":"Explain how cache coherence protocols maintain consistency.","label":"Understand"}
+
+{"idx":811,"question":"Apply Tarjan’s algorithm to find strongly connected components.","label":"Apply"}
+{"idx":812,"question":"Apply shortest job first scheduling to compute average waiting time.","label":"Apply"}
+{"idx":813,"question":"Apply relational algebra division operation on the given tables.","label":"Apply"}
+{"idx":814,"question":"Apply link-state routing to compute shortest path tree.","label":"Apply"}
+{"idx":815,"question":"Apply code generation for the given arithmetic expression.","label":"Apply"}
+
+{"idx":816,"question":"Analyze the complexity of Kosaraju’s algorithm.","label":"Analyze"}
+{"idx":817,"question":"Analyze how semaphore misuse can cause deadlock.","label":"Analyze"}
+{"idx":818,"question":"Analyze the performance impact of distributed joins.","label":"Analyze"}
+{"idx":819,"question":"Analyze the differences between HTTP and HTTPS.","label":"Analyze"}
+{"idx":820,"question":"Analyze how superscalar execution improves throughput.","label":"Analyze"}
+
+{"idx":821,"question":"Evaluate the efficiency of Bellman-Ford versus Dijkstra’s algorithm.","label":"Evaluate"}
+{"idx":822,"question":"Evaluate the suitability of multithreading in server applications.","label":"Evaluate"}
+{"idx":823,"question":"Evaluate the trade-offs between vertical and horizontal fragmentation.","label":"Evaluate"}
+{"idx":824,"question":"Evaluate the effectiveness of sliding window protocols.","label":"Evaluate"}
+{"idx":825,"question":"Evaluate the advantages of pipelined architecture over non-pipelined architecture.","label":"Evaluate"}
+
+{"idx":826,"question":"Design an algorithm to find bridges using DFS.","label":"Create"}
+{"idx":827,"question":"Design a synchronization mechanism to solve the dining philosophers problem without deadlock.","label":"Create"}
+{"idx":828,"question":"Design a distributed transaction protocol ensuring atomicity.","label":"Create"}
+{"idx":829,"question":"Design a congestion detection mechanism for transport layer.","label":"Create"}
+{"idx":830,"question":"Design an optimization pass to eliminate redundant loads.","label":"Create"}
+
+{"idx":831,"question":"Define spanning tree.","label":"Remember"}
+{"idx":832,"question":"What is starvation-free scheduling?","label":"Remember"}
+{"idx":833,"question":"Define strict schedule.","label":"Remember"}
+{"idx":834,"question":"What is ARP protocol?","label":"Remember"}
+{"idx":835,"question":"Define cache mapping technique.","label":"Remember"}
+
+{"idx":836,"question":"Explain why DFS can detect cycles in directed graphs.","label":"Understand"}
+{"idx":837,"question":"Explain how multilevel feedback queue prevents starvation.","label":"Understand"}
+{"idx":838,"question":"Explain the difference between centralized and distributed databases.","label":"Understand"}
+{"idx":839,"question":"Explain how sliding window improves throughput.","label":"Understand"}
+{"idx":840,"question":"Explain why data hazards reduce pipeline efficiency.","label":"Understand"}
+
+{"idx":841,"question":"Apply topological sorting on the given DAG.","label":"Apply"}
+{"idx":842,"question":"Apply deadlock avoidance strategy using resource allocation graph.","label":"Apply"}
+{"idx":843,"question":"Apply normalization up to 3NF for the given schema.","label":"Apply"}
+{"idx":844,"question":"Apply subnetting to calculate subnet mask and hosts.","label":"Apply"}
+{"idx":845,"question":"Apply common subexpression elimination on the given code.","label":"Apply"}
+
+{"idx":846,"question":"Analyze the time complexity of Prim’s algorithm using different data structures.","label":"Analyze"}
+{"idx":847,"question":"Analyze how internal fragmentation affects memory utilization.","label":"Analyze"}
+{"idx":848,"question":"Analyze the impact of concurrency control on database throughput.","label":"Analyze"}
+{"idx":849,"question":"Analyze differences between IPv4 and IPv6 header formats.","label":"Analyze"}
+{"idx":850,"question":"Analyze why certain languages are not decidable.","label":"Analyze"}
+
+{"idx":851,"question":"Evaluate the trade-offs between DFS and BFS for graph traversal.","label":"Evaluate"}
+{"idx":852,"question":"Evaluate the impact of time-sharing systems on response time.","label":"Evaluate"}
+{"idx":853,"question":"Evaluate the effectiveness of multiversion concurrency control.","label":"Evaluate"}
+{"idx":854,"question":"Evaluate the advantages of IPv6 over IPv4 in scalability.","label":"Evaluate"}
+{"idx":855,"question":"Evaluate the benefits of branch prediction techniques.","label":"Evaluate"}
+
+{"idx":856,"question":"Design an algorithm to detect negative cycles in a graph.","label":"Create"}
+{"idx":857,"question":"Design a deadlock prevention strategy eliminating circular wait.","label":"Create"}
+{"idx":858,"question":"Design a distributed database schema using vertical fragmentation.","label":"Create"}
+{"idx":859,"question":"Design a congestion avoidance mechanism for TCP-like protocol.","label":"Create"}
+{"idx":860,"question":"Design a compiler optimization pass for loop invariant code motion.","label":"Create"}
+
+{"idx":861,"question":"Define Euler path.","label":"Remember"}
+{"idx":862,"question":"What is deadlock prevention?","label":"Remember"}
+{"idx":863,"question":"Define schedule recoverability.","label":"Remember"}
+{"idx":864,"question":"What is DHCP protocol?","label":"Remember"}
+{"idx":865,"question":"Define structural hazard.","label":"Remember"}
+
+{"idx":866,"question":"Explain why BFS finds shortest path in unweighted graphs.","label":"Understand"}
+{"idx":867,"question":"Explain how deadlock avoidance differs from deadlock prevention.","label":"Understand"}
+{"idx":868,"question":"Explain the difference between strict and cascadeless schedules.","label":"Understand"}
+{"idx":869,"question":"Explain how congestion detection works in TCP.","label":"Understand"}
+{"idx":870,"question":"Explain how data forwarding reduces pipeline stalls.","label":"Understand"}
+
+{"idx":871,"question":"Apply Kruskal’s algorithm to compute MST.","label":"Apply"}
+{"idx":872,"question":"Apply preemptive priority scheduling for the given processes.","label":"Apply"}
+{"idx":873,"question":"Apply functional dependency closure to determine candidate keys.","label":"Apply"}
+{"idx":874,"question":"Apply sliding window protocol to compute throughput.","label":"Apply"}
+{"idx":875,"question":"Apply strength reduction optimization to the given loop.","label":"Apply"}
+
+{"idx":876,"question":"Analyze the complexity of BFS and DFS.","label":"Analyze"}
+{"idx":877,"question":"Analyze how page replacement strategies affect page fault rate.","label":"Analyze"}
+{"idx":878,"question":"Analyze the performance trade-offs between hash join and sort-merge join.","label":"Analyze"}
+{"idx":879,"question":"Analyze differences between HTTP/1.1 and HTTP/2.","label":"Analyze"}
+{"idx":880,"question":"Analyze why pipelining improves instruction throughput.","label":"Analyze"}
+
+{"idx":881,"question":"Evaluate the efficiency of A* search compared to Dijkstra’s algorithm.","label":"Evaluate"}
+{"idx":882,"question":"Evaluate the suitability of round-robin scheduling for real-time systems.","label":"Evaluate"}
+{"idx":883,"question":"Evaluate the impact of normalization on transaction performance.","label":"Evaluate"}
+{"idx":884,"question":"Evaluate the effectiveness of congestion window adjustment algorithms.","label":"Evaluate"}
+{"idx":885,"question":"Evaluate the advantages of multi-core processors over single-core.","label":"Evaluate"}
+
+{"idx":886,"question":"Design an algorithm to find biconnected components in a graph.","label":"Create"}
+{"idx":887,"question":"Design a starvation-free synchronization mechanism using semaphores.","label":"Create"}
+{"idx":888,"question":"Design a distributed query optimization strategy.","label":"Create"}
+{"idx":889,"question":"Design a reliable file transfer protocol.","label":"Create"}
+{"idx":890,"question":"Design a predictive parser for the given grammar.","label":"Create"}
+
+{"idx":891,"question":"Define NP-hard problem.","label":"Remember"}
+{"idx":892,"question":"What is segmentation with paging?","label":"Remember"}
+{"idx":893,"question":"Define cascading rollback.","label":"Remember"}
+{"idx":894,"question":"What is ICMP protocol?","label":"Remember"}
+{"idx":895,"question":"Define instruction scheduling.","label":"Remember"}
+
+{"idx":896,"question":"Explain why greedy algorithms fail for certain optimization problems.","label":"Understand"}
+{"idx":897,"question":"Explain how priority inheritance solves priority inversion.","label":"Understand"}
+{"idx":898,"question":"Explain the difference between distributed locking and centralized locking.","label":"Understand"}
+{"idx":899,"question":"Explain how TCP retransmission ensures reliability.","label":"Understand"}
+{"idx":900,"question":"Explain why the halting problem is undecidable.","label":"Understand"}

@@ -1,0 +1,133 @@
+{"idx":701,"topic_id":"DS_T37","topic_text":"Heap sort algorithm","chunk_id":"DS_C101","chunk_text":"Heap sort uses a binary heap to repeatedly extract the maximum or minimum element, achieving O(n log n) time complexity.","label":1}
+{"idx":702,"topic_id":"DS_T37","topic_text":"Heap sort algorithm","chunk_id":"DS_C102","chunk_text":"Quick sort uses partitioning.","label":0}
+{"idx":703,"topic_id":"DS_T37","topic_text":"Heap sort algorithm","chunk_id":"DS_C103","chunk_text":"Priority queues support insertion and deletion.","label":0}
+
+{"idx":704,"topic_id":"DS_T38","topic_text":"Disjoint set union and union-find","chunk_id":"DS_C104","chunk_text":"Disjoint set union supports union and find operations using union by rank and path compression.","label":1}
+{"idx":705,"topic_id":"DS_T38","topic_text":"Disjoint set union and union-find","chunk_id":"DS_C105","chunk_text":"Graphs store vertices and edges.","label":0}
+{"idx":706,"topic_id":"DS_T38","topic_text":"Disjoint set union and union-find","chunk_id":"DS_C106","chunk_text":"Trees maintain hierarchical structure.","label":0}
+
+{"idx":707,"topic_id":"OS_T28","topic_text":"System calls and kernel interface","chunk_id":"OS_C82","chunk_text":"System calls provide an interface for user programs to request services from the operating system kernel.","label":1}
+{"idx":708,"topic_id":"OS_T28","topic_text":"System calls and kernel interface","chunk_id":"OS_C83","chunk_text":"Interrupts signal hardware events.","label":0}
+{"idx":709,"topic_id":"OS_T28","topic_text":"System calls and kernel interface","chunk_id":"OS_C84","chunk_text":"Context switching saves process state.","label":0}
+
+{"idx":710,"topic_id":"OS_T29","topic_text":"Kernel data structures","chunk_id":"OS_C85","chunk_text":"Kernel data structures manage processes, memory and I/O resources efficiently within the operating system.","label":1}
+{"idx":711,"topic_id":"OS_T29","topic_text":"Kernel data structures","chunk_id":"OS_C86","chunk_text":"User programs execute in user mode.","label":0}
+{"idx":712,"topic_id":"OS_T29","topic_text":"Kernel data structures","chunk_id":"OS_C87","chunk_text":"Scheduling algorithms allocate CPU time.","label":0}
+
+{"idx":713,"topic_id":"DBMS_T28","topic_text":"Cost-based query optimization","chunk_id":"DB_C82","chunk_text":"Cost-based query optimization selects execution plans by estimating I/O, CPU and memory costs.","label":1}
+{"idx":714,"topic_id":"DBMS_T28","topic_text":"Cost-based query optimization","chunk_id":"DB_C83","chunk_text":"Indexes speed up access.","label":0}
+{"idx":715,"topic_id":"DBMS_T28","topic_text":"Cost-based query optimization","chunk_id":"DB_C84","chunk_text":"Normalization structures relations.","label":0}
+
+{"idx":716,"topic_id":"DBMS_T29","topic_text":"Database indexing trade-offs","chunk_id":"DB_C85","chunk_text":"Database indexing improves read performance at the cost of increased storage and update overhead.","label":1}
+{"idx":717,"topic_id":"DBMS_T29","topic_text":"Database indexing trade-offs","chunk_id":"DB_C86","chunk_text":"Views provide abstraction.","label":0}
+{"idx":718,"topic_id":"DBMS_T29","topic_text":"Database indexing trade-offs","chunk_id":"DB_C87","chunk_text":"Transactions ensure consistency.","label":0}
+
+{"idx":719,"topic_id":"CN_T28","topic_text":"Error detection vs error correction","chunk_id":"CN_C82","chunk_text":"Error detection identifies corrupted data, while error correction reconstructs original data without retransmission.","label":1}
+{"idx":720,"topic_id":"CN_T28","topic_text":"Error detection vs error correction","chunk_id":"CN_C83","chunk_text":"Flow control manages sender rate.","label":0}
+{"idx":721,"topic_id":"CN_T28","topic_text":"Error detection vs error correction","chunk_id":"CN_C84","chunk_text":"Routing algorithms compute paths.","label":0}
+
+{"idx":722,"topic_id":"CN_T29","topic_text":"Congestion control techniques","chunk_id":"CN_C85","chunk_text":"Congestion control techniques regulate traffic using window control, packet loss detection and rate adjustment.","label":1}
+{"idx":723,"topic_id":"CN_T29","topic_text":"Congestion control techniques","chunk_id":"CN_C86","chunk_text":"Flow control prevents buffer overflow.","label":0}
+{"idx":724,"topic_id":"CN_T29","topic_text":"Congestion control techniques","chunk_id":"CN_C87","chunk_text":"MAC protocols manage channel access.","label":0}
+
+{"idx":725,"topic_id":"CO_T19","topic_text":"Instruction pipelining performance","chunk_id":"CO_C53","chunk_text":"Instruction pipelining performance depends on pipeline depth, hazards and branch prediction accuracy.","label":1}
+{"idx":726,"topic_id":"CO_T19","topic_text":"Instruction pipelining performance","chunk_id":"CO_C54","chunk_text":"Cache memory reduces latency.","label":0}
+{"idx":727,"topic_id":"CO_T19","topic_text":"Instruction pipelining performance","chunk_id":"CO_C55","chunk_text":"ISA defines instruction formats.","label":0}
+
+{"idx":728,"topic_id":"CO_T20","topic_text":"Direct memory access operation","chunk_id":"CO_C56","chunk_text":"Direct memory access allows peripherals to transfer data to memory without continuous CPU involvement.","label":1}
+{"idx":729,"topic_id":"CO_T20","topic_text":"Direct memory access operation","chunk_id":"CO_C57","chunk_text":"Interrupts notify CPU.","label":0}
+{"idx":730,"topic_id":"CO_T20","topic_text":"Direct memory access operation","chunk_id":"CO_C58","chunk_text":"Pipelining overlaps execution.","label":0}
+
+{"idx":731,"topic_id":"SE_T27","topic_text":"Software verification vs validation","chunk_id":"SE_C79","chunk_text":"Verification checks whether software is built correctly, while validation ensures the right product is built.","label":1}
+{"idx":732,"topic_id":"SE_T27","topic_text":"Software verification vs validation","chunk_id":"SE_C80","chunk_text":"Testing finds defects.","label":0}
+{"idx":733,"topic_id":"SE_T27","topic_text":"Software verification vs validation","chunk_id":"SE_C81","chunk_text":"Maintenance fixes bugs.","label":0}
+
+{"idx":734,"topic_id":"SE_T28","topic_text":"Formal software specification","chunk_id":"SE_C82","chunk_text":"Formal software specification uses mathematical models to precisely describe system behavior and constraints.","label":1}
+{"idx":735,"topic_id":"SE_T28","topic_text":"Formal software specification","chunk_id":"SE_C83","chunk_text":"Requirement elicitation gathers needs.","label":0}
+{"idx":736,"topic_id":"SE_T28","topic_text":"Formal software specification","chunk_id":"SE_C84","chunk_text":"Design translates requirements.","label":0}
+
+{"idx":737,"topic_id":"AI_T18","topic_text":"State space representation","chunk_id":"AI_C51","chunk_text":"State space representation models problems as states, actions and transitions for search-based problem solving.","label":1}
+{"idx":738,"topic_id":"AI_T18","topic_text":"State space representation","chunk_id":"AI_C52","chunk_text":"Heuristic functions guide search.","label":0}
+{"idx":739,"topic_id":"AI_T18","topic_text":"State space representation","chunk_id":"AI_C53","chunk_text":"Learning agents improve performance.","label":0}
+
+{"idx":740,"topic_id":"ML_T17","topic_text":"Bias-variance decomposition","chunk_id":"ML_C48","chunk_text":"Bias-variance decomposition explains prediction error as the sum of bias, variance and noise components.","label":1}
+{"idx":741,"topic_id":"ML_T17","topic_text":"Bias-variance decomposition","chunk_id":"ML_C49","chunk_text":"Regularization reduces overfitting.","label":0}
+{"idx":742,"topic_id":"ML_T17","topic_text":"Bias-variance decomposition","chunk_id":"ML_C50","chunk_text":"Cross-validation evaluates models.","label":0}
+
+{"idx":743,"topic_id":"CD_T1","topic_text":"Phases of compiler design","chunk_id":"CD_C1","chunk_text":"Compiler design phases include lexical analysis, syntax analysis, semantic analysis, optimization and code generation.","label":1}
+{"idx":744,"topic_id":"CD_T1","topic_text":"Phases of compiler design","chunk_id":"CD_C2","chunk_text":"Assemblers translate assembly code.","label":0}
+{"idx":745,"topic_id":"CD_T1","topic_text":"Phases of compiler design","chunk_id":"CD_C3","chunk_text":"Loaders place programs in memory.","label":0}
+
+{"idx":746,"topic_id":"TOC_T1","topic_text":"Chomsky hierarchy of grammars","chunk_id":"TOC_C1","chunk_text":"Chomsky hierarchy classifies grammars into Type 0, 1, 2 and 3 based on production rules.","label":1}
+{"idx":747,"topic_id":"TOC_T1","topic_text":"Chomsky hierarchy of grammars","chunk_id":"TOC_C2","chunk_text":"Finite automata recognize regular languages.","label":0}
+{"idx":748,"topic_id":"TOC_T1","topic_text":"Chomsky hierarchy of grammars","chunk_id":"TOC_C3","chunk_text":"Turing machines model computation.","label":0}
+
+{"idx":749,"topic_id":"TOC_T2","topic_text":"Deterministic vs non-deterministic automata","chunk_id":"TOC_C4","chunk_text":"Deterministic and non-deterministic finite automata differ in transition determinism but recognize the same class of languages.","label":1}
+{"idx":750,"topic_id":"TOC_T2","topic_text":"Deterministic vs non-deterministic automata","chunk_id":"TOC_C5","chunk_text":"Pushdown automata recognize context-free languages.","label":0}
+
+{"idx":751,"topic_id":"TOC_T3","topic_text":"Regular expressions and regular languages","chunk_id":"TOC_C6","chunk_text":"Regular expressions define regular languages and are equivalent in power to finite automata.","label":1}
+{"idx":752,"topic_id":"TOC_T3","topic_text":"Regular expressions and regular languages","chunk_id":"TOC_C7","chunk_text":"Context-free grammars generate CFLs.","label":0}
+{"idx":753,"topic_id":"TOC_T3","topic_text":"Regular expressions and regular languages","chunk_id":"TOC_C8","chunk_text":"Turing machines recognize recursively enumerable languages.","label":0}
+
+{"idx":754,"topic_id":"TOC_T4","topic_text":"Context-free grammar ambiguity","chunk_id":"TOC_C9","chunk_text":"A context-free grammar is ambiguous if a string has more than one parse tree or leftmost derivation.","label":1}
+{"idx":755,"topic_id":"TOC_T4","topic_text":"Context-free grammar ambiguity","chunk_id":"TOC_C10","chunk_text":"Operator precedence resolves parsing conflicts.","label":0}
+{"idx":756,"topic_id":"TOC_T4","topic_text":"Context-free grammar ambiguity","chunk_id":"TOC_C11","chunk_text":"Regular grammars generate regular languages.","label":0}
+
+{"idx":757,"topic_id":"CD_T2","topic_text":"Lexical analysis and tokens","chunk_id":"CD_C4","chunk_text":"Lexical analysis converts source code into tokens by grouping characters into lexemes.","label":1}
+{"idx":758,"topic_id":"CD_T2","topic_text":"Lexical analysis and tokens","chunk_id":"CD_C5","chunk_text":"Syntax analysis checks grammatical structure.","label":0}
+{"idx":759,"topic_id":"CD_T2","topic_text":"Lexical analysis and tokens","chunk_id":"CD_C6","chunk_text":"Semantic analysis enforces type rules.","label":0}
+
+{"idx":760,"topic_id":"CD_T3","topic_text":"Top-down parsing techniques","chunk_id":"CD_C7","chunk_text":"Top-down parsing techniques such as recursive descent and predictive parsing construct parse trees from the start symbol.","label":1}
+{"idx":761,"topic_id":"CD_T3","topic_text":"Top-down parsing techniques","chunk_id":"CD_C8","chunk_text":"Bottom-up parsing builds trees from leaves.","label":0}
+{"idx":762,"topic_id":"CD_T3","topic_text":"Top-down parsing techniques","chunk_id":"CD_C9","chunk_text":"Shift-reduce parsing resolves handles.","label":0}
+
+{"idx":763,"topic_id":"CD_T4","topic_text":"Bottom-up parsing methods","chunk_id":"CD_C10","chunk_text":"Bottom-up parsing methods such as LR parsing construct parse trees by reducing handles to non-terminals.","label":1}
+{"idx":764,"topic_id":"CD_T4","topic_text":"Bottom-up parsing methods","chunk_id":"CD_C11","chunk_text":"Predictive parsing requires LL grammars.","label":0}
+{"idx":765,"topic_id":"CD_T4","topic_text":"Bottom-up parsing methods","chunk_id":"CD_C12","chunk_text":"Syntax-directed translation attaches actions.","label":0}
+
+{"idx":766,"topic_id":"CD_T5","topic_text":"Syntax-directed translation","chunk_id":"CD_C13","chunk_text":"Syntax-directed translation associates semantic actions with grammar productions to generate intermediate code.","label":1}
+{"idx":767,"topic_id":"CD_T5","topic_text":"Syntax-directed translation","chunk_id":"CD_C14","chunk_text":"Intermediate code represents programs.","label":0}
+{"idx":768,"topic_id":"CD_T5","topic_text":"Syntax-directed translation","chunk_id":"CD_C15","chunk_text":"Code optimization improves performance.","label":0}
+
+{"idx":769,"topic_id":"CD_T6","topic_text":"Intermediate code representations","chunk_id":"CD_C16","chunk_text":"Intermediate code representations such as three-address code enable machine-independent optimization.","label":1}
+{"idx":770,"topic_id":"CD_T6","topic_text":"Intermediate code representations","chunk_id":"CD_C17","chunk_text":"Target code generation emits machine code.","label":0}
+{"idx":771,"topic_id":"CD_T6","topic_text":"Intermediate code representations","chunk_id":"CD_C18","chunk_text":"Lexical analysis scans characters.","label":0}
+
+{"idx":772,"topic_id":"CD_T7","topic_text":"Code optimization techniques","chunk_id":"CD_C19","chunk_text":"Code optimization techniques remove redundant computations and improve execution efficiency.","label":1}
+{"idx":773,"topic_id":"CD_T7","topic_text":"Code optimization techniques","chunk_id":"CD_C20","chunk_text":"Register allocation assigns registers.","label":0}
+{"idx":774,"topic_id":"CD_T7","topic_text":"Code optimization techniques","chunk_id":"CD_C21","chunk_text":"Parsing checks syntax.","label":0}
+
+{"idx":775,"topic_id":"CD_T8","topic_text":"Symbol table management","chunk_id":"CD_C22","chunk_text":"Symbol table management stores information about identifiers such as type, scope and memory location.","label":1}
+{"idx":776,"topic_id":"CD_T8","topic_text":"Symbol table management","chunk_id":"CD_C23","chunk_text":"Lexemes form tokens.","label":0}
+{"idx":777,"topic_id":"CD_T8","topic_text":"Symbol table management","chunk_id":"CD_C24","chunk_text":"Intermediate code uses temporaries.","label":0}
+
+{"idx":778,"topic_id":"CD_T9","topic_text":"Runtime storage allocation","chunk_id":"CD_C25","chunk_text":"Runtime storage allocation manages memory for variables using stack, heap and static areas.","label":1}
+{"idx":779,"topic_id":"CD_T9","topic_text":"Runtime storage allocation","chunk_id":"CD_C26","chunk_text":"Garbage collection reclaims memory.","label":0}
+{"idx":780,"topic_id":"CD_T9","topic_text":"Runtime storage allocation","chunk_id":"CD_C27","chunk_text":"Activation records store function data.","label":0}
+
+{"idx":781,"topic_id":"TOC_T5","topic_text":"Pushdown automata","chunk_id":"TOC_C12","chunk_text":"Pushdown automata extend finite automata with a stack to recognize context-free languages.","label":1}
+{"idx":782,"topic_id":"TOC_T5","topic_text":"Pushdown automata","chunk_id":"TOC_C13","chunk_text":"Finite automata recognize regular languages.","label":0}
+{"idx":783,"topic_id":"TOC_T5","topic_text":"Pushdown automata","chunk_id":"TOC_C14","chunk_text":"Turing machines are more powerful.","label":0}
+
+{"idx":784,"topic_id":"TOC_T6","topic_text":"Turing machine basics","chunk_id":"TOC_C15","chunk_text":"Turing machines use an infinite tape and a finite control to model general computation.","label":1}
+{"idx":785,"topic_id":"TOC_T6","topic_text":"Turing machine basics","chunk_id":"TOC_C16","chunk_text":"Linear bounded automata restrict tape size.","label":0}
+{"idx":786,"topic_id":"TOC_T6","topic_text":"Turing machine basics","chunk_id":"TOC_C17","chunk_text":"Finite automata lack memory.","label":0}
+
+{"idx":787,"topic_id":"TOC_T7","topic_text":"Decidability and undecidability","chunk_id":"TOC_C18","chunk_text":"Decidability determines whether a problem can be solved by an algorithm that always halts.","label":1}
+{"idx":788,"topic_id":"TOC_T7","topic_text":"Decidability and undecidability","chunk_id":"TOC_C19","chunk_text":"NP-complete problems lack known polynomial solutions.","label":0}
+{"idx":789,"topic_id":"TOC_T7","topic_text":"Decidability and undecidability","chunk_id":"TOC_C20","chunk_text":"Approximation algorithms handle NP-hard problems.","label":0}
+
+{"idx":790,"topic_id":"TOC_T8","topic_text":"Rice’s theorem","chunk_id":"TOC_C21","chunk_text":"Rice’s theorem states that all non-trivial semantic properties of programs are undecidable.","label":1}
+{"idx":791,"topic_id":"TOC_T8","topic_text":"Rice’s theorem","chunk_id":"TOC_C22","chunk_text":"Halting problem is undecidable.","label":0}
+{"idx":792,"topic_id":"TOC_T8","topic_text":"Rice’s theorem","chunk_id":"TOC_C23","chunk_text":"Context-free languages are decidable.","label":0}
+
+{"idx":793,"topic_id":"DS_T39","topic_text":"Graph coloring problem","chunk_id":"DS_C107","chunk_text":"Graph coloring assigns colors to vertices such that adjacent vertices have different colors, with applications in scheduling.","label":1}
+{"idx":794,"topic_id":"DS_T39","topic_text":"Graph coloring problem","chunk_id":"DS_C108","chunk_text":"Graph traversal visits vertices.","label":0}
+{"idx":795,"topic_id":"DS_T39","topic_text":"Graph coloring problem","chunk_id":"DS_C109","chunk_text":"Shortest path minimizes distance.","label":0}
+
+{"idx":796,"topic_id":"DS_T40","topic_text":"Hamiltonian and Euler paths","chunk_id":"DS_C110","chunk_text":"Hamiltonian and Euler paths differ in visiting vertices versus edges exactly once in a graph.","label":1}
+{"idx":797,"topic_id":"DS_T40","topic_text":"Hamiltonian and Euler paths","chunk_id":"DS_C111","chunk_text":"Spanning trees connect all vertices.","label":0}
+{"idx":798,"topic_id":"DS_T40","topic_text":"Hamiltonian and Euler paths","chunk_id":"DS_C112","chunk_text":"Graph coloring assigns labels.","label":0}
+
+{"idx":799,"topic_id":"DS_T41","topic_text":"Approximation vs heuristic algorithms","chunk_id":"DS_C113","chunk_text":"Approximation algorithms provide bounded near-optimal solutions, while heuristics offer no optimality guarantees.","label":1}
+{"idx":800,"topic_id":"DS_T41","topic_text":"Approximation vs heuristic algorithms","chunk_id":"DS_C114","chunk_text":"Exact algorithms find optimal solutions.","label":0}

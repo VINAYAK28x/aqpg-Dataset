@@ -1,0 +1,133 @@
+{"idx":1,"topic_id":"DS_T1","topic_text":"Stack operations and applications","chunk_id":"DS_C1","chunk_text":"A stack is a linear data structure following the Last In First Out principle. Operations include push, pop and peek. Applications include recursion, expression evaluation and backtracking.","label":1}
+{"idx":2,"topic_id":"DS_T1","topic_text":"Stack operations and applications","chunk_id":"DS_C2","chunk_text":"A queue follows the First In First Out principle and is commonly used in CPU scheduling.","label":0}
+{"idx":3,"topic_id":"DS_T1","topic_text":"Stack operations and applications","chunk_id":"DS_C3","chunk_text":"Linked lists store data elements using nodes connected by pointers.","label":0}
+
+{"idx":4,"topic_id":"DS_T2","topic_text":"Binary search tree properties","chunk_id":"DS_C4","chunk_text":"A binary search tree stores keys such that values in the left subtree are less than the root and values in the right subtree are greater.","label":1}
+{"idx":5,"topic_id":"DS_T2","topic_text":"Binary search tree properties","chunk_id":"DS_C5","chunk_text":"AVL trees maintain balance using rotations to ensure logarithmic height.","label":0}
+{"idx":6,"topic_id":"DS_T2","topic_text":"Binary search tree properties","chunk_id":"DS_C6","chunk_text":"Binary heaps are complete binary trees used to implement priority queues.","label":0}
+
+{"idx":7,"topic_id":"DS_T3","topic_text":"Graph traversal algorithms","chunk_id":"DS_C7","chunk_text":"Graph traversal algorithms such as Breadth First Search and Depth First Search are used to explore vertices and edges.","label":1}
+{"idx":8,"topic_id":"DS_T3","topic_text":"Graph traversal algorithms","chunk_id":"DS_C8","chunk_text":"Minimum spanning tree algorithms include Prim’s and Kruskal’s algorithms.","label":0}
+{"idx":9,"topic_id":"DS_T3","topic_text":"Graph traversal algorithms","chunk_id":"DS_C9","chunk_text":"Graph coloring assigns colors to vertices so that no two adjacent vertices share the same color.","label":0}
+
+{"idx":10,"topic_id":"OS_T1","topic_text":"Process states and transitions","chunk_id":"OS_C1","chunk_text":"A process may exist in states such as new, ready, running, waiting and terminated during its lifecycle.","label":1}
+{"idx":11,"topic_id":"OS_T1","topic_text":"Process states and transitions","chunk_id":"OS_C2","chunk_text":"Threads are lightweight processes that share the same address space.","label":0}
+{"idx":12,"topic_id":"OS_T1","topic_text":"Process states and transitions","chunk_id":"OS_C3","chunk_text":"Context switching occurs when the CPU switches from one process to another.","label":0}
+
+{"idx":13,"topic_id":"OS_T2","topic_text":"CPU scheduling algorithms","chunk_id":"OS_C4","chunk_text":"CPU scheduling algorithms such as FCFS, SJF, Priority and Round Robin decide the order of process execution.","label":1}
+{"idx":14,"topic_id":"OS_T2","topic_text":"CPU scheduling algorithms","chunk_id":"OS_C5","chunk_text":"Deadlock avoidance ensures the system remains in a safe state.","label":0}
+{"idx":15,"topic_id":"OS_T2","topic_text":"CPU scheduling algorithms","chunk_id":"OS_C6","chunk_text":"Paging divides memory into fixed-size pages and frames.","label":0}
+
+{"idx":16,"topic_id":"OS_T3","topic_text":"Deadlock necessary conditions","chunk_id":"OS_C7","chunk_text":"Deadlock occurs when mutual exclusion, hold and wait, no preemption and circular wait exist simultaneously.","label":1}
+{"idx":17,"topic_id":"OS_T3","topic_text":"Deadlock necessary conditions","chunk_id":"OS_C8","chunk_text":"Deadlock prevention breaks one of the necessary conditions.","label":0}
+{"idx":18,"topic_id":"OS_T3","topic_text":"Deadlock necessary conditions","chunk_id":"OS_C9","chunk_text":"Starvation occurs when a process never receives required resources.","label":0}
+
+{"idx":19,"topic_id":"DBMS_T1","topic_text":"Database schema and instances","chunk_id":"DB_C1","chunk_text":"A database schema defines the structure of the database, while an instance represents the data at a specific moment.","label":1}
+{"idx":20,"topic_id":"DBMS_T1","topic_text":"Database schema and instances","chunk_id":"DB_C2","chunk_text":"ER diagrams are used for conceptual database design.","label":0}
+{"idx":21,"topic_id":"DBMS_T1","topic_text":"Database schema and instances","chunk_id":"DB_C3","chunk_text":"Indexes improve the speed of data retrieval operations.","label":0}
+
+{"idx":22,"topic_id":"DBMS_T2","topic_text":"Normalization and normal forms","chunk_id":"DB_C4","chunk_text":"Normalization reduces data redundancy using normal forms such as 1NF, 2NF and 3NF.","label":1}
+{"idx":23,"topic_id":"DBMS_T2","topic_text":"Normalization and normal forms","chunk_id":"DB_C5","chunk_text":"Denormalization introduces redundancy to improve performance.","label":0}
+{"idx":24,"topic_id":"DBMS_T2","topic_text":"Normalization and normal forms","chunk_id":"DB_C6","chunk_text":"Transactions ensure database consistency.","label":0}
+
+{"idx":25,"topic_id":"DBMS_T3","topic_text":"ACID properties of transactions","chunk_id":"DB_C7","chunk_text":"ACID properties ensure reliable transactions through Atomicity, Consistency, Isolation and Durability.","label":1}
+{"idx":26,"topic_id":"DBMS_T3","topic_text":"ACID properties of transactions","chunk_id":"DB_C8","chunk_text":"Two-phase locking is used in concurrency control.","label":0}
+{"idx":27,"topic_id":"DBMS_T3","topic_text":"ACID properties of transactions","chunk_id":"DB_C9","chunk_text":"Views provide logical abstraction over tables.","label":0}
+
+{"idx":28,"topic_id":"CN_T1","topic_text":"OSI reference model layers","chunk_id":"CN_C1","chunk_text":"The OSI reference model consists of seven layers ranging from Physical to Application.","label":1}
+{"idx":29,"topic_id":"CN_T1","topic_text":"OSI reference model layers","chunk_id":"CN_C2","chunk_text":"TCP is a transport layer protocol.","label":0}
+{"idx":30,"topic_id":"CN_T1","topic_text":"OSI reference model layers","chunk_id":"CN_C3","chunk_text":"Ethernet is a LAN technology.","label":0}
+
+{"idx":31,"topic_id":"CN_T2","topic_text":"Error detection and correction techniques","chunk_id":"CN_C4","chunk_text":"Error detection techniques include parity check, checksum and CRC, while correction uses Hamming codes.","label":1}
+{"idx":32,"topic_id":"CN_T2","topic_text":"Error detection and correction techniques","chunk_id":"CN_C5","chunk_text":"Flow control regulates sender transmission rate.","label":0}
+{"idx":33,"topic_id":"CN_T2","topic_text":"Error detection and correction techniques","chunk_id":"CN_C6","chunk_text":"Congestion control prevents network overload.","label":0}
+
+{"idx":34,"topic_id":"CN_T3","topic_text":"TCP congestion control","chunk_id":"CN_C7","chunk_text":"TCP congestion control includes slow start, congestion avoidance, fast retransmit and fast recovery.","label":1}
+{"idx":35,"topic_id":"CN_T3","topic_text":"TCP congestion control","chunk_id":"CN_C8","chunk_text":"UDP provides connectionless communication.","label":0}
+{"idx":36,"topic_id":"CN_T3","topic_text":"TCP congestion control","chunk_id":"CN_C9","chunk_text":"Sliding window protocol supports flow control.","label":0}
+
+{"idx":37,"topic_id":"SE_T1","topic_text":"Software Development Life Cycle models","chunk_id":"SE_C1","chunk_text":"SDLC models such as Waterfall, Spiral and Agile define structured phases of software development.","label":1}
+{"idx":38,"topic_id":"SE_T1","topic_text":"Software Development Life Cycle models","chunk_id":"SE_C2","chunk_text":"Unit testing verifies individual software components.","label":0}
+{"idx":39,"topic_id":"SE_T1","topic_text":"Software Development Life Cycle models","chunk_id":"SE_C3","chunk_text":"Requirement elicitation gathers stakeholder needs.","label":0}
+
+{"idx":40,"topic_id":"CO_T1","topic_text":"Instruction cycle and pipelining","chunk_id":"CO_C1","chunk_text":"The instruction cycle includes fetch, decode, execute and write-back stages. Pipelining overlaps these stages.","label":1}
+{"idx":41,"topic_id":"CO_T1","topic_text":"Instruction cycle and pipelining","chunk_id":"CO_C2","chunk_text":"Cache memory reduces average memory access time.","label":0}
+{"idx":42,"topic_id":"CO_T1","topic_text":"Instruction cycle and pipelining","chunk_id":"CO_C3","chunk_text":"Virtual memory enables programs larger than physical memory.","label":0}
+
+{"idx":43,"topic_id":"AI_T1","topic_text":"Heuristic search algorithms","chunk_id":"AI_C1","chunk_text":"Heuristic search algorithms such as A* use evaluation functions to guide the search.","label":1}
+{"idx":44,"topic_id":"AI_T1","topic_text":"Heuristic search algorithms","chunk_id":"AI_C2","chunk_text":"Genetic algorithms evolve solutions using selection and mutation.","label":0}
+{"idx":45,"topic_id":"AI_T1","topic_text":"Heuristic search algorithms","chunk_id":"AI_C3","chunk_text":"Neural networks learn weights using backpropagation.","label":0}
+
+{"idx":46,"topic_id":"CD_T1","topic_text":"Lexical analysis and tokens","chunk_id":"CD_C1","chunk_text":"Lexical analysis converts source code into tokens using regular expressions and finite automata.","label":1}
+{"idx":47,"topic_id":"CD_T1","topic_text":"Lexical analysis and tokens","chunk_id":"CD_C2","chunk_text":"Syntax analysis checks grammatical correctness of programs.","label":0}
+{"idx":48,"topic_id":"CD_T1","topic_text":"Lexical analysis and tokens","chunk_id":"CD_C3","chunk_text":"Intermediate code generation produces machine-independent code.","label":0}
+
+{"idx":49,"topic_id":"WT_T1","topic_text":"Client-server architecture","chunk_id":"WT_C1","chunk_text":"Client-server architecture separates client-side presentation from server-side processing.","label":1}
+{"idx":50,"topic_id":"WT_T1","topic_text":"Client-server architecture","chunk_id":"WT_C2","chunk_text":"HTML defines the structure of web pages.","label":0}
+
+{"idx":51,"topic_id":"DS_T4","topic_text":"Hashing techniques and collision resolution","chunk_id":"DS_C10","chunk_text":"Hashing maps keys to table indices using hash functions. Collision resolution techniques include chaining and open addressing.","label":1}
+{"idx":52,"topic_id":"DS_T4","topic_text":"Hashing techniques and collision resolution","chunk_id":"DS_C11","chunk_text":"Binary search reduces search time by repeatedly dividing a sorted array.","label":0}
+{"idx":53,"topic_id":"DS_T4","topic_text":"Hashing techniques and collision resolution","chunk_id":"DS_C12","chunk_text":"Balanced trees ensure logarithmic height for search operations.","label":0}
+
+{"idx":54,"topic_id":"OS_T4","topic_text":"Memory management techniques","chunk_id":"OS_C10","chunk_text":"Memory management techniques include paging, segmentation and virtual memory to efficiently utilize main memory.","label":1}
+{"idx":55,"topic_id":"OS_T4","topic_text":"Memory management techniques","chunk_id":"OS_C11","chunk_text":"CPU scheduling determines process execution order.","label":0}
+{"idx":56,"topic_id":"OS_T4","topic_text":"Memory management techniques","chunk_id":"OS_C12","chunk_text":"Deadlock detection identifies circular wait conditions.","label":0}
+
+{"idx":57,"topic_id":"OS_T5","topic_text":"Page replacement algorithms","chunk_id":"OS_C13","chunk_text":"Page replacement algorithms such as FIFO, LRU and Optimal decide which page to replace during a page fault.","label":1}
+{"idx":58,"topic_id":"OS_T5","topic_text":"Page replacement algorithms","chunk_id":"OS_C14","chunk_text":"Thrashing occurs when a system spends most time paging.","label":0}
+{"idx":59,"topic_id":"OS_T5","topic_text":"Page replacement algorithms","chunk_id":"OS_C15","chunk_text":"Segmentation divides memory into variable-sized segments.","label":0}
+
+{"idx":60,"topic_id":"DBMS_T4","topic_text":"ER model and relationships","chunk_id":"DB_C10","chunk_text":"The ER model represents entities, attributes and relationships for conceptual database design.","label":1}
+{"idx":61,"topic_id":"DBMS_T4","topic_text":"ER model and relationships","chunk_id":"DB_C11","chunk_text":"Normalization removes redundancy using functional dependencies.","label":0}
+{"idx":62,"topic_id":"DBMS_T4","topic_text":"ER model and relationships","chunk_id":"DB_C12","chunk_text":"Indexes speed up data retrieval.","label":0}
+
+{"idx":63,"topic_id":"DBMS_T5","topic_text":"SQL joins and queries","chunk_id":"DB_C13","chunk_text":"SQL joins combine rows from two or more tables using conditions such as INNER JOIN, LEFT JOIN and RIGHT JOIN.","label":1}
+{"idx":64,"topic_id":"DBMS_T5","topic_text":"SQL joins and queries","chunk_id":"DB_C14","chunk_text":"Triggers automatically execute actions on database events.","label":0}
+{"idx":65,"topic_id":"DBMS_T5","topic_text":"SQL joins and queries","chunk_id":"DB_C15","chunk_text":"Stored procedures encapsulate reusable SQL logic.","label":0}
+
+{"idx":66,"topic_id":"CN_T4","topic_text":"Flow control mechanisms","chunk_id":"CN_C10","chunk_text":"Flow control mechanisms such as stop-and-wait and sliding window regulate data transmission rate.","label":1}
+{"idx":67,"topic_id":"CN_T4","topic_text":"Flow control mechanisms","chunk_id":"CN_C11","chunk_text":"Error detection ensures data integrity.","label":0}
+{"idx":68,"topic_id":"CN_T4","topic_text":"Flow control mechanisms","chunk_id":"CN_C12","chunk_text":"Congestion control avoids network overload.","label":0}
+
+{"idx":69,"topic_id":"CN_T5","topic_text":"Routing algorithms","chunk_id":"CN_C13","chunk_text":"Routing algorithms such as distance vector and link state determine optimal paths in networks.","label":1}
+{"idx":70,"topic_id":"CN_T5","topic_text":"Routing algorithms","chunk_id":"CN_C14","chunk_text":"MAC protocols control access to shared media.","label":0}
+{"idx":71,"topic_id":"CN_T5","topic_text":"Routing algorithms","chunk_id":"CN_C15","chunk_text":"ARP resolves IP addresses to MAC addresses.","label":0}
+
+{"idx":72,"topic_id":"SE_T2","topic_text":"Software testing techniques","chunk_id":"SE_C4","chunk_text":"Software testing techniques include unit testing, integration testing, system testing and acceptance testing.","label":1}
+{"idx":73,"topic_id":"SE_T2","topic_text":"Software testing techniques","chunk_id":"SE_C5","chunk_text":"Software maintenance involves modifying delivered software.","label":0}
+{"idx":74,"topic_id":"SE_T2","topic_text":"Software testing techniques","chunk_id":"SE_C6","chunk_text":"Configuration management tracks changes.","label":0}
+
+{"idx":75,"topic_id":"SE_T3","topic_text":"Project management and scheduling","chunk_id":"SE_C7","chunk_text":"Project management involves planning, scheduling and controlling software projects using tools like Gantt charts and PERT.","label":1}
+{"idx":76,"topic_id":"SE_T3","topic_text":"Project management and scheduling","chunk_id":"SE_C8","chunk_text":"Risk management identifies potential project risks.","label":0}
+{"idx":77,"topic_id":"SE_T3","topic_text":"Project management and scheduling","chunk_id":"SE_C9","chunk_text":"Cost estimation predicts development effort.","label":0}
+
+{"idx":78,"topic_id":"CO_T2","topic_text":"Cache memory organization","chunk_id":"CO_C4","chunk_text":"Cache memory organization includes direct mapping, associative mapping and set-associative mapping.","label":1}
+{"idx":79,"topic_id":"CO_T2","topic_text":"Cache memory organization","chunk_id":"CO_C5","chunk_text":"Instruction pipelining improves CPU throughput.","label":0}
+{"idx":80,"topic_id":"CO_T2","topic_text":"Cache memory organization","chunk_id":"CO_C6","chunk_text":"Virtual memory uses paging.","label":0}
+
+{"idx":81,"topic_id":"AI_T2","topic_text":"Knowledge representation techniques","chunk_id":"AI_C4","chunk_text":"Knowledge representation techniques include semantic networks, frames and predicate logic.","label":1}
+{"idx":82,"topic_id":"AI_T2","topic_text":"Knowledge representation techniques","chunk_id":"AI_C5","chunk_text":"Heuristic search explores state spaces.","label":0}
+{"idx":83,"topic_id":"AI_T2","topic_text":"Knowledge representation techniques","chunk_id":"AI_C6","chunk_text":"Machine learning builds predictive models.","label":0}
+
+{"idx":84,"topic_id":"ML_T2","topic_text":"Classification algorithms","chunk_id":"ML_C3","chunk_text":"Classification algorithms include decision trees, Naive Bayes, k-NN and support vector machines.","label":1}
+{"idx":85,"topic_id":"ML_T2","topic_text":"Classification algorithms","chunk_id":"ML_C4","chunk_text":"Clustering groups unlabeled data points.","label":0}
+{"idx":86,"topic_id":"ML_T2","topic_text":"Classification algorithms","chunk_id":"ML_C5","chunk_text":"Regression predicts continuous values.","label":0}
+
+{"idx":87,"topic_id":"CD_T2","topic_text":"Syntax analysis and parsing","chunk_id":"CD_C4","chunk_text":"Syntax analysis checks grammatical structure using parsing techniques such as LL and LR parsing.","label":1}
+{"idx":88,"topic_id":"CD_T2","topic_text":"Syntax analysis and parsing","chunk_id":"CD_C5","chunk_text":"Lexical analysis produces tokens.","label":0}
+{"idx":89,"topic_id":"CD_T2","topic_text":"Syntax analysis and parsing","chunk_id":"CD_C6","chunk_text":"Code optimization improves performance.","label":0}
+
+{"idx":90,"topic_id":"WT_T2","topic_text":"HTTP protocol and methods","chunk_id":"WT_C3","chunk_text":"HTTP defines request-response communication using methods such as GET, POST, PUT and DELETE.","label":1}
+{"idx":91,"topic_id":"WT_T2","topic_text":"HTTP protocol and methods","chunk_id":"WT_C4","chunk_text":"CSS controls web page presentation.","label":0}
+{"idx":92,"topic_id":"WT_T2","topic_text":"HTTP protocol and methods","chunk_id":"WT_C5","chunk_text":"JavaScript enables client-side scripting.","label":0}
+
+{"idx":93,"topic_id":"SEC_T1","topic_text":"Cryptography fundamentals","chunk_id":"SEC_C1","chunk_text":"Cryptography ensures confidentiality, integrity and authentication using encryption techniques.","label":1}
+{"idx":94,"topic_id":"SEC_T1","topic_text":"Cryptography fundamentals","chunk_id":"SEC_C2","chunk_text":"Firewalls protect networks from attacks.","label":0}
+{"idx":95,"topic_id":"SEC_T1","topic_text":"Cryptography fundamentals","chunk_id":"SEC_C3","chunk_text":"Intrusion detection systems monitor traffic.","label":0}
+
+{"idx":96,"topic_id":"CLOUD_T1","topic_text":"Cloud service models","chunk_id":"CL_C1","chunk_text":"Cloud service models include IaaS, PaaS and SaaS providing varying levels of abstraction.","label":1}
+{"idx":97,"topic_id":"CLOUD_T1","topic_text":"Cloud service models","chunk_id":"CL_C2","chunk_text":"Virtualization enables resource sharing.","label":0}
+{"idx":98,"topic_id":"CLOUD_T1","topic_text":"Cloud service models","chunk_id":"CL_C3","chunk_text":"Load balancing distributes workloads.","label":0}
+
+{"idx":99,"topic_id":"DS_T5","topic_text":"Time and space complexity analysis","chunk_id":"DS_C13","chunk_text":"Time and space complexity analyze algorithm efficiency using Big-O notation.","label":1}
+{"idx":100,"topic_id":"DS_T5","topic_text":"Time and space complexity analysis","chunk_id":"DS_C14","chunk_text":"Divide and conquer solves problems recursively.","label":0}

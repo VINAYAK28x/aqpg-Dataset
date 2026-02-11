@@ -1,0 +1,133 @@
+{"idx":901,"topic_id":"DS_T46","topic_text":"Merge sort stability and properties","chunk_id":"DS_C127","chunk_text":"Merge sort is a stable, divide-and-conquer sorting algorithm with guaranteed O(n log n) time complexity.","label":1}
+{"idx":902,"topic_id":"DS_T46","topic_text":"Merge sort stability and properties","chunk_id":"DS_C128","chunk_text":"Quick sort is usually faster in practice.","label":0}
+{"idx":903,"topic_id":"DS_T46","topic_text":"Merge sort stability and properties","chunk_id":"DS_C129","chunk_text":"Heap sort is in-place.","label":0}
+
+{"idx":904,"topic_id":"DS_T47","topic_text":"Dynamic programming characteristics","chunk_id":"DS_C130","chunk_text":"Dynamic programming solves problems by breaking them into overlapping subproblems and storing intermediate results.","label":1}
+{"idx":905,"topic_id":"DS_T47","topic_text":"Dynamic programming characteristics","chunk_id":"DS_C131","chunk_text":"Greedy algorithms make local choices.","label":0}
+{"idx":906,"topic_id":"DS_T47","topic_text":"Dynamic programming characteristics","chunk_id":"DS_C132","chunk_text":"Divide and conquer splits problems.","label":0}
+
+{"idx":907,"topic_id":"OS_T34","topic_text":"Dining philosophers problem","chunk_id":"OS_C100","chunk_text":"The dining philosophers problem illustrates synchronization issues such as deadlock and starvation.","label":1}
+{"idx":908,"topic_id":"OS_T34","topic_text":"Dining philosophers problem","chunk_id":"OS_C101","chunk_text":"Producer-consumer shares buffers.","label":0}
+{"idx":909,"topic_id":"OS_T34","topic_text":"Dining philosophers problem","chunk_id":"OS_C102","chunk_text":"Readers-writers manage access.","label":0}
+
+{"idx":910,"topic_id":"OS_T35","topic_text":"Readers-writers problem","chunk_id":"OS_C103","chunk_text":"The readers-writers problem coordinates concurrent access to shared data structures.","label":1}
+{"idx":911,"topic_id":"OS_T35","topic_text":"Readers-writers problem","chunk_id":"OS_C104","chunk_text":"Critical section ensures mutual exclusion.","label":0}
+{"idx":912,"topic_id":"OS_T35","topic_text":"Readers-writers problem","chunk_id":"OS_C105","chunk_text":"Semaphores control access.","label":0}
+
+{"idx":913,"topic_id":"DBMS_T34","topic_text":"Database normalization forms","chunk_id":"DB_C100","chunk_text":"Database normalization forms such as 1NF, 2NF, 3NF and BCNF reduce redundancy and anomalies.","label":1}
+{"idx":914,"topic_id":"DBMS_T34","topic_text":"Database normalization forms","chunk_id":"DB_C101","chunk_text":"Denormalization improves performance.","label":0}
+{"idx":915,"topic_id":"DBMS_T34","topic_text":"Database normalization forms","chunk_id":"DB_C102","chunk_text":"Indexes speed up queries.","label":0}
+
+{"idx":916,"topic_id":"DBMS_T35","topic_text":"Functional dependency inference rules","chunk_id":"DB_C103","chunk_text":"Functional dependency inference rules such as Armstrong’s axioms derive implied dependencies.","label":1}
+{"idx":917,"topic_id":"DBMS_T35","topic_text":"Functional dependency inference rules","chunk_id":"DB_C104","chunk_text":"Keys uniquely identify tuples.","label":0}
+{"idx":918,"topic_id":"DBMS_T35","topic_text":"Functional dependency inference rules","chunk_id":"DB_C105","chunk_text":"Normalization decomposes relations.","label":0}
+
+{"idx":919,"topic_id":"CN_T34","topic_text":"OSI model layers","chunk_id":"CN_C100","chunk_text":"The OSI model consists of seven layers, each responsible for specific network functions.","label":1}
+{"idx":920,"topic_id":"CN_T34","topic_text":"OSI model layers","chunk_id":"CN_C101","chunk_text":"TCP/IP model has fewer layers.","label":0}
+{"idx":921,"topic_id":"CN_T34","topic_text":"OSI model layers","chunk_id":"CN_C102","chunk_text":"Routing occurs at network layer.","label":0}
+
+{"idx":922,"topic_id":"CN_T35","topic_text":"Subnetting and CIDR","chunk_id":"CN_C103","chunk_text":"Subnetting and CIDR divide IP address space efficiently using variable-length prefixes.","label":1}
+{"idx":923,"topic_id":"CN_T35","topic_text":"Subnetting and CIDR","chunk_id":"CN_C104","chunk_text":"NAT conserves addresses.","label":0}
+{"idx":924,"topic_id":"CN_T35","topic_text":"Subnetting and CIDR","chunk_id":"CN_C105","chunk_text":"ARP resolves addresses.","label":0}
+
+{"idx":925,"topic_id":"CO_T25","topic_text":"Instruction cycle phases","chunk_id":"CO_C71","chunk_text":"Instruction cycle phases include fetch, decode, execute and write-back operations.","label":1}
+{"idx":926,"topic_id":"CO_T25","topic_text":"Instruction cycle phases","chunk_id":"CO_C72","chunk_text":"Pipelining overlaps phases.","label":0}
+{"idx":927,"topic_id":"CO_T25","topic_text":"Instruction cycle phases","chunk_id":"CO_C73","chunk_text":"Cache stores data.","label":0}
+
+{"idx":928,"topic_id":"CO_T26","topic_text":"RISC vs CISC architectures","chunk_id":"CO_C74","chunk_text":"RISC architectures use simple instructions, while CISC architectures use complex instructions.","label":1}
+{"idx":929,"topic_id":"CO_T26","topic_text":"RISC vs CISC architectures","chunk_id":"CO_C75","chunk_text":"Superscalar processors issue multiple instructions.","label":0}
+{"idx":930,"topic_id":"CO_T26","topic_text":"RISC vs CISC architectures","chunk_id":"CO_C76","chunk_text":"Pipeline hazards reduce performance.","label":0}
+
+{"idx":931,"topic_id":"SE_T33","topic_text":"Software quality attributes","chunk_id":"SE_C97","chunk_text":"Software quality attributes include reliability, usability, efficiency, maintainability and portability.","label":1}
+{"idx":932,"topic_id":"SE_T33","topic_text":"Software quality attributes","chunk_id":"SE_C98","chunk_text":"Metrics quantify attributes.","label":0}
+{"idx":933,"topic_id":"SE_T33","topic_text":"Software quality attributes","chunk_id":"SE_C99","chunk_text":"Testing validates correctness.","label":0}
+
+{"idx":934,"topic_id":"SE_T34","topic_text":"Agile manifesto principles","chunk_id":"SE_C100","chunk_text":"Agile manifesto principles emphasize individuals, working software, customer collaboration and adaptability.","label":1}
+{"idx":935,"topic_id":"SE_T34","topic_text":"Agile manifesto principles","chunk_id":"SE_C101","chunk_text":"Scrum uses sprints.","label":0}
+{"idx":936,"topic_id":"SE_T34","topic_text":"Agile manifesto principles","chunk_id":"SE_C102","chunk_text":"XP promotes practices.","label":0}
+
+{"idx":937,"topic_id":"AI_T21","topic_text":"Uncertainty in artificial intelligence","chunk_id":"AI_C60","chunk_text":"Uncertainty in AI is handled using probability theory, Bayesian networks and fuzzy logic.","label":1}
+{"idx":938,"topic_id":"AI_T21","topic_text":"Uncertainty in artificial intelligence","chunk_id":"AI_C61","chunk_text":"Search explores deterministic states.","label":0}
+{"idx":939,"topic_id":"AI_T21","topic_text":"Uncertainty in artificial intelligence","chunk_id":"AI_C62","chunk_text":"Planning sequences actions.","label":0}
+
+{"idx":940,"topic_id":"ML_T20","topic_text":"Overfitting prevention techniques","chunk_id":"ML_C57","chunk_text":"Overfitting prevention techniques include regularization, cross-validation and early stopping.","label":1}
+{"idx":941,"topic_id":"ML_T20","topic_text":"Overfitting prevention techniques","chunk_id":"ML_C58","chunk_text":"Feature scaling normalizes inputs.","label":0}
+{"idx":942,"topic_id":"ML_T20","topic_text":"Overfitting prevention techniques","chunk_id":"ML_C59","chunk_text":"Gradient descent updates weights.","label":0}
+
+{"idx":943,"topic_id":"CD_T12","topic_text":"Register allocation techniques","chunk_id":"CD_C34","chunk_text":"Register allocation techniques assign variables to limited CPU registers to minimize memory access.","label":1}
+{"idx":944,"topic_id":"CD_T12","topic_text":"Register allocation techniques","chunk_id":"CD_C35","chunk_text":"Instruction scheduling reorders code.","label":0}
+{"idx":945,"topic_id":"CD_T12","topic_text":"Register allocation techniques","chunk_id":"CD_C36","chunk_text":"Lexical analysis tokenizes input.","label":0}
+
+{"idx":946,"topic_id":"TOC_T13","topic_text":"Complexity class relationships","chunk_id":"TOC_C34","chunk_text":"Complexity class relationships describe containments such as P ⊆ NP ⊆ PSPACE.","label":1}
+{"idx":947,"topic_id":"TOC_T13","topic_text":"Complexity class relationships","chunk_id":"TOC_C35","chunk_text":"NP-complete problems are hard.","label":0}
+{"idx":948,"topic_id":"TOC_T13","topic_text":"Complexity class relationships","chunk_id":"TOC_C36","chunk_text":"Decidability studies halting.","label":0}
+
+{"idx":949,"topic_id":"TOC_T14","topic_text":"Polynomial-time reductions","chunk_id":"TOC_C37","chunk_text":"Polynomial-time reductions transform one problem to another to show NP-completeness.","label":1}
+{"idx":950,"topic_id":"TOC_T14","topic_text":"Polynomial-time reductions","chunk_id":"TOC_C38","chunk_text":"Approximation algorithms solve NP-hard problems.","label":0}
+
+{"idx":951,"topic_id":"DS_T48","topic_text":"Backtracking technique","chunk_id":"DS_C133","chunk_text":"Backtracking systematically explores solution spaces by making choices and undoing them when constraints are violated.","label":1}
+{"idx":952,"topic_id":"DS_T48","topic_text":"Backtracking technique","chunk_id":"DS_C134","chunk_text":"Dynamic programming stores subproblem results.","label":0}
+{"idx":953,"topic_id":"DS_T48","topic_text":"Backtracking technique","chunk_id":"DS_C135","chunk_text":"Greedy algorithms choose locally optimal solutions.","label":0}
+
+{"idx":954,"topic_id":"DS_T49","topic_text":"Branch and bound method","chunk_id":"DS_C136","chunk_text":"Branch and bound improves backtracking by pruning search space using bounds on solution quality.","label":1}
+{"idx":955,"topic_id":"DS_T49","topic_text":"Branch and bound method","chunk_id":"DS_C137","chunk_text":"Divide and conquer splits problems.","label":0}
+{"idx":956,"topic_id":"DS_T49","topic_text":"Branch and bound method","chunk_id":"DS_C138","chunk_text":"Heuristics guide search.","label":0}
+
+{"idx":957,"topic_id":"OS_T36","topic_text":"Memory protection mechanisms","chunk_id":"OS_C106","chunk_text":"Memory protection mechanisms prevent unauthorized access using base-limit registers and paging protection bits.","label":1}
+{"idx":958,"topic_id":"OS_T36","topic_text":"Memory protection mechanisms","chunk_id":"OS_C107","chunk_text":"Virtual memory extends address space.","label":0}
+{"idx":959,"topic_id":"OS_T36","topic_text":"Memory protection mechanisms","chunk_id":"OS_C108","chunk_text":"Segmentation supports logical memory.","label":0}
+
+{"idx":960,"topic_id":"OS_T37","topic_text":"File allocation methods","chunk_id":"OS_C109","chunk_text":"File allocation methods such as contiguous, linked and indexed allocation determine how files are stored on disk.","label":1}
+{"idx":961,"topic_id":"OS_T37","topic_text":"File allocation methods","chunk_id":"OS_C110","chunk_text":"Disk scheduling optimizes I/O.","label":0}
+{"idx":962,"topic_id":"OS_T37","topic_text":"File allocation methods","chunk_id":"OS_C111","chunk_text":"Directory structures organize files.","label":0}
+
+{"idx":963,"topic_id":"DBMS_T36","topic_text":"Database recovery techniques","chunk_id":"DB_C106","chunk_text":"Database recovery techniques restore consistent state using logs, checkpoints and undo-redo operations.","label":1}
+{"idx":964,"topic_id":"DBMS_T36","topic_text":"Database recovery techniques","chunk_id":"DB_C107","chunk_text":"Concurrency control ensures isolation.","label":0}
+{"idx":965,"topic_id":"DBMS_T36","topic_text":"Database recovery techniques","chunk_id":"DB_C108","chunk_text":"Index maintenance updates structures.","label":0}
+
+{"idx":966,"topic_id":"DBMS_T37","topic_text":"Distributed database transparency","chunk_id":"DB_C109","chunk_text":"Distributed database transparency hides distribution details such as location and fragmentation from users.","label":1}
+{"idx":967,"topic_id":"DBMS_T37","topic_text":"Distributed database transparency","chunk_id":"DB_C110","chunk_text":"Replication improves availability.","label":0}
+{"idx":968,"topic_id":"DBMS_T37","topic_text":"Distributed database transparency","chunk_id":"DB_C111","chunk_text":"Query optimization selects plans.","label":0}
+
+{"idx":969,"topic_id":"CN_T36","topic_text":"Transport layer services","chunk_id":"CN_C106","chunk_text":"Transport layer services provide reliable or unreliable end-to-end communication and flow control.","label":1}
+{"idx":970,"topic_id":"CN_T36","topic_text":"Transport layer services","chunk_id":"CN_C107","chunk_text":"Network layer routes packets.","label":0}
+{"idx":971,"topic_id":"CN_T36","topic_text":"Transport layer services","chunk_id":"CN_C108","chunk_text":"Application layer supports protocols.","label":0}
+
+{"idx":972,"topic_id":"CN_T37","topic_text":"Application layer protocols","chunk_id":"CN_C109","chunk_text":"Application layer protocols such as HTTP, FTP and SMTP support user-level network services.","label":1}
+{"idx":973,"topic_id":"CN_T37","topic_text":"Application layer protocols","chunk_id":"CN_C110","chunk_text":"Transport layer ensures delivery.","label":0}
+{"idx":974,"topic_id":"CN_T37","topic_text":"Application layer protocols","chunk_id":"CN_C111","chunk_text":"Session layer manages dialogs.","label":0}
+
+{"idx":975,"topic_id":"CO_T27","topic_text":"Addressing modes","chunk_id":"CO_C77","chunk_text":"Addressing modes define how operands are accessed using immediate, direct, indirect and indexed addressing.","label":1}
+{"idx":976,"topic_id":"CO_T27","topic_text":"Addressing modes","chunk_id":"CO_C78","chunk_text":"Instruction formats define layout.","label":0}
+{"idx":977,"topic_id":"CO_T27","topic_text":"Addressing modes","chunk_id":"CO_C79","chunk_text":"ALU performs operations.","label":0}
+
+{"idx":978,"topic_id":"CO_T28","topic_text":"Multiprocessor systems","chunk_id":"CO_C80","chunk_text":"Multiprocessor systems use multiple CPUs to increase throughput and reliability.","label":1}
+{"idx":979,"topic_id":"CO_T28","topic_text":"Multiprocessor systems","chunk_id":"CO_C81","chunk_text":"Pipeline parallelism overlaps stages.","label":0}
+{"idx":980,"topic_id":"CO_T28","topic_text":"Multiprocessor systems","chunk_id":"CO_C82","chunk_text":"Cache coherence maintains consistency.","label":0}
+
+{"idx":981,"topic_id":"SE_T35","topic_text":"Software process models comparison","chunk_id":"SE_C103","chunk_text":"Software process models such as Waterfall, Spiral and Agile differ in risk handling and flexibility.","label":1}
+{"idx":982,"topic_id":"SE_T35","topic_text":"Software process models comparison","chunk_id":"SE_C104","chunk_text":"Spiral emphasizes risk analysis.","label":0}
+{"idx":983,"topic_id":"SE_T35","topic_text":"Software process models comparison","chunk_id":"SE_C105","chunk_text":"Agile supports iteration.","label":0}
+
+{"idx":984,"topic_id":"SE_T36","topic_text":"Software testing strategies","chunk_id":"SE_C106","chunk_text":"Software testing strategies include unit, integration, system and regression testing.","label":1}
+{"idx":985,"topic_id":"SE_T36","topic_text":"Software testing strategies","chunk_id":"SE_C107","chunk_text":"Verification checks correctness.","label":0}
+{"idx":986,"topic_id":"SE_T36","topic_text":"Software testing strategies","chunk_id":"SE_C108","chunk_text":"Debugging fixes defects.","label":0}
+
+{"idx":987,"topic_id":"AI_T22","topic_text":"Machine learning vs artificial intelligence","chunk_id":"AI_C63","chunk_text":"Machine learning is a subset of artificial intelligence focused on learning patterns from data.","label":1}
+{"idx":988,"topic_id":"AI_T22","topic_text":"Machine learning vs artificial intelligence","chunk_id":"AI_C64","chunk_text":"Expert systems encode rules.","label":0}
+{"idx":989,"topic_id":"AI_T22","topic_text":"Machine learning vs artificial intelligence","chunk_id":"AI_C65","chunk_text":"Search explores state spaces.","label":0}
+
+{"idx":990,"topic_id":"ML_T21","topic_text":"Principal component analysis","chunk_id":"ML_C60","chunk_text":"Principal component analysis reduces dimensionality by projecting data onto orthogonal principal components.","label":1}
+{"idx":991,"topic_id":"ML_T21","topic_text":"Principal component analysis","chunk_id":"ML_C61","chunk_text":"Feature selection chooses variables.","label":0}
+{"idx":992,"topic_id":"ML_T21","topic_text":"Principal component analysis","chunk_id":"ML_C62","chunk_text":"Normalization scales features.","label":0}
+
+{"idx":993,"topic_id":"CD_T13","topic_text":"Code generation issues","chunk_id":"CD_C37","chunk_text":"Code generation issues include instruction selection, register allocation and instruction scheduling.","label":1}
+{"idx":994,"topic_id":"CD_T13","topic_text":"Code generation issues","chunk_id":"CD_C38","chunk_text":"Intermediate code is platform-independent.","label":0}
+{"idx":995,"topic_id":"CD_T13","topic_text":"Code generation issues","chunk_id":"CD_C39","chunk_text":"Parsing checks grammar.","label":0}
+
+{"idx":996,"topic_id":"TOC_T15","topic_text":"PSPACE-complete problems","chunk_id":"TOC_C40","chunk_text":"PSPACE-complete problems are solvable using polynomial space and are believed to be harder than NP-complete problems.","label":1}
+{"idx":997,"topic_id":"TOC_T15","topic_text":"PSPACE-complete problems","chunk_id":"TOC_C41","chunk_text":"NP-complete problems are in NP.","label":0}
+{"idx":998,"topic_id":"TOC_T15","topic_text":"PSPACE-complete problems","chunk_id":"TOC_C42","chunk_text":"Decidability concerns halting.","label":0}
+
+{"idx":999,"topic_id":"TOC_T16","topic_text":"Polynomial hierarchy","chunk_id":"TOC_C43","chunk_text":"Polynomial hierarchy generalizes NP and co-NP using alternating quantifiers.","label":1}
+{"idx":1000,"topic_id":"TOC_T16","topic_text":"Polynomial hierarchy","chunk_id":"TOC_C44","chunk_text":"Polynomial-time reductions relate problems.","label":0}

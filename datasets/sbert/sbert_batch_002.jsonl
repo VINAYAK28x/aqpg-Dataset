@@ -1,0 +1,133 @@
+{"idx":101,"topic_id":"OS_T6","topic_text":"Process synchronization mechanisms","chunk_id":"OS_C16","chunk_text":"Process synchronization ensures correct execution of concurrent processes using mechanisms such as semaphores, mutex locks and monitors.","label":1}
+{"idx":102,"topic_id":"OS_T6","topic_text":"Process synchronization mechanisms","chunk_id":"OS_C17","chunk_text":"CPU scheduling algorithms determine the order of process execution.","label":0}
+{"idx":103,"topic_id":"OS_T6","topic_text":"Process synchronization mechanisms","chunk_id":"OS_C18","chunk_text":"Deadlock avoidance keeps the system in a safe state.","label":0}
+
+{"idx":104,"topic_id":"OS_T7","topic_text":"Critical section problem","chunk_id":"OS_C19","chunk_text":"The critical section problem requires that mutual exclusion, progress and bounded waiting conditions are satisfied to ensure safe resource sharing.","label":1}
+{"idx":105,"topic_id":"OS_T7","topic_text":"Critical section problem","chunk_id":"OS_C20","chunk_text":"Race conditions occur due to unsynchronized access to shared data.","label":0}
+{"idx":106,"topic_id":"OS_T7","topic_text":"Critical section problem","chunk_id":"OS_C21","chunk_text":"Thread scheduling improves CPU utilization.","label":0}
+
+{"idx":107,"topic_id":"DBMS_T6","topic_text":"Concurrency control techniques","chunk_id":"DB_C16","chunk_text":"Concurrency control techniques such as locking and timestamp ordering ensure isolation among transactions.","label":1}
+{"idx":108,"topic_id":"DBMS_T6","topic_text":"Concurrency control techniques","chunk_id":"DB_C17","chunk_text":"Indexes improve query performance.","label":0}
+{"idx":109,"topic_id":"DBMS_T6","topic_text":"Concurrency control techniques","chunk_id":"DB_C18","chunk_text":"Normalization reduces data redundancy.","label":0}
+
+{"idx":110,"topic_id":"DBMS_T7","topic_text":"Recovery techniques in databases","chunk_id":"DB_C19","chunk_text":"Database recovery techniques use logs and checkpoints to restore consistency after system failures.","label":1}
+{"idx":111,"topic_id":"DBMS_T7","topic_text":"Recovery techniques in databases","chunk_id":"DB_C20","chunk_text":"Views provide abstraction of database tables.","label":0}
+{"idx":112,"topic_id":"DBMS_T7","topic_text":"Recovery techniques in databases","chunk_id":"DB_C21","chunk_text":"Triggers execute automatically on database events.","label":0}
+
+{"idx":113,"topic_id":"CN_T6","topic_text":"Congestion control vs flow control","chunk_id":"CN_C16","chunk_text":"Flow control prevents sender from overwhelming receiver, while congestion control prevents network overload.","label":1}
+{"idx":114,"topic_id":"CN_T6","topic_text":"Congestion control vs flow control","chunk_id":"CN_C17","chunk_text":"Error detection identifies corrupted frames.","label":0}
+{"idx":115,"topic_id":"CN_T6","topic_text":"Congestion control vs flow control","chunk_id":"CN_C18","chunk_text":"Routing algorithms determine packet paths.","label":0}
+
+{"idx":116,"topic_id":"CN_T7","topic_text":"Distance vector routing algorithm","chunk_id":"CN_C19","chunk_text":"Distance vector routing uses Bellman-Ford algorithm and periodic updates to compute shortest paths.","label":1}
+{"idx":117,"topic_id":"CN_T7","topic_text":"Distance vector routing algorithm","chunk_id":"CN_C20","chunk_text":"Link state routing maintains a complete network topology.","label":0}
+{"idx":118,"topic_id":"CN_T7","topic_text":"Distance vector routing algorithm","chunk_id":"CN_C21","chunk_text":"ARP resolves IP addresses to MAC addresses.","label":0}
+
+{"idx":119,"topic_id":"AI_T3","topic_text":"Adversarial search and game playing","chunk_id":"AI_C7","chunk_text":"Adversarial search models competitive environments using minimax algorithm and alpha-beta pruning.","label":1}
+{"idx":120,"topic_id":"AI_T3","topic_text":"Adversarial search and game playing","chunk_id":"AI_C8","chunk_text":"Heuristic search explores state spaces efficiently.","label":0}
+{"idx":121,"topic_id":"AI_T3","topic_text":"Adversarial search and game playing","chunk_id":"AI_C9","chunk_text":"Reinforcement learning learns from rewards.","label":0}
+
+{"idx":122,"topic_id":"ML_T3","topic_text":"Bias-variance tradeoff","chunk_id":"ML_C6","chunk_text":"The bias-variance tradeoff explains the balance between model complexity and generalization error.","label":1}
+{"idx":123,"topic_id":"ML_T3","topic_text":"Bias-variance tradeoff","chunk_id":"ML_C7","chunk_text":"Overfitting occurs when a model memorizes training data.","label":0}
+{"idx":124,"topic_id":"ML_T3","topic_text":"Bias-variance tradeoff","chunk_id":"ML_C8","chunk_text":"Gradient descent minimizes loss functions.","label":0}
+
+{"idx":125,"topic_id":"SE_T4","topic_text":"Software design patterns","chunk_id":"SE_C10","chunk_text":"Software design patterns such as Singleton, Factory and Observer provide reusable solutions to common design problems.","label":1}
+{"idx":126,"topic_id":"SE_T4","topic_text":"Software design patterns","chunk_id":"SE_C11","chunk_text":"Software testing validates functionality.","label":0}
+{"idx":127,"topic_id":"SE_T4","topic_text":"Software design patterns","chunk_id":"SE_C12","chunk_text":"Requirement analysis gathers user needs.","label":0}
+
+{"idx":128,"topic_id":"SE_T5","topic_text":"Software maintenance and evolution","chunk_id":"SE_C13","chunk_text":"Software maintenance includes corrective, adaptive, perfective and preventive changes after deployment.","label":1}
+{"idx":129,"topic_id":"SE_T5","topic_text":"Software maintenance and evolution","chunk_id":"SE_C14","chunk_text":"Project scheduling allocates resources.","label":0}
+{"idx":130,"topic_id":"SE_T5","topic_text":"Software maintenance and evolution","chunk_id":"SE_C15","chunk_text":"Cost estimation predicts development effort.","label":0}
+
+{"idx":131,"topic_id":"CO_T3","topic_text":"Instruction level parallelism","chunk_id":"CO_C7","chunk_text":"Instruction level parallelism exploits overlapping instruction execution using pipelining and superscalar architectures.","label":1}
+{"idx":132,"topic_id":"CO_T3","topic_text":"Instruction level parallelism","chunk_id":"CO_C8","chunk_text":"Cache coherence maintains consistency across caches.","label":0}
+{"idx":133,"topic_id":"CO_T3","topic_text":"Instruction level parallelism","chunk_id":"CO_C9","chunk_text":"Virtual memory supports large address spaces.","label":0}
+
+{"idx":134,"topic_id":"SEC_T2","topic_text":"Authentication and authorization mechanisms","chunk_id":"SEC_C4","chunk_text":"Authentication verifies user identity, while authorization controls access to resources using roles and permissions.","label":1}
+{"idx":135,"topic_id":"SEC_T2","topic_text":"Authentication and authorization mechanisms","chunk_id":"SEC_C5","chunk_text":"Encryption ensures confidentiality of data.","label":0}
+{"idx":136,"topic_id":"SEC_T2","topic_text":"Authentication and authorization mechanisms","chunk_id":"SEC_C6","chunk_text":"Firewalls filter network traffic.","label":0}
+
+{"idx":137,"topic_id":"CLOUD_T2","topic_text":"Virtualization technologies","chunk_id":"CL_C4","chunk_text":"Virtualization technologies such as hypervisors enable multiple virtual machines to run on a single physical host.","label":1}
+{"idx":138,"topic_id":"CLOUD_T2","topic_text":"Virtualization technologies","chunk_id":"CL_C5","chunk_text":"Load balancing distributes workload.","label":0}
+{"idx":139,"topic_id":"CLOUD_T2","topic_text":"Virtualization technologies","chunk_id":"CL_C6","chunk_text":"Containerization packages applications.","label":0}
+
+{"idx":140,"topic_id":"DS_T6","topic_text":"Dynamic programming paradigm","chunk_id":"DS_C15","chunk_text":"Dynamic programming solves problems by breaking them into overlapping subproblems and storing intermediate results.","label":1}
+{"idx":141,"topic_id":"DS_T6","topic_text":"Dynamic programming paradigm","chunk_id":"DS_C16","chunk_text":"Greedy algorithms make locally optimal choices.","label":0}
+{"idx":142,"topic_id":"DS_T6","topic_text":"Dynamic programming paradigm","chunk_id":"DS_C17","chunk_text":"Divide and conquer splits problems recursively.","label":0}
+
+{"idx":143,"topic_id":"DS_T7","topic_text":"Amortized analysis","chunk_id":"DS_C18","chunk_text":"Amortized analysis averages the cost of operations over a sequence to determine overall performance.","label":1}
+{"idx":144,"topic_id":"DS_T7","topic_text":"Amortized analysis","chunk_id":"DS_C19","chunk_text":"Worst-case analysis considers maximum cost.","label":0}
+{"idx":145,"topic_id":"DS_T7","topic_text":"Amortized analysis","chunk_id":"DS_C20","chunk_text":"Average-case analysis estimates expected cost.","label":0}
+
+{"idx":146,"topic_id":"WT_T3","topic_text":"RESTful web services","chunk_id":"WT_C6","chunk_text":"RESTful web services use stateless communication, resource-based URIs and HTTP methods.","label":1}
+{"idx":147,"topic_id":"WT_T3","topic_text":"RESTful web services","chunk_id":"WT_C7","chunk_text":"SOAP uses XML-based messaging.","label":0}
+{"idx":148,"topic_id":"WT_T3","topic_text":"RESTful web services","chunk_id":"WT_C8","chunk_text":"Session management maintains user state.","label":0}
+
+{"idx":149,"topic_id":"AI_T4","topic_text":"Expert systems architecture","chunk_id":"AI_C10","chunk_text":"Expert systems consist of a knowledge base, inference engine and explanation system to mimic human decision-making.","label":1}
+{"idx":150,"topic_id":"AI_T4","topic_text":"Expert systems architecture","chunk_id":"AI_C11","chunk_text":"Machine learning models learn patterns from data.","label":0}
+
+{"idx":151,"topic_id":"OS_T8","topic_text":"Classical synchronization problems","chunk_id":"OS_C22","chunk_text":"Classical synchronization problems such as producer-consumer, readers-writers and dining philosophers illustrate coordination issues in concurrent systems.","label":1}
+{"idx":152,"topic_id":"OS_T8","topic_text":"Classical synchronization problems","chunk_id":"OS_C23","chunk_text":"Semaphores provide signaling mechanisms between processes.","label":0}
+{"idx":153,"topic_id":"OS_T8","topic_text":"Classical synchronization problems","chunk_id":"OS_C24","chunk_text":"Deadlock detection identifies cycles in resource allocation graphs.","label":0}
+
+{"idx":154,"topic_id":"DBMS_T8","topic_text":"Query optimization techniques","chunk_id":"DB_C22","chunk_text":"Query optimization selects efficient execution plans using cost-based and rule-based approaches.","label":1}
+{"idx":155,"topic_id":"DBMS_T8","topic_text":"Query optimization techniques","chunk_id":"DB_C23","chunk_text":"Indexes speed up query execution.","label":0}
+{"idx":156,"topic_id":"DBMS_T8","topic_text":"Query optimization techniques","chunk_id":"DB_C24","chunk_text":"Normalization organizes relations to reduce redundancy.","label":0}
+
+{"idx":157,"topic_id":"CN_T8","topic_text":"Network security mechanisms","chunk_id":"CN_C22","chunk_text":"Network security mechanisms include firewalls, intrusion detection systems and secure communication protocols.","label":1}
+{"idx":158,"topic_id":"CN_T8","topic_text":"Network security mechanisms","chunk_id":"CN_C23","chunk_text":"Routing protocols determine packet forwarding paths.","label":0}
+{"idx":159,"topic_id":"CN_T8","topic_text":"Network security mechanisms","chunk_id":"CN_C24","chunk_text":"Error control ensures reliable transmission.","label":0}
+
+{"idx":160,"topic_id":"AI_T5","topic_text":"Machine learning vs artificial intelligence","chunk_id":"AI_C12","chunk_text":"Artificial intelligence is a broader field that includes machine learning as a subset focused on data-driven learning.","label":1}
+{"idx":161,"topic_id":"AI_T5","topic_text":"Machine learning vs artificial intelligence","chunk_id":"AI_C13","chunk_text":"Expert systems use rule-based reasoning.","label":0}
+{"idx":162,"topic_id":"AI_T5","topic_text":"Machine learning vs artificial intelligence","chunk_id":"AI_C14","chunk_text":"Neural networks learn representations through layers.","label":0}
+
+{"idx":163,"topic_id":"ML_T4","topic_text":"Model evaluation metrics","chunk_id":"ML_C9","chunk_text":"Model evaluation metrics such as accuracy, precision, recall and F1-score measure classifier performance.","label":1}
+{"idx":164,"topic_id":"ML_T4","topic_text":"Model evaluation metrics","chunk_id":"ML_C10","chunk_text":"Cross-validation estimates generalization error.","label":0}
+{"idx":165,"topic_id":"ML_T4","topic_text":"Model evaluation metrics","chunk_id":"ML_C11","chunk_text":"Gradient descent optimizes loss functions.","label":0}
+
+{"idx":166,"topic_id":"SE_T6","topic_text":"Software quality attributes","chunk_id":"SE_C16","chunk_text":"Software quality attributes include reliability, maintainability, usability and efficiency.","label":1}
+{"idx":167,"topic_id":"SE_T6","topic_text":"Software quality attributes","chunk_id":"SE_C17","chunk_text":"Software testing validates correctness.","label":0}
+{"idx":168,"topic_id":"SE_T6","topic_text":"Software quality attributes","chunk_id":"SE_C18","chunk_text":"Requirement analysis defines system needs.","label":0}
+
+{"idx":169,"topic_id":"CO_T4","topic_text":"Cache coherence protocols","chunk_id":"CO_C10","chunk_text":"Cache coherence protocols such as MESI maintain consistency among multiple cache copies in multiprocessor systems.","label":1}
+{"idx":170,"topic_id":"CO_T4","topic_text":"Cache coherence protocols","chunk_id":"CO_C11","chunk_text":"Instruction pipelining improves throughput.","label":0}
+{"idx":171,"topic_id":"CO_T4","topic_text":"Cache coherence protocols","chunk_id":"CO_C12","chunk_text":"Virtual memory supports demand paging.","label":0}
+
+{"idx":172,"topic_id":"SEC_T3","topic_text":"Public key cryptography","chunk_id":"SEC_C7","chunk_text":"Public key cryptography uses asymmetric key pairs for encryption, digital signatures and secure key exchange.","label":1}
+{"idx":173,"topic_id":"SEC_T3","topic_text":"Public key cryptography","chunk_id":"SEC_C8","chunk_text":"Symmetric cryptography uses a single shared key.","label":0}
+{"idx":174,"topic_id":"SEC_T3","topic_text":"Public key cryptography","chunk_id":"SEC_C9","chunk_text":"Hash functions ensure data integrity.","label":0}
+
+{"idx":175,"topic_id":"CLOUD_T3","topic_text":"Cloud deployment models","chunk_id":"CL_C7","chunk_text":"Cloud deployment models include public, private, hybrid and community clouds.","label":1}
+{"idx":176,"topic_id":"CLOUD_T3","topic_text":"Cloud deployment models","chunk_id":"CL_C8","chunk_text":"Virtual machines abstract hardware.","label":0}
+{"idx":177,"topic_id":"CLOUD_T3","topic_text":"Cloud deployment models","chunk_id":"CL_C9","chunk_text":"Containers package applications.","label":0}
+
+{"idx":178,"topic_id":"DS_T8","topic_text":"Greedy algorithm characteristics","chunk_id":"DS_C21","chunk_text":"Greedy algorithms make locally optimal choices at each step hoping to achieve global optimality.","label":1}
+{"idx":179,"topic_id":"DS_T8","topic_text":"Greedy algorithm characteristics","chunk_id":"DS_C22","chunk_text":"Dynamic programming stores overlapping subproblem results.","label":0}
+{"idx":180,"topic_id":"DS_T8","topic_text":"Greedy algorithm characteristics","chunk_id":"DS_C23","chunk_text":"Backtracking explores all possible solutions.","label":0}
+
+{"idx":181,"topic_id":"WT_T4","topic_text":"Web application security threats","chunk_id":"WT_C9","chunk_text":"Web application security threats include SQL injection, cross-site scripting and CSRF attacks.","label":1}
+{"idx":182,"topic_id":"WT_T4","topic_text":"Web application security threats","chunk_id":"WT_C10","chunk_text":"HTTP methods define request actions.","label":0}
+{"idx":183,"topic_id":"WT_T4","topic_text":"Web application security threats","chunk_id":"WT_C11","chunk_text":"Cookies store client-side data.","label":0}
+
+{"idx":184,"topic_id":"AI_T6","topic_text":"Reinforcement learning concepts","chunk_id":"AI_C15","chunk_text":"Reinforcement learning trains agents through rewards and penalties using policies and value functions.","label":1}
+{"idx":185,"topic_id":"AI_T6","topic_text":"Reinforcement learning concepts","chunk_id":"AI_C16","chunk_text":"Supervised learning uses labeled data.","label":0}
+{"idx":186,"topic_id":"AI_T6","topic_text":"Reinforcement learning concepts","chunk_id":"AI_C17","chunk_text":"Unsupervised learning finds hidden patterns.","label":0}
+
+{"idx":187,"topic_id":"ML_T5","topic_text":"Clustering techniques","chunk_id":"ML_C12","chunk_text":"Clustering techniques such as k-means and hierarchical clustering group unlabeled data points.","label":1}
+{"idx":188,"topic_id":"ML_T5","topic_text":"Clustering techniques","chunk_id":"ML_C13","chunk_text":"Classification predicts discrete labels.","label":0}
+{"idx":189,"topic_id":"ML_T5","topic_text":"Clustering techniques","chunk_id":"ML_C14","chunk_text":"Regression predicts continuous values.","label":0}
+
+{"idx":190,"topic_id":"SE_T7","topic_text":"Risk management in software projects","chunk_id":"SE_C19","chunk_text":"Risk management identifies, analyzes and mitigates potential risks in software projects.","label":1}
+{"idx":191,"topic_id":"SE_T7","topic_text":"Risk management in software projects","chunk_id":"SE_C20","chunk_text":"Project scheduling allocates tasks.","label":0}
+{"idx":192,"topic_id":"SE_T7","topic_text":"Risk management in software projects","chunk_id":"SE_C21","chunk_text":"Quality assurance ensures standards.","label":0}
+
+{"idx":193,"topic_id":"CO_T5","topic_text":"RISC vs CISC architectures","chunk_id":"CO_C13","chunk_text":"RISC architectures use simple instructions, while CISC architectures support complex instructions.","label":1}
+{"idx":194,"topic_id":"CO_T5","topic_text":"RISC vs CISC architectures","chunk_id":"CO_C14","chunk_text":"Pipelining improves performance.","label":0}
+{"idx":195,"topic_id":"CO_T5","topic_text":"RISC vs CISC architectures","chunk_id":"CO_C15","chunk_text":"Cache memory stores frequently used data.","label":0}
+
+{"idx":196,"topic_id":"SEC_T4","topic_text":"Digital signatures and certificates","chunk_id":"SEC_C10","chunk_text":"Digital signatures provide authentication and non-repudiation using public key cryptography.","label":1}
+{"idx":197,"topic_id":"SEC_T4","topic_text":"Digital signatures and certificates","chunk_id":"SEC_C11","chunk_text":"Encryption ensures confidentiality.","label":0}
+{"idx":198,"topic_id":"SEC_T4","topic_text":"Digital signatures and certificates","chunk_id":"SEC_C12","chunk_text":"Access control restricts permissions.","label":0}
+
+{"idx":199,"topic_id":"CLOUD_T4","topic_text":"Scalability and elasticity in cloud computing","chunk_id":"CL_C10","chunk_text":"Scalability and elasticity allow cloud systems to dynamically adjust resources based on workload demand.","label":1}
+{"idx":200,"topic_id":"CLOUD_T4","topic_text":"Scalability and elasticity in cloud computing","chunk_id":"CL_C11","chunk_text":"Load balancing distributes traffic.","label":0}

@@ -1,0 +1,133 @@
+{"idx":201,"topic_id":"DS_T9","topic_text":"Linked list operations","chunk_id":"DS_C24","chunk_text":"Linked list operations include insertion, deletion and traversal. Nodes are connected using pointers and memory is allocated dynamically.","label":1}
+{"idx":202,"topic_id":"DS_T9","topic_text":"Linked list operations","chunk_id":"DS_C25","chunk_text":"Arrays store elements in contiguous memory locations.","label":0}
+{"idx":203,"topic_id":"DS_T9","topic_text":"Linked list operations","chunk_id":"DS_C26","chunk_text":"Stacks follow the LIFO principle.","label":0}
+
+{"idx":204,"topic_id":"DS_T10","topic_text":"Circular queue implementation","chunk_id":"DS_C27","chunk_text":"Circular queues reuse memory locations by wrapping around the array using modulo arithmetic.","label":1}
+{"idx":205,"topic_id":"DS_T10","topic_text":"Circular queue implementation","chunk_id":"DS_C28","chunk_text":"Linear queues may suffer from false overflow.","label":0}
+{"idx":206,"topic_id":"DS_T10","topic_text":"Circular queue implementation","chunk_id":"DS_C29","chunk_text":"Priority queues dequeue elements based on priority.","label":0}
+
+{"idx":207,"topic_id":"OS_T9","topic_text":"Thread synchronization","chunk_id":"OS_C25","chunk_text":"Thread synchronization ensures safe access to shared resources using mutexes and condition variables.","label":1}
+{"idx":208,"topic_id":"OS_T9","topic_text":"Thread synchronization","chunk_id":"OS_C26","chunk_text":"Process scheduling allocates CPU time.","label":0}
+{"idx":209,"topic_id":"OS_T9","topic_text":"Thread synchronization","chunk_id":"OS_C27","chunk_text":"Paging manages memory using fixed-size pages.","label":0}
+
+{"idx":210,"topic_id":"OS_T10","topic_text":"Inter-process communication mechanisms","chunk_id":"OS_C28","chunk_text":"Inter-process communication mechanisms include pipes, message queues, shared memory and sockets.","label":1}
+{"idx":211,"topic_id":"OS_T10","topic_text":"Inter-process communication mechanisms","chunk_id":"OS_C29","chunk_text":"Threads share address space within a process.","label":0}
+{"idx":212,"topic_id":"OS_T10","topic_text":"Inter-process communication mechanisms","chunk_id":"OS_C30","chunk_text":"Deadlocks occur due to resource contention.","label":0}
+
+{"idx":213,"topic_id":"DBMS_T9","topic_text":"Functional dependencies","chunk_id":"DB_C25","chunk_text":"Functional dependencies describe relationships between attributes and are used in normalization.","label":1}
+{"idx":214,"topic_id":"DBMS_T9","topic_text":"Functional dependencies","chunk_id":"DB_C26","chunk_text":"Indexes optimize query execution.","label":0}
+{"idx":215,"topic_id":"DBMS_T9","topic_text":"Functional dependencies","chunk_id":"DB_C27","chunk_text":"Triggers execute automatically on events.","label":0}
+
+{"idx":216,"topic_id":"DBMS_T10","topic_text":"Serializability in transactions","chunk_id":"DB_C28","chunk_text":"Serializability ensures concurrent transaction schedules produce the same result as some serial execution.","label":1}
+{"idx":217,"topic_id":"DBMS_T10","topic_text":"Serializability in transactions","chunk_id":"DB_C29","chunk_text":"ACID properties ensure transaction reliability.","label":0}
+{"idx":218,"topic_id":"DBMS_T10","topic_text":"Serializability in transactions","chunk_id":"DB_C30","chunk_text":"Recovery techniques handle system failures.","label":0}
+
+{"idx":219,"topic_id":"CN_T9","topic_text":"Transport layer services","chunk_id":"CN_C25","chunk_text":"The transport layer provides reliable and unreliable end-to-end communication using protocols like TCP and UDP.","label":1}
+{"idx":220,"topic_id":"CN_T9","topic_text":"Transport layer services","chunk_id":"CN_C26","chunk_text":"The network layer handles routing.","label":0}
+{"idx":221,"topic_id":"CN_T9","topic_text":"Transport layer services","chunk_id":"CN_C27","chunk_text":"The data link layer ensures frame delivery.","label":0}
+
+{"idx":222,"topic_id":"CN_T10","topic_text":"Sliding window protocol","chunk_id":"CN_C28","chunk_text":"Sliding window protocol allows multiple frames to be in transit, improving link utilization.","label":1}
+{"idx":223,"topic_id":"CN_T10","topic_text":"Sliding window protocol","chunk_id":"CN_C29","chunk_text":"Stop-and-wait sends one frame at a time.","label":0}
+{"idx":224,"topic_id":"CN_T10","topic_text":"Sliding window protocol","chunk_id":"CN_C30","chunk_text":"Congestion control manages network load.","label":0}
+
+{"idx":225,"topic_id":"SE_T8","topic_text":"Software architecture styles","chunk_id":"SE_C22","chunk_text":"Software architecture styles include layered, client-server, microservices and event-driven architectures.","label":1}
+{"idx":226,"topic_id":"SE_T8","topic_text":"Software architecture styles","chunk_id":"SE_C23","chunk_text":"Design patterns solve recurring design problems.","label":0}
+{"idx":227,"topic_id":"SE_T8","topic_text":"Software architecture styles","chunk_id":"SE_C24","chunk_text":"Software testing validates behavior.","label":0}
+
+{"idx":228,"topic_id":"CO_T6","topic_text":"Addressing modes","chunk_id":"CO_C16","chunk_text":"Addressing modes such as immediate, direct and indirect specify how operands are accessed in instructions.","label":1}
+{"idx":229,"topic_id":"CO_T6","topic_text":"Addressing modes","chunk_id":"CO_C17","chunk_text":"Instruction pipelining overlaps execution stages.","label":0}
+{"idx":230,"topic_id":"CO_T6","topic_text":"Addressing modes","chunk_id":"CO_C18","chunk_text":"Cache memory stores frequently accessed data.","label":0}
+
+{"idx":231,"topic_id":"AI_T7","topic_text":"Knowledge-based agents","chunk_id":"AI_C18","chunk_text":"Knowledge-based agents use explicit knowledge representation and inference to decide actions.","label":1}
+{"idx":232,"topic_id":"AI_T7","topic_text":"Knowledge-based agents","chunk_id":"AI_C19","chunk_text":"Search agents explore state spaces.","label":0}
+{"idx":233,"topic_id":"AI_T7","topic_text":"Knowledge-based agents","chunk_id":"AI_C20","chunk_text":"Learning agents improve performance over time.","label":0}
+
+{"idx":234,"topic_id":"ML_T6","topic_text":"Feature selection techniques","chunk_id":"ML_C15","chunk_text":"Feature selection techniques reduce dimensionality by selecting relevant attributes using filter and wrapper methods.","label":1}
+{"idx":235,"topic_id":"ML_T6","topic_text":"Feature selection techniques","chunk_id":"ML_C16","chunk_text":"Feature extraction transforms input space.","label":0}
+{"idx":236,"topic_id":"ML_T6","topic_text":"Feature selection techniques","chunk_id":"ML_C17","chunk_text":"Model evaluation measures performance.","label":0}
+
+{"idx":237,"topic_id":"WT_T5","topic_text":"Session management techniques","chunk_id":"WT_C12","chunk_text":"Session management techniques use cookies, URL rewriting and server-side sessions to maintain state.","label":1}
+{"idx":238,"topic_id":"WT_T5","topic_text":"Session management techniques","chunk_id":"WT_C13","chunk_text":"HTTP is stateless by design.","label":0}
+{"idx":239,"topic_id":"WT_T5","topic_text":"Session management techniques","chunk_id":"WT_C14","chunk_text":"Authentication verifies identity.","label":0}
+
+{"idx":240,"topic_id":"SEC_T5","topic_text":"Access control models","chunk_id":"SEC_C13","chunk_text":"Access control models such as DAC, MAC and RBAC regulate permissions in secure systems.","label":1}
+{"idx":241,"topic_id":"SEC_T5","topic_text":"Access control models","chunk_id":"SEC_C14","chunk_text":"Encryption protects data confidentiality.","label":0}
+{"idx":242,"topic_id":"SEC_T5","topic_text":"Access control models","chunk_id":"SEC_C15","chunk_text":"Firewalls filter traffic.","label":0}
+
+{"idx":243,"topic_id":"CLOUD_T5","topic_text":"Cloud resource management","chunk_id":"CL_C12","chunk_text":"Cloud resource management allocates compute, storage and network resources dynamically.","label":1}
+{"idx":244,"topic_id":"CLOUD_T5","topic_text":"Cloud resource management","chunk_id":"CL_C13","chunk_text":"Scalability adjusts capacity.","label":0}
+{"idx":245,"topic_id":"CLOUD_T5","topic_text":"Cloud resource management","chunk_id":"CL_C14","chunk_text":"Virtualization abstracts hardware.","label":0}
+
+{"idx":246,"topic_id":"DS_T11","topic_text":"Recursion and stack behavior","chunk_id":"DS_C30","chunk_text":"Recursion uses the call stack to store function activation records and return addresses.","label":1}
+{"idx":247,"topic_id":"DS_T11","topic_text":"Recursion and stack behavior","chunk_id":"DS_C31","chunk_text":"Iteration repeats instructions using loops.","label":0}
+{"idx":248,"topic_id":"DS_T11","topic_text":"Recursion and stack behavior","chunk_id":"DS_C32","chunk_text":"Tail recursion can be optimized.","label":0}
+
+{"idx":249,"topic_id":"CO_T7","topic_text":"Interrupt handling mechanisms","chunk_id":"CO_C19","chunk_text":"Interrupt handling mechanisms allow the CPU to respond to asynchronous events using interrupt service routines.","label":1}
+{"idx":250,"topic_id":"CO_T7","topic_text":"Interrupt handling mechanisms","chunk_id":"CO_C20","chunk_text":"Polling checks device status repeatedly.","label":0}
+
+{"idx":251,"topic_id":"OS_T11","topic_text":"Real-time operating systems characteristics","chunk_id":"OS_C31","chunk_text":"Real-time operating systems guarantee deterministic response times and use priority-based scheduling to meet deadlines.","label":1}
+{"idx":252,"topic_id":"OS_T11","topic_text":"Real-time operating systems characteristics","chunk_id":"OS_C32","chunk_text":"Batch operating systems execute jobs without user interaction.","label":0}
+{"idx":253,"topic_id":"OS_T11","topic_text":"Real-time operating systems characteristics","chunk_id":"OS_C33","chunk_text":"Time-sharing systems allow multiple users to share CPU.","label":0}
+
+{"idx":254,"topic_id":"DBMS_T11","topic_text":"Distributed database systems","chunk_id":"DB_C31","chunk_text":"Distributed database systems store data across multiple sites while maintaining transparency and consistency.","label":1}
+{"idx":255,"topic_id":"DBMS_T11","topic_text":"Distributed database systems","chunk_id":"DB_C32","chunk_text":"Centralized databases store all data at a single location.","label":0}
+{"idx":256,"topic_id":"DBMS_T11","topic_text":"Distributed database systems","chunk_id":"DB_C33","chunk_text":"Data warehousing supports analytical queries.","label":0}
+
+{"idx":257,"topic_id":"CN_T11","topic_text":"Quality of Service mechanisms","chunk_id":"CN_C31","chunk_text":"Quality of Service mechanisms manage bandwidth, delay and jitter using traffic shaping and scheduling.","label":1}
+{"idx":258,"topic_id":"CN_T11","topic_text":"Quality of Service mechanisms","chunk_id":"CN_C32","chunk_text":"Best-effort delivery provides no guarantees.","label":0}
+{"idx":259,"topic_id":"CN_T11","topic_text":"Quality of Service mechanisms","chunk_id":"CN_C33","chunk_text":"Error control detects corrupted frames.","label":0}
+
+{"idx":260,"topic_id":"AI_T8","topic_text":"Natural language processing basics","chunk_id":"AI_C21","chunk_text":"Natural language processing enables computers to understand and generate human language using techniques such as tokenization and parsing.","label":1}
+{"idx":261,"topic_id":"AI_T8","topic_text":"Natural language processing basics","chunk_id":"AI_C22","chunk_text":"Computer vision processes images and videos.","label":0}
+{"idx":262,"topic_id":"AI_T8","topic_text":"Natural language processing basics","chunk_id":"AI_C23","chunk_text":"Speech recognition converts audio to text.","label":0}
+
+{"idx":263,"topic_id":"ML_T7","topic_text":"Dimensionality reduction techniques","chunk_id":"ML_C18","chunk_text":"Dimensionality reduction techniques such as PCA reduce feature space while preserving variance.","label":1}
+{"idx":264,"topic_id":"ML_T7","topic_text":"Dimensionality reduction techniques","chunk_id":"ML_C19","chunk_text":"Feature selection chooses relevant attributes.","label":0}
+{"idx":265,"topic_id":"ML_T7","topic_text":"Dimensionality reduction techniques","chunk_id":"ML_C20","chunk_text":"Clustering groups unlabeled data.","label":0}
+
+{"idx":266,"topic_id":"SE_T9","topic_text":"Agile software development principles","chunk_id":"SE_C25","chunk_text":"Agile software development emphasizes iterative development, customer collaboration and adaptive planning.","label":1}
+{"idx":267,"topic_id":"SE_T9","topic_text":"Agile software development principles","chunk_id":"SE_C26","chunk_text":"Waterfall model follows sequential phases.","label":0}
+{"idx":268,"topic_id":"SE_T9","topic_text":"Agile software development principles","chunk_id":"SE_C27","chunk_text":"Spiral model incorporates risk analysis.","label":0}
+
+{"idx":269,"topic_id":"CO_T8","topic_text":"Memory hierarchy organization","chunk_id":"CO_C21","chunk_text":"Memory hierarchy organizes storage into registers, cache, main memory and secondary storage based on speed and cost.","label":1}
+{"idx":270,"topic_id":"CO_T8","topic_text":"Memory hierarchy organization","chunk_id":"CO_C22","chunk_text":"Pipelining overlaps instruction execution.","label":0}
+{"idx":271,"topic_id":"CO_T8","topic_text":"Memory hierarchy organization","chunk_id":"CO_C23","chunk_text":"Interrupts handle asynchronous events.","label":0}
+
+{"idx":272,"topic_id":"SEC_T6","topic_text":"Network attack types","chunk_id":"SEC_C16","chunk_text":"Network attack types include denial of service, man-in-the-middle and spoofing attacks.","label":1}
+{"idx":273,"topic_id":"SEC_T6","topic_text":"Network attack types","chunk_id":"SEC_C17","chunk_text":"Encryption protects data.","label":0}
+{"idx":274,"topic_id":"SEC_T6","topic_text":"Network attack types","chunk_id":"SEC_C18","chunk_text":"Authentication verifies identity.","label":0}
+
+{"idx":275,"topic_id":"CLOUD_T6","topic_text":"Serverless computing","chunk_id":"CL_C15","chunk_text":"Serverless computing allows developers to run code without managing servers using event-driven execution.","label":1}
+{"idx":276,"topic_id":"CLOUD_T6","topic_text":"Serverless computing","chunk_id":"CL_C16","chunk_text":"Virtual machines abstract hardware.","label":0}
+{"idx":277,"topic_id":"CLOUD_T6","topic_text":"Serverless computing","chunk_id":"CL_C17","chunk_text":"Containers package applications.","label":0}
+
+{"idx":278,"topic_id":"DS_T12","topic_text":"Tree traversal techniques","chunk_id":"DS_C33","chunk_text":"Tree traversal techniques include inorder, preorder and postorder traversal of binary trees.","label":1}
+{"idx":279,"topic_id":"DS_T12","topic_text":"Tree traversal techniques","chunk_id":"DS_C34","chunk_text":"Graph traversal uses BFS and DFS.","label":0}
+{"idx":280,"topic_id":"DS_T12","topic_text":"Tree traversal techniques","chunk_id":"DS_C35","chunk_text":"Heap operations support priority queues.","label":0}
+
+{"idx":281,"topic_id":"DS_T13","topic_text":"Divide and conquer strategy","chunk_id":"DS_C36","chunk_text":"Divide and conquer strategy solves problems by dividing them into smaller subproblems, solving them recursively and combining results.","label":1}
+{"idx":282,"topic_id":"DS_T13","topic_text":"Divide and conquer strategy","chunk_id":"DS_C37","chunk_text":"Dynamic programming stores overlapping results.","label":0}
+{"idx":283,"topic_id":"DS_T13","topic_text":"Divide and conquer strategy","chunk_id":"DS_C38","chunk_text":"Greedy algorithms choose locally optimal solutions.","label":0}
+
+{"idx":284,"topic_id":"WT_T6","topic_text":"Web service architectures","chunk_id":"WT_C15","chunk_text":"Web service architectures include REST and SOAP enabling interoperable communication.","label":1}
+{"idx":285,"topic_id":"WT_T6","topic_text":"Web service architectures","chunk_id":"WT_C16","chunk_text":"HTTP defines request methods.","label":0}
+{"idx":286,"topic_id":"WT_T6","topic_text":"Web service architectures","chunk_id":"WT_C17","chunk_text":"JSON formats data.","label":0}
+
+{"idx":287,"topic_id":"AI_T9","topic_text":"Planning algorithms","chunk_id":"AI_C24","chunk_text":"Planning algorithms generate sequences of actions to achieve goals using state-space search.","label":1}
+{"idx":288,"topic_id":"AI_T9","topic_text":"Planning algorithms","chunk_id":"AI_C25","chunk_text":"Search algorithms explore state spaces.","label":0}
+{"idx":289,"topic_id":"AI_T9","topic_text":"Planning algorithms","chunk_id":"AI_C26","chunk_text":"Reinforcement learning uses rewards.","label":0}
+
+{"idx":290,"topic_id":"ML_T8","topic_text":"Ensemble learning methods","chunk_id":"ML_C21","chunk_text":"Ensemble learning methods such as bagging and boosting combine multiple models to improve performance.","label":1}
+{"idx":291,"topic_id":"ML_T8","topic_text":"Ensemble learning methods","chunk_id":"ML_C22","chunk_text":"Single classifiers predict labels.","label":0}
+{"idx":292,"topic_id":"ML_T8","topic_text":"Ensemble learning methods","chunk_id":"ML_C23","chunk_text":"Regression predicts continuous values.","label":0}
+
+{"idx":293,"topic_id":"SE_T10","topic_text":"DevOps practices","chunk_id":"SE_C28","chunk_text":"DevOps practices integrate development and operations using continuous integration and deployment.","label":1}
+{"idx":294,"topic_id":"SE_T10","topic_text":"DevOps practices","chunk_id":"SE_C29","chunk_text":"Software testing ensures quality.","label":0}
+{"idx":295,"topic_id":"SE_T10","topic_text":"DevOps practices","chunk_id":"SE_C30","chunk_text":"Version control tracks changes.","label":0}
+
+{"idx":296,"topic_id":"CO_T9","topic_text":"Multiprocessor systems","chunk_id":"CO_C24","chunk_text":"Multiprocessor systems use multiple CPUs to improve performance through parallel execution.","label":1}
+{"idx":297,"topic_id":"CO_T9","topic_text":"Multiprocessor systems","chunk_id":"CO_C25","chunk_text":"Uniprocessor systems use a single CPU.","label":0}
+{"idx":298,"topic_id":"CO_T9","topic_text":"Multiprocessor systems","chunk_id":"CO_C26","chunk_text":"Cache memory stores data.","label":0}
+
+{"idx":299,"topic_id":"SEC_T7","topic_text":"Secure software development practices","chunk_id":"SEC_C19","chunk_text":"Secure software development practices include threat modeling, secure coding and regular audits.","label":1}
+{"idx":300,"topic_id":"SEC_T7","topic_text":"Secure software development practices","chunk_id":"SEC_C20","chunk_text":"Testing identifies defects.","label":0}

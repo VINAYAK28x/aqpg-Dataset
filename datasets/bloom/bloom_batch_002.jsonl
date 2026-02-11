@@ -1,0 +1,120 @@
+{"idx":101,"question":"Define abstract data type and give two examples.","label":"Remember"}
+{"idx":102,"question":"State the four necessary conditions for deadlock.","label":"Remember"}
+{"idx":103,"question":"What is a functional dependency in database design?","label":"Remember"}
+{"idx":104,"question":"Define bandwidth and latency in computer networks.","label":"Remember"}
+{"idx":105,"question":"What is an instruction set architecture?","label":"Remember"}
+
+{"idx":106,"question":"Explain why binary search requires a sorted array.","label":"Understand"}
+{"idx":107,"question":"Explain how paging eliminates external fragmentation.","label":"Understand"}
+{"idx":108,"question":"Explain the difference between lossless and lossy decomposition.","label":"Understand"}
+{"idx":109,"question":"Explain the role of the transport layer in the OSI model.","label":"Understand"}
+{"idx":110,"question":"Explain why context-free grammars are required for programming languages.","label":"Understand"}
+
+{"idx":111,"question":"Apply depth-first search to traverse the given graph.","label":"Apply"}
+{"idx":112,"question":"Apply Banker’s algorithm to determine whether the system is in a safe state.","label":"Apply"}
+{"idx":113,"question":"Apply normalization rules to convert the given relation into 3NF.","label":"Apply"}
+{"idx":114,"question":"Apply subnetting to divide the given network into required subnets.","label":"Apply"}
+{"idx":115,"question":"Apply leftmost derivation for the given context-free grammar.","label":"Apply"}
+
+{"idx":116,"question":"Analyze the time complexity of merge sort in best, average and worst cases.","label":"Analyze"}
+{"idx":117,"question":"Analyze how priority scheduling can lead to starvation.","label":"Analyze"}
+{"idx":118,"question":"Analyze the impact of indexing on database performance during updates.","label":"Analyze"}
+{"idx":119,"question":"Analyze the differences between circuit switching and packet switching.","label":"Analyze"}
+{"idx":120,"question":"Analyze why some languages are not regular using the pumping lemma.","label":"Analyze"}
+
+{"idx":121,"question":"Evaluate the effectiveness of LRU compared to FIFO page replacement.","label":"Evaluate"}
+{"idx":122,"question":"Evaluate the suitability of B+ trees over hash indexing for range queries.","label":"Evaluate"}
+{"idx":123,"question":"Evaluate TCP congestion control mechanisms in high-latency networks.","label":"Evaluate"}
+{"idx":124,"question":"Evaluate RISC architecture advantages over CISC for pipelining.","label":"Evaluate"}
+{"idx":125,"question":"Evaluate the limitations of deterministic finite automata.","label":"Evaluate"}
+
+{"idx":126,"question":"Design an efficient algorithm to detect cycles in a directed graph.","label":"Create"}
+{"idx":127,"question":"Design a deadlock-free solution for the dining philosophers problem.","label":"Create"}
+{"idx":128,"question":"Design a normalized database schema for a university management system.","label":"Create"}
+{"idx":129,"question":"Design a network topology for a small campus with fault tolerance.","label":"Create"}
+{"idx":130,"question":"Design a context-free grammar for arithmetic expressions.","label":"Create"}
+
+{"idx":131,"question":"Define amortized analysis and state one method.","label":"Remember"}
+{"idx":132,"question":"What is a system call? Give two examples.","label":"Remember"}
+{"idx":133,"question":"Define serializability in transaction processing.","label":"Remember"}
+{"idx":134,"question":"What is congestion control in TCP?","label":"Remember"}
+{"idx":135,"question":"Define regular language.","label":"Remember"}
+
+{"idx":136,"question":"Explain how union-find supports Kruskal’s algorithm.","label":"Understand"}
+{"idx":137,"question":"Explain the difference between preemptive and non-preemptive scheduling.","label":"Understand"}
+{"idx":138,"question":"Explain how write-ahead logging ensures database recovery.","label":"Understand"}
+{"idx":139,"question":"Explain why UDP is preferred for real-time applications.","label":"Understand"}
+{"idx":140,"question":"Explain the role of a symbol table in a compiler.","label":"Understand"}
+
+{"idx":141,"question":"Apply Dijkstra’s algorithm to find the shortest path in the given graph.","label":"Apply"}
+{"idx":142,"question":"Apply semaphore operations to solve the producer-consumer problem.","label":"Apply"}
+{"idx":143,"question":"Apply two-phase locking to generate a serializable schedule.","label":"Apply"}
+{"idx":144,"question":"Apply CRC technique to detect transmission errors.","label":"Apply"}
+{"idx":145,"question":"Apply parse tree construction for the given grammar and string.","label":"Apply"}
+
+{"idx":146,"question":"Analyze the causes of thrashing in virtual memory systems.","label":"Analyze"}
+{"idx":147,"question":"Analyze how normalization affects query performance.","label":"Analyze"}
+{"idx":148,"question":"Analyze differences between TCP and UDP reliability mechanisms.","label":"Analyze"}
+{"idx":149,"question":"Analyze the space complexity of recursive algorithms.","label":"Analyze"}
+{"idx":150,"question":"Analyze why some problems are undecidable.","label":"Analyze"}
+
+{"idx":151,"question":"Evaluate the advantages and disadvantages of AVL trees compared to binary search trees.","label":"Evaluate"}
+{"idx":152,"question":"Evaluate the impact of multithreading on CPU utilization.","label":"Evaluate"}
+{"idx":153,"question":"Evaluate the effectiveness of normalization versus denormalization in large databases.","label":"Evaluate"}
+{"idx":154,"question":"Evaluate the performance trade-offs between TCP Tahoe and TCP Reno.","label":"Evaluate"}
+{"idx":155,"question":"Evaluate the importance of ambiguity removal in grammar design.","label":"Evaluate"}
+
+{"idx":156,"question":"Design an algorithm to find articulation points in a graph.","label":"Create"}
+{"idx":157,"question":"Design a scheduling algorithm that minimizes average waiting time.","label":"Create"}
+{"idx":158,"question":"Design a recovery mechanism for a database system after system failure.","label":"Create"}
+{"idx":159,"question":"Design an error control scheme for a noisy communication channel.","label":"Create"}
+{"idx":160,"question":"Design a pushdown automaton for the given context-free language.","label":"Create"}
+
+{"idx":161,"question":"Define greedy algorithm and give one example.","label":"Remember"}
+{"idx":162,"question":"What is a critical section in operating systems?","label":"Remember"}
+{"idx":163,"question":"Define candidate key.","label":"Remember"}
+{"idx":164,"question":"What is flow control in computer networks?","label":"Remember"}
+{"idx":165,"question":"Define Turing machine.","label":"Remember"}
+
+{"idx":166,"question":"Explain why quicksort is preferred over merge sort in practice.","label":"Understand"}
+{"idx":167,"question":"Explain how semaphores prevent race conditions.","label":"Understand"}
+{"idx":168,"question":"Explain the difference between view serializability and conflict serializability.","label":"Understand"}
+{"idx":169,"question":"Explain the role of DNS in the internet.","label":"Understand"}
+{"idx":170,"question":"Explain why context-free languages are more powerful than regular languages.","label":"Understand"}
+
+{"idx":171,"question":"Apply heap sort to sort the given list of elements.","label":"Apply"}
+{"idx":172,"question":"Apply Peterson’s solution to handle the critical section problem.","label":"Apply"}
+{"idx":173,"question":"Apply Armstrong’s axioms to find the closure of a given attribute set.","label":"Apply"}
+{"idx":174,"question":"Apply sliding window protocol for the given transmission scenario.","label":"Apply"}
+{"idx":175,"question":"Apply CYK algorithm to check membership of a string in a grammar.","label":"Apply"}
+
+{"idx":176,"question":"Analyze the differences between breadth-first search and depth-first search.","label":"Analyze"}
+{"idx":177,"question":"Analyze the effects of increasing page size in paging systems.","label":"Analyze"}
+{"idx":178,"question":"Analyze how indexing affects insert and delete operations.","label":"Analyze"}
+{"idx":179,"question":"Analyze the causes of congestion collapse in networks.","label":"Analyze"}
+{"idx":180,"question":"Analyze why deterministic parsing is not possible for all grammars.","label":"Analyze"}
+
+{"idx":181,"question":"Evaluate the effectiveness of deadlock prevention techniques.","label":"Evaluate"}
+{"idx":182,"question":"Evaluate the suitability of RAID levels for database servers.","label":"Evaluate"}
+{"idx":183,"question":"Evaluate different flow control mechanisms used in transport layer.","label":"Evaluate"}
+{"idx":184,"question":"Evaluate the role of cache memory in improving CPU performance.","label":"Evaluate"}
+{"idx":185,"question":"Evaluate the importance of decidability in computation theory.","label":"Evaluate"}
+
+{"idx":186,"question":"Design an algorithm to solve the N-Queens problem.","label":"Create"}
+{"idx":187,"question":"Design a synchronization solution for the readers-writers problem.","label":"Create"}
+{"idx":188,"question":"Design a database schema for an online examination system.","label":"Create"}
+{"idx":189,"question":"Design a reliable data transfer protocol for packet-switched networks.","label":"Create"}
+{"idx":190,"question":"Design a Turing machine to recognize the given language.","label":"Create"}
+
+{"idx":191,"question":"Define NP-complete problem.","label":"Remember"}
+{"idx":192,"question":"What is virtual memory?","label":"Remember"}
+{"idx":193,"question":"Define join operation in relational algebra.","label":"Remember"}
+{"idx":194,"question":"What is a socket in computer networks?","label":"Remember"}
+{"idx":195,"question":"Define compiler optimization.","label":"Remember"}
+
+{"idx":196,"question":"Explain how branch prediction improves pipeline performance.","label":"Understand"}
+{"idx":197,"question":"Explain the difference between static and dynamic linking.","label":"Understand"}
+{"idx":198,"question":"Explain how deadlock avoidance differs from deadlock detection.","label":"Understand"}
+{"idx":199,"question":"Explain the difference between Moore and Mealy machines.","label":"Understand"}
+{"idx":200,"question":"Explain why NP-complete problems are considered intractable.","label":"Understand"}
+

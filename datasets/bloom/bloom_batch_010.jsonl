@@ -1,0 +1,119 @@
+{"idx":901,"question":"Define branch prediction.","label":"Remember"}
+{"idx":902,"question":"What is livelock?","label":"Remember"}
+{"idx":903,"question":"Define view serializability.","label":"Remember"}
+{"idx":904,"question":"What is congestion avoidance?","label":"Remember"}
+{"idx":905,"question":"Define loop invariant code motion.","label":"Remember"}
+
+{"idx":906,"question":"Explain why branch prediction improves pipeline performance.","label":"Understand"}
+{"idx":907,"question":"Explain how livelock differs from deadlock.","label":"Understand"}
+{"idx":908,"question":"Explain the difference between conflict and view serializability.","label":"Understand"}
+{"idx":909,"question":"Explain how TCP fast retransmit works.","label":"Understand"}
+{"idx":910,"question":"Explain how instruction scheduling reduces stalls.","label":"Understand"}
+
+{"idx":911,"question":"Apply Floyd-Warshall algorithm to compute all-pairs shortest paths.","label":"Apply"}
+{"idx":912,"question":"Apply EDF scheduling to determine task execution order.","label":"Apply"}
+{"idx":913,"question":"Apply normalization to convert a schema into 3NF.","label":"Apply"}
+{"idx":914,"question":"Apply subnetting to compute network and broadcast addresses.","label":"Apply"}
+{"idx":915,"question":"Apply loop invariant code motion to optimize the given code.","label":"Apply"}
+
+{"idx":916,"question":"Analyze the time complexity of dynamic programming versus greedy methods.","label":"Analyze"}
+{"idx":917,"question":"Analyze how deadlock detection impacts system overhead.","label":"Analyze"}
+{"idx":918,"question":"Analyze the trade-offs between optimistic and pessimistic concurrency control.","label":"Analyze"}
+{"idx":919,"question":"Analyze differences between TCP congestion control phases.","label":"Analyze"}
+{"idx":920,"question":"Analyze why branch misprediction affects CPU performance.","label":"Analyze"}
+
+{"idx":921,"question":"Evaluate the effectiveness of A* search compared to uniform-cost search.","label":"Evaluate"}
+{"idx":922,"question":"Evaluate the suitability of rate-monotonic scheduling.","label":"Evaluate"}
+{"idx":923,"question":"Evaluate the impact of distributed commit protocols on latency.","label":"Evaluate"}
+{"idx":924,"question":"Evaluate the advantages of hierarchical routing in large networks.","label":"Evaluate"}
+{"idx":925,"question":"Evaluate the benefits of speculative execution.","label":"Evaluate"}
+
+{"idx":926,"question":"Design an algorithm to detect strongly connected components using Tarjan’s method.","label":"Create"}
+{"idx":927,"question":"Design a deadlock-free synchronization mechanism for multi-resource systems.","label":"Create"}
+{"idx":928,"question":"Design a distributed database architecture ensuring availability.","label":"Create"}
+{"idx":929,"question":"Design a congestion control mechanism for high-speed data centers.","label":"Create"}
+{"idx":930,"question":"Design a compiler optimization to eliminate redundant stores.","label":"Create"}
+
+{"idx":931,"question":"Define Hamiltonian cycle.","label":"Remember"}
+{"idx":932,"question":"What is starvation?","label":"Remember"}
+{"idx":933,"question":"Define distributed transaction atomicity.","label":"Remember"}
+{"idx":934,"question":"What is BGP protocol?","label":"Remember"}
+{"idx":935,"question":"Define data dependency.","label":"Remember"}
+
+{"idx":936,"question":"Explain why dynamic programming guarantees optimal solutions for certain problems.","label":"Understand"}
+{"idx":937,"question":"Explain how page replacement algorithms differ in strategy.","label":"Understand"}
+{"idx":938,"question":"Explain the difference between strict and rigorous 2PL.","label":"Understand"}
+{"idx":939,"question":"Explain how TCP congestion window adjusts after timeout.","label":"Understand"}
+{"idx":940,"question":"Explain how register allocation minimizes memory access.","label":"Understand"}
+
+{"idx":941,"question":"Apply topological sort using Kahn’s algorithm.","label":"Apply"}
+{"idx":942,"question":"Apply semaphore-based solution for bounded buffer problem.","label":"Apply"}
+{"idx":943,"question":"Apply relational algebra join on the given tables.","label":"Apply"}
+{"idx":944,"question":"Apply link-state routing algorithm to compute routing tables.","label":"Apply"}
+{"idx":945,"question":"Apply constant folding and propagation to optimize the given code.","label":"Apply"}
+
+{"idx":946,"question":"Analyze the efficiency of branch and bound versus backtracking.","label":"Analyze"}
+{"idx":947,"question":"Analyze how multiprogramming improves CPU utilization.","label":"Analyze"}
+{"idx":948,"question":"Analyze the impact of indexing on distributed query execution.","label":"Analyze"}
+{"idx":949,"question":"Analyze differences between IPv4 and IPv6 routing.","label":"Analyze"}
+{"idx":950,"question":"Analyze why NP problems may not have polynomial-time solutions.","label":"Analyze"}
+
+{"idx":951,"question":"Evaluate the trade-offs between dynamic programming and backtracking.","label":"Evaluate"}
+{"idx":952,"question":"Evaluate the impact of deadlock recovery techniques on system performance.","label":"Evaluate"}
+{"idx":953,"question":"Evaluate the suitability of distributed databases for fault-tolerant systems.","label":"Evaluate"}
+{"idx":954,"question":"Evaluate the effectiveness of TCP congestion control algorithms.","label":"Evaluate"}
+{"idx":955,"question":"Evaluate the benefits of superscalar and out-of-order execution together.","label":"Evaluate"}
+
+{"idx":956,"question":"Design an algorithm to solve the knapsack problem using dynamic programming.","label":"Create"}
+{"idx":957,"question":"Design a starvation-free deadlock avoidance mechanism.","label":"Create"}
+{"idx":958,"question":"Design a distributed commit protocol ensuring consistency and availability.","label":"Create"}
+{"idx":959,"question":"Design a routing protocol for large-scale distributed networks.","label":"Create"}
+{"idx":960,"question":"Design a compiler optimization pass for strength reduction.","label":"Create"}
+
+{"idx":961,"question":"Define NP problem.","label":"Remember"}
+{"idx":962,"question":"What is page replacement?","label":"Remember"}
+{"idx":963,"question":"Define strict schedule.","label":"Remember"}
+{"idx":964,"question":"What is routing table?","label":"Remember"}
+{"idx":965,"question":"Define pipeline stall.","label":"Remember"}
+
+{"idx":966,"question":"Explain why greedy algorithms are efficient but not always optimal.","label":"Understand"}
+{"idx":967,"question":"Explain how virtual memory enables multiprogramming.","label":"Understand"}
+{"idx":968,"question":"Explain the difference between distributed and centralized concurrency control.","label":"Understand"}
+{"idx":969,"question":"Explain how TCP slow start transitions to congestion avoidance.","label":"Understand"}
+{"idx":970,"question":"Explain how speculative execution improves instruction throughput.","label":"Understand"}
+
+{"idx":971,"question":"Apply dynamic programming to solve matrix chain multiplication.","label":"Apply"}
+{"idx":972,"question":"Apply Banker’s algorithm to verify system safety.","label":"Apply"}
+{"idx":973,"question":"Apply normalization to eliminate multivalued dependency.","label":"Apply"}
+{"idx":974,"question":"Apply distance-vector routing to update network paths.","label":"Apply"}
+{"idx":975,"question":"Apply loop unrolling optimization on the given loop structure.","label":"Apply"}
+
+{"idx":976,"question":"Analyze the time complexity of matrix chain multiplication using DP.","label":"Analyze"}
+{"idx":977,"question":"Analyze how page fault frequency influences performance.","label":"Analyze"}
+{"idx":978,"question":"Analyze the performance trade-offs between strict 2PL and timestamp ordering.","label":"Analyze"}
+{"idx":979,"question":"Analyze differences between hierarchical and flat routing.","label":"Analyze"}
+{"idx":980,"question":"Analyze why PSPACE-complete problems are considered harder than NP-complete problems.","label":"Analyze"}
+
+{"idx":981,"question":"Evaluate the efficiency of Floyd-Warshall versus repeated Dijkstra.","label":"Evaluate"}
+{"idx":982,"question":"Evaluate the suitability of EDF versus RMS scheduling.","label":"Evaluate"}
+{"idx":983,"question":"Evaluate the impact of indexing strategies on OLTP systems.","label":"Evaluate"}
+{"idx":984,"question":"Evaluate the effectiveness of congestion window scaling.","label":"Evaluate"}
+{"idx":985,"question":"Evaluate the advantages of pipelined architecture in modern processors.","label":"Evaluate"}
+
+{"idx":986,"question":"Design an algorithm to detect articulation points using DFS.","label":"Create"}
+{"idx":987,"question":"Design a synchronization mechanism using monitors to prevent deadlock.","label":"Create"}
+{"idx":988,"question":"Design a distributed database replication model ensuring consistency.","label":"Create"}
+{"idx":989,"question":"Design a congestion control strategy for wireless sensor networks.","label":"Create"}
+{"idx":990,"question":"Design a predictive parser construction algorithm for LL(1) grammars.","label":"Create"}
+
+{"idx":991,"question":"Define polynomial hierarchy.","label":"Remember"}
+{"idx":992,"question":"What is internal fragmentation?","label":"Remember"}
+{"idx":993,"question":"Define recoverable schedule.","label":"Remember"}
+{"idx":994,"question":"What is ICMP?","label":"Remember"}
+{"idx":995,"question":"Define instruction-level parallelism.","label":"Remember"}
+
+{"idx":996,"question":"Explain why NP-complete problems are central in computational complexity.","label":"Understand"}
+{"idx":997,"question":"Explain how page replacement policies differ in strategy.","label":"Understand"}
+{"idx":998,"question":"Explain the difference between strict and cascadeless schedules.","label":"Understand"}
+{"idx":999,"question":"Explain how routing protocols maintain network stability.","label":"Understand"}
+{"idx":1000,"question":"Explain why deterministic finite automata are less powerful than Turing machines.","label":"Understand"}

@@ -1,0 +1,111 @@
+{"idx":1,"question":"Define a stack data structure.","label":"Remember"}
+{"idx":2,"question":"List the four necessary conditions for deadlock.","label":"Remember"}
+{"idx":3,"question":"What is normalization in databases?","label":"Remember"}
+{"idx":4,"question":"State the layers of the OSI reference model.","label":"Remember"}
+{"idx":5,"question":"Define supervised learning.","label":"Remember"}
+{"idx":6,"question":"What is a binary search tree?","label":"Remember"}
+{"idx":7,"question":"List any two CPU scheduling algorithms.","label":"Remember"}
+{"idx":8,"question":"Define lexical analysis in compiler design.","label":"Remember"}
+
+{"idx":9,"question":"Explain how stack operations are performed with an example.","label":"Understand"}
+{"idx":10,"question":"Explain the life cycle of a process with a state transition diagram.","label":"Understand"}
+{"idx":11,"question":"Explain the concept of normalization and its advantages.","label":"Understand"}
+{"idx":12,"question":"Explain how TCP provides reliable data transfer.","label":"Understand"}
+{"idx":13,"question":"Explain the role of heuristic functions in search algorithms.","label":"Understand"}
+{"idx":14,"question":"Explain instruction pipelining in a CPU.","label":"Understand"}
+{"idx":15,"question":"Explain the purpose of software requirement specification.","label":"Understand"}
+{"idx":16,"question":"Explain the working of hash tables.","label":"Understand"}
+
+{"idx":17,"question":"Apply BFS traversal to the given graph and show the order of visiting nodes.","label":"Apply"}
+{"idx":18,"question":"Apply Dijkstra’s algorithm to find the shortest path.","label":"Apply"}
+{"idx":19,"question":"Convert the given relation into Third Normal Form.","label":"Apply"}
+{"idx":20,"question":"Apply round robin scheduling to the given set of processes.","label":"Apply"}
+{"idx":21,"question":"Use Hamming code to detect and correct errors in the given data.","label":"Apply"}
+{"idx":22,"question":"Construct a syntax tree for the given expression.","label":"Apply"}
+{"idx":23,"question":"Apply paging technique to calculate effective memory access time.","label":"Apply"}
+{"idx":24,"question":"Use Naive Bayes classifier to classify the given dataset.","label":"Apply"}
+
+{"idx":25,"question":"Compare stack and queue data structures.","label":"Analyze"}
+{"idx":26,"question":"Compare paging and segmentation memory management techniques.","label":"Analyze"}
+{"idx":27,"question":"Analyze the impact of deadlock on system performance.","label":"Analyze"}
+{"idx":28,"question":"Analyze how TCP congestion control adapts to network traffic.","label":"Analyze"}
+{"idx":29,"question":"Analyze the differences between Waterfall and Agile models.","label":"Analyze"}
+{"idx":30,"question":"Analyze the time and space complexity of binary search.","label":"Analyze"}
+{"idx":31,"question":"Analyze the causes of page faults in virtual memory systems.","label":"Analyze"}
+{"idx":32,"question":"Analyze how indexing improves database query performance.","label":"Analyze"}
+
+{"idx":33,"question":"Evaluate the effectiveness of round robin scheduling for real-time systems.","label":"Evaluate"}
+{"idx":34,"question":"Evaluate the suitability of normalization for large databases.","label":"Evaluate"}
+{"idx":35,"question":"Evaluate the performance of different routing algorithms.","label":"Evaluate"}
+{"idx":36,"question":"Evaluate the use of Agile methodology in large software projects.","label":"Evaluate"}
+{"idx":37,"question":"Evaluate the advantages and limitations of pipelining.","label":"Evaluate"}
+{"idx":38,"question":"Evaluate different error detection techniques used in networks.","label":"Evaluate"}
+{"idx":39,"question":"Evaluate the impact of cache memory on system performance.","label":"Evaluate"}
+{"idx":40,"question":"Evaluate the effectiveness of heuristic search over uninformed search.","label":"Evaluate"}
+
+{"idx":41,"question":"Design a stack-based algorithm to check balanced parentheses.","label":"Create"}
+{"idx":42,"question":"Design a database schema for an online examination system.","label":"Create"}
+{"idx":43,"question":"Design a CPU scheduling algorithm for a time-critical system.","label":"Create"}
+{"idx":44,"question":"Design a secure communication system using cryptographic principles.","label":"Create"}
+{"idx":45,"question":"Design a routing protocol suitable for large-scale networks.","label":"Create"}
+{"idx":46,"question":"Design a machine learning model for spam detection.","label":"Create"}
+{"idx":47,"question":"Design a compiler phase to optimize arithmetic expressions.","label":"Create"}
+{"idx":48,"question":"Design a cloud-based architecture for scalable web applications.","label":"Create"}
+{"idx":49,"question":"Propose an efficient deadlock recovery mechanism.","label":"Create"}
+{"idx":50,"question":"Design an algorithm to detect cycles in a directed graph.","label":"Create"}
+
+{"idx":51,"question":"Define time complexity and space complexity.","label":"Remember"}
+{"idx":52,"question":"What is an operating system kernel?","label":"Remember"}
+{"idx":53,"question":"State the purpose of foreign keys in a database.","label":"Remember"}
+{"idx":54,"question":"What is congestion control in computer networks?","label":"Remember"}
+{"idx":55,"question":"Define overfitting in machine learning.","label":"Remember"}
+{"idx":56,"question":"List the phases of the software development life cycle.","label":"Remember"}
+{"idx":57,"question":"What is a cache hit and cache miss?","label":"Remember"}
+{"idx":58,"question":"Define cloud computing.","label":"Remember"}
+
+{"idx":59,"question":"Explain the difference between process and thread.","label":"Understand"}
+{"idx":60,"question":"Explain how normalization eliminates update anomalies.","label":"Understand"}
+{"idx":61,"question":"Explain the working of distance vector routing algorithm.","label":"Understand"}
+{"idx":62,"question":"Explain how virtual memory improves system performance.","label":"Understand"}
+{"idx":63,"question":"Explain the concept of overloading in object-oriented programming.","label":"Understand"}
+{"idx":64,"question":"Explain the role of a linker in program execution.","label":"Understand"}
+{"idx":65,"question":"Explain the importance of indexing in databases.","label":"Understand"}
+{"idx":66,"question":"Explain how encryption ensures data confidentiality.","label":"Understand"}
+
+{"idx":67,"question":"Apply LRU page replacement algorithm for the given reference string.","label":"Apply"}
+{"idx":68,"question":"Apply Prim’s algorithm to find the minimum spanning tree.","label":"Apply"}
+{"idx":69,"question":"Apply SQL queries to retrieve required information from the database.","label":"Apply"}
+{"idx":70,"question":"Apply Bayes theorem to solve the given probability problem.","label":"Apply"}
+{"idx":71,"question":"Apply lexical analysis to tokenize the given source code.","label":"Apply"}
+{"idx":72,"question":"Apply CRC technique to detect errors in transmitted data.","label":"Apply"}
+{"idx":73,"question":"Apply greedy approach to solve the activity selection problem.","label":"Apply"}
+{"idx":74,"question":"Apply Floyd–Warshall algorithm to find all-pairs shortest paths.","label":"Apply"}
+
+{"idx":75,"question":"Analyze the causes and consequences of thrashing in operating systems.","label":"Analyze"}
+{"idx":76,"question":"Analyze the differences between TCP and UDP protocols.","label":"Analyze"}
+{"idx":77,"question":"Analyze the impact of indexing on database performance.","label":"Analyze"}
+{"idx":78,"question":"Analyze the role of the control unit in CPU operation.","label":"Analyze"}
+{"idx":79,"question":"Analyze the behavior of quicksort in best and worst cases.","label":"Analyze"}
+{"idx":80,"question":"Analyze the challenges involved in cloud security.","label":"Analyze"}
+{"idx":81,"question":"Analyze the working of backpropagation in neural networks.","label":"Analyze"}
+{"idx":82,"question":"Analyze the causes of software project failure.","label":"Analyze"}
+
+{"idx":83,"question":"Evaluate the effectiveness of page replacement algorithms.","label":"Evaluate"}
+{"idx":84,"question":"Evaluate the performance of different hashing techniques.","label":"Evaluate"}
+{"idx":85,"question":"Evaluate the advantages of virtualization in cloud computing.","label":"Evaluate"}
+{"idx":86,"question":"Evaluate the suitability of NoSQL databases for big data applications.","label":"Evaluate"}
+{"idx":87,"question":"Evaluate the impact of software testing on product quality.","label":"Evaluate"}
+{"idx":88,"question":"Evaluate the trade-offs between centralized and distributed systems.","label":"Evaluate"}
+{"idx":89,"question":"Evaluate the effectiveness of heuristic evaluation functions.","label":"Evaluate"}
+{"idx":90,"question":"Evaluate different machine learning classification algorithms.","label":"Evaluate"}
+
+{"idx":91,"question":"Design a scheduling algorithm to minimize waiting time.","label":"Create"}
+{"idx":92,"question":"Design a database indexing strategy for high-volume transactions.","label":"Create"}
+{"idx":93,"question":"Design a network topology for a university campus.","label":"Create"}
+{"idx":94,"question":"Design a secure authentication mechanism for web applications.","label":"Create"}
+{"idx":95,"question":"Design a memory management scheme for real-time systems.","label":"Create"}
+{"idx":96,"question":"Design an intrusion detection system for a corporate network.","label":"Create"}
+{"idx":97,"question":"Design a recommendation system using machine learning techniques.","label":"Create"}
+{"idx":98,"question":"Design an algorithm to detect anomalies in network traffic.","label":"Create"}
+{"idx":99,"question":"Design a scalable microservices-based application architecture.","label":"Create"}
+{"idx":100,"question":"Design a fault-tolerant distributed file system.","label":"Create"}

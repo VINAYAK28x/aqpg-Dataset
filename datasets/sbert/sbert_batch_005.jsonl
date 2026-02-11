@@ -1,0 +1,133 @@
+{"idx":401,"topic_id":"DS_T20","topic_text":"Time complexity analysis using Big-O","chunk_id":"DS_C55","chunk_text":"Time complexity analysis evaluates algorithm efficiency using Big-O notation to describe growth rate with respect to input size.","label":1}
+{"idx":402,"topic_id":"DS_T20","topic_text":"Time complexity analysis using Big-O","chunk_id":"DS_C56","chunk_text":"Space complexity measures memory usage of algorithms.","label":0}
+{"idx":403,"topic_id":"DS_T20","topic_text":"Time complexity analysis using Big-O","chunk_id":"DS_C57","chunk_text":"Amortized analysis averages operation cost.","label":0}
+
+{"idx":404,"topic_id":"DS_T21","topic_text":"Searching algorithms comparison","chunk_id":"DS_C58","chunk_text":"Searching algorithms such as linear search and binary search differ in performance based on input ordering.","label":1}
+{"idx":405,"topic_id":"DS_T21","topic_text":"Searching algorithms comparison","chunk_id":"DS_C59","chunk_text":"Sorting algorithms arrange elements.","label":0}
+{"idx":406,"topic_id":"DS_T21","topic_text":"Searching algorithms comparison","chunk_id":"DS_C60","chunk_text":"Hashing enables constant-time lookup.","label":0}
+
+{"idx":407,"topic_id":"OS_T16","topic_text":"Disk scheduling algorithms","chunk_id":"OS_C46","chunk_text":"Disk scheduling algorithms such as FCFS, SSTF and SCAN reduce disk access time by optimizing head movement.","label":1}
+{"idx":408,"topic_id":"OS_T16","topic_text":"Disk scheduling algorithms","chunk_id":"OS_C47","chunk_text":"File allocation determines file storage method.","label":0}
+{"idx":409,"topic_id":"OS_T16","topic_text":"Disk scheduling algorithms","chunk_id":"OS_C48","chunk_text":"Page replacement handles memory faults.","label":0}
+
+{"idx":410,"topic_id":"OS_T17","topic_text":"I/O hardware and device controllers","chunk_id":"OS_C49","chunk_text":"I/O hardware uses device controllers and drivers to manage communication between devices and the operating system.","label":1}
+{"idx":411,"topic_id":"OS_T17","topic_text":"I/O hardware and device controllers","chunk_id":"OS_C50","chunk_text":"Interrupts notify CPU of events.","label":0}
+{"idx":412,"topic_id":"OS_T17","topic_text":"I/O hardware and device controllers","chunk_id":"OS_C51","chunk_text":"DMA transfers data directly to memory.","label":0}
+
+{"idx":413,"topic_id":"DBMS_T16","topic_text":"View concepts and benefits","chunk_id":"DB_C46","chunk_text":"Database views provide logical abstraction and security by restricting access to base tables.","label":1}
+{"idx":414,"topic_id":"DBMS_T16","topic_text":"View concepts and benefits","chunk_id":"DB_C47","chunk_text":"Indexes improve query speed.","label":0}
+{"idx":415,"topic_id":"DBMS_T16","topic_text":"View concepts and benefits","chunk_id":"DB_C48","chunk_text":"Triggers respond to events.","label":0}
+
+{"idx":416,"topic_id":"DBMS_T17","topic_text":"NoSQL database characteristics","chunk_id":"DB_C49","chunk_text":"NoSQL databases provide schema flexibility, horizontal scalability and high availability.","label":1}
+{"idx":417,"topic_id":"DBMS_T17","topic_text":"NoSQL database characteristics","chunk_id":"DB_C50","chunk_text":"Relational databases enforce strict schemas.","label":0}
+{"idx":418,"topic_id":"DBMS_T17","topic_text":"NoSQL database characteristics","chunk_id":"DB_C51","chunk_text":"Normalization reduces redundancy.","label":0}
+
+{"idx":419,"topic_id":"CN_T16","topic_text":"Error control mechanisms","chunk_id":"CN_C46","chunk_text":"Error control mechanisms ensure reliable communication using retransmissions and acknowledgements.","label":1}
+{"idx":420,"topic_id":"CN_T16","topic_text":"Error control mechanisms","chunk_id":"CN_C47","chunk_text":"Flow control regulates sender speed.","label":0}
+{"idx":421,"topic_id":"CN_T16","topic_text":"Error control mechanisms","chunk_id":"CN_C48","chunk_text":"Routing selects packet paths.","label":0}
+
+{"idx":422,"topic_id":"CN_T17","topic_text":"Wireless network challenges","chunk_id":"CN_C49","chunk_text":"Wireless networks face challenges such as interference, limited bandwidth and mobility management.","label":1}
+{"idx":423,"topic_id":"CN_T17","topic_text":"Wireless network challenges","chunk_id":"CN_C50","chunk_text":"Wired networks use physical cables.","label":0}
+{"idx":424,"topic_id":"CN_T17","topic_text":"Wireless network challenges","chunk_id":"CN_C51","chunk_text":"MAC protocols regulate access.","label":0}
+
+{"idx":425,"topic_id":"SE_T15","topic_text":"Software process improvement","chunk_id":"SE_C43","chunk_text":"Software process improvement aims to enhance development efficiency and quality using models like CMMI.","label":1}
+{"idx":426,"topic_id":"SE_T15","topic_text":"Software process improvement","chunk_id":"SE_C44","chunk_text":"Testing validates correctness.","label":0}
+{"idx":427,"topic_id":"SE_T15","topic_text":"Software process improvement","chunk_id":"SE_C45","chunk_text":"Maintenance fixes defects.","label":0}
+
+{"idx":428,"topic_id":"SE_T16","topic_text":"Requirement validation techniques","chunk_id":"SE_C46","chunk_text":"Requirement validation techniques ensure correctness and completeness through reviews and inspections.","label":1}
+{"idx":429,"topic_id":"SE_T16","topic_text":"Requirement validation techniques","chunk_id":"SE_C47","chunk_text":"Requirement elicitation gathers needs.","label":0}
+{"idx":430,"topic_id":"SE_T16","topic_text":"Requirement validation techniques","chunk_id":"SE_C48","chunk_text":"Design translates requirements.","label":0}
+
+{"idx":431,"topic_id":"CO_T12","topic_text":"Instruction pipelining hazards","chunk_id":"CO_C33","chunk_text":"Instruction pipelining hazards include data, control and structural hazards that reduce performance.","label":1}
+{"idx":432,"topic_id":"CO_T12","topic_text":"Instruction pipelining hazards","chunk_id":"CO_C34","chunk_text":"Superscalar execution increases parallelism.","label":0}
+{"idx":433,"topic_id":"CO_T12","topic_text":"Instruction pipelining hazards","chunk_id":"CO_C35","chunk_text":"Cache coherence ensures consistency.","label":0}
+
+{"idx":434,"topic_id":"AI_T12","topic_text":"Uninformed search strategies","chunk_id":"AI_C33","chunk_text":"Uninformed search strategies such as BFS and DFS explore state spaces without heuristics.","label":1}
+{"idx":435,"topic_id":"AI_T12","topic_text":"Uninformed search strategies","chunk_id":"AI_C34","chunk_text":"Heuristic search uses domain knowledge.","label":0}
+{"idx":436,"topic_id":"AI_T12","topic_text":"Uninformed search strategies","chunk_id":"AI_C35","chunk_text":"Planning generates action sequences.","label":0}
+
+{"idx":437,"topic_id":"ML_T11","topic_text":"Overfitting and underfitting","chunk_id":"ML_C30","chunk_text":"Overfitting occurs when a model learns noise, while underfitting fails to capture patterns.","label":1}
+{"idx":438,"topic_id":"ML_T11","topic_text":"Overfitting and underfitting","chunk_id":"ML_C31","chunk_text":"Regularization reduces model complexity.","label":0}
+{"idx":439,"topic_id":"ML_T11","topic_text":"Overfitting and underfitting","chunk_id":"ML_C32","chunk_text":"Bias-variance tradeoff balances error.","label":0}
+
+{"idx":440,"topic_id":"WT_T9","topic_text":"Web application architecture patterns","chunk_id":"WT_C24","chunk_text":"Web application architecture patterns include MVC, layered architecture and microservices.","label":1}
+{"idx":441,"topic_id":"WT_T9","topic_text":"Web application architecture patterns","chunk_id":"WT_C25","chunk_text":"REST APIs expose endpoints.","label":0}
+{"idx":442,"topic_id":"WT_T9","topic_text":"Web application architecture patterns","chunk_id":"WT_C26","chunk_text":"Session management maintains state.","label":0}
+
+{"idx":443,"topic_id":"SEC_T10","topic_text":"Security threats in operating systems","chunk_id":"SEC_C27","chunk_text":"Operating system security threats include privilege escalation, malware and unauthorized access.","label":1}
+{"idx":444,"topic_id":"SEC_T10","topic_text":"Security threats in operating systems","chunk_id":"SEC_C28","chunk_text":"Access control enforces permissions.","label":0}
+{"idx":445,"topic_id":"SEC_T10","topic_text":"Security threats in operating systems","chunk_id":"SEC_C29","chunk_text":"Encryption protects data.","label":0}
+
+{"idx":446,"topic_id":"CLOUD_T9","topic_text":"Cloud cost optimization strategies","chunk_id":"CL_C24","chunk_text":"Cloud cost optimization strategies reduce expenses through right-sizing, auto-scaling and reserved instances.","label":1}
+{"idx":447,"topic_id":"CLOUD_T9","topic_text":"Cloud cost optimization strategies","chunk_id":"CL_C25","chunk_text":"Monitoring tracks performance.","label":0}
+{"idx":448,"topic_id":"CLOUD_T9","topic_text":"Cloud cost optimization strategies","chunk_id":"CL_C26","chunk_text":"Load balancing distributes traffic.","label":0}
+
+{"idx":449,"topic_id":"DS_T22","topic_text":"NP-completeness basics","chunk_id":"DS_C61","chunk_text":"NP-completeness classifies problems believed to have no known polynomial-time solutions.","label":1}
+{"idx":450,"topic_id":"DS_T22","topic_text":"NP-completeness basics","chunk_id":"DS_C62","chunk_text":"P-class problems are solvable in polynomial time.","label":0}
+
+{"idx":451,"topic_id":"OS_T18","topic_text":"Booting process and system initialization","chunk_id":"OS_C52","chunk_text":"The booting process initializes hardware, loads the kernel into memory and starts essential system services.","label":1}
+{"idx":452,"topic_id":"OS_T18","topic_text":"Booting process and system initialization","chunk_id":"OS_C53","chunk_text":"Context switching saves CPU state.","label":0}
+{"idx":453,"topic_id":"OS_T18","topic_text":"Booting process and system initialization","chunk_id":"OS_C54","chunk_text":"File systems organize stored data.","label":0}
+
+{"idx":454,"topic_id":"OS_T19","topic_text":"Virtual memory management","chunk_id":"OS_C55","chunk_text":"Virtual memory management allows programs to use more memory than physically available using paging and segmentation.","label":1}
+{"idx":455,"topic_id":"OS_T19","topic_text":"Virtual memory management","chunk_id":"OS_C56","chunk_text":"Page replacement selects victim pages.","label":0}
+{"idx":456,"topic_id":"OS_T19","topic_text":"Virtual memory management","chunk_id":"OS_C57","chunk_text":"Disk scheduling optimizes I/O.","label":0}
+
+{"idx":457,"topic_id":"DBMS_T18","topic_text":"Transaction isolation levels","chunk_id":"DB_C52","chunk_text":"Transaction isolation levels such as read committed and serializable control visibility of data changes.","label":1}
+{"idx":458,"topic_id":"DBMS_T18","topic_text":"Transaction isolation levels","chunk_id":"DB_C53","chunk_text":"ACID properties ensure reliability.","label":0}
+{"idx":459,"topic_id":"DBMS_T18","topic_text":"Transaction isolation levels","chunk_id":"DB_C54","chunk_text":"Concurrency control ensures isolation.","label":0}
+
+{"idx":460,"topic_id":"DBMS_T19","topic_text":"Database security mechanisms","chunk_id":"DB_C55","chunk_text":"Database security mechanisms include authentication, authorization and auditing to protect data.","label":1}
+{"idx":461,"topic_id":"DBMS_T19","topic_text":"Database security mechanisms","chunk_id":"DB_C56","chunk_text":"Views provide abstraction.","label":0}
+{"idx":462,"topic_id":"DBMS_T19","topic_text":"Database security mechanisms","chunk_id":"DB_C57","chunk_text":"Indexes improve performance.","label":0}
+
+{"idx":463,"topic_id":"CN_T18","topic_text":"Network performance metrics","chunk_id":"CN_C52","chunk_text":"Network performance metrics include throughput, latency, jitter and packet loss.","label":1}
+{"idx":464,"topic_id":"CN_T18","topic_text":"Network performance metrics","chunk_id":"CN_C53","chunk_text":"QoS manages traffic.","label":0}
+{"idx":465,"topic_id":"CN_T18","topic_text":"Network performance metrics","chunk_id":"CN_C54","chunk_text":"Routing protocols exchange routes.","label":0}
+
+{"idx":466,"topic_id":"CN_T19","topic_text":"Network troubleshooting techniques","chunk_id":"CN_C55","chunk_text":"Network troubleshooting techniques involve fault isolation, monitoring and diagnostic testing.","label":1}
+{"idx":467,"topic_id":"CN_T19","topic_text":"Network troubleshooting techniques","chunk_id":"CN_C56","chunk_text":"Error detection finds corruption.","label":0}
+{"idx":468,"topic_id":"CN_T19","topic_text":"Network troubleshooting techniques","chunk_id":"CN_C57","chunk_text":"Congestion control regulates load.","label":0}
+
+{"idx":469,"topic_id":"SE_T17","topic_text":"Software metrics and measurement","chunk_id":"SE_C49","chunk_text":"Software metrics measure attributes such as complexity, reliability and maintainability.","label":1}
+{"idx":470,"topic_id":"SE_T17","topic_text":"Software metrics and measurement","chunk_id":"SE_C50","chunk_text":"Testing validates behavior.","label":0}
+{"idx":471,"topic_id":"SE_T17","topic_text":"Software metrics and measurement","chunk_id":"SE_C51","chunk_text":"Estimation predicts effort.","label":0}
+
+{"idx":472,"topic_id":"SE_T18","topic_text":"Change management process","chunk_id":"SE_C52","chunk_text":"Change management controls and documents modifications to software requirements and artifacts.","label":1}
+{"idx":473,"topic_id":"SE_T18","topic_text":"Change management process","chunk_id":"SE_C53","chunk_text":"Configuration management tracks versions.","label":0}
+{"idx":474,"topic_id":"SE_T18","topic_text":"Change management process","chunk_id":"SE_C54","chunk_text":"Maintenance fixes defects.","label":0}
+
+{"idx":475,"topic_id":"CO_T13","topic_text":"Pipeline performance metrics","chunk_id":"CO_C36","chunk_text":"Pipeline performance metrics include speedup, efficiency and throughput in pipelined processors.","label":1}
+{"idx":476,"topic_id":"CO_T13","topic_text":"Pipeline performance metrics","chunk_id":"CO_C37","chunk_text":"Instruction hazards reduce efficiency.","label":0}
+{"idx":477,"topic_id":"CO_T13","topic_text":"Pipeline performance metrics","chunk_id":"CO_C38","chunk_text":"Cache coherence ensures consistency.","label":0}
+
+{"idx":478,"topic_id":"AI_T13","topic_text":"Learning agent components","chunk_id":"AI_C36","chunk_text":"Learning agents consist of performance element, learning element, critic and problem generator.","label":1}
+{"idx":479,"topic_id":"AI_T13","topic_text":"Learning agent components","chunk_id":"AI_C37","chunk_text":"Reflex agents respond to stimuli.","label":0}
+{"idx":480,"topic_id":"AI_T13","topic_text":"Learning agent components","chunk_id":"AI_C38","chunk_text":"Planning agents sequence actions.","label":0}
+
+{"idx":481,"topic_id":"ML_T12","topic_text":"Gradient descent variants","chunk_id":"ML_C33","chunk_text":"Gradient descent variants include batch, stochastic and mini-batch gradient descent.","label":1}
+{"idx":482,"topic_id":"ML_T12","topic_text":"Gradient descent variants","chunk_id":"ML_C34","chunk_text":"Loss functions measure error.","label":0}
+{"idx":483,"topic_id":"ML_T12","topic_text":"Gradient descent variants","chunk_id":"ML_C35","chunk_text":"Regularization penalizes complexity.","label":0}
+
+{"idx":484,"topic_id":"WT_T10","topic_text":"API security best practices","chunk_id":"WT_C27","chunk_text":"API security best practices include authentication, rate limiting and input validation.","label":1}
+{"idx":485,"topic_id":"WT_T10","topic_text":"API security best practices","chunk_id":"WT_C28","chunk_text":"REST APIs expose endpoints.","label":0}
+{"idx":486,"topic_id":"WT_T10","topic_text":"API security best practices","chunk_id":"WT_C29","chunk_text":"Session management maintains state.","label":0}
+
+{"idx":487,"topic_id":"SEC_T11","topic_text":"Vulnerability assessment techniques","chunk_id":"SEC_C30","chunk_text":"Vulnerability assessment techniques identify security weaknesses using scanning and penetration testing.","label":1}
+{"idx":488,"topic_id":"SEC_T11","topic_text":"Vulnerability assessment techniques","chunk_id":"SEC_C31","chunk_text":"Firewalls filter traffic.","label":0}
+{"idx":489,"topic_id":"SEC_T11","topic_text":"Vulnerability assessment techniques","chunk_id":"SEC_C32","chunk_text":"Encryption protects data.","label":0}
+
+{"idx":490,"topic_id":"CLOUD_T10","topic_text":"Cloud backup and disaster recovery","chunk_id":"CL_C27","chunk_text":"Cloud backup and disaster recovery ensure data availability using replication and failover strategies.","label":1}
+{"idx":491,"topic_id":"CLOUD_T10","topic_text":"Cloud backup and disaster recovery","chunk_id":"CL_C28","chunk_text":"Monitoring tracks system health.","label":0}
+{"idx":492,"topic_id":"CLOUD_T10","topic_text":"Cloud backup and disaster recovery","chunk_id":"CL_C29","chunk_text":"Auto-scaling adjusts capacity.","label":0}
+
+{"idx":493,"topic_id":"DS_T23","topic_text":"Approximation algorithms","chunk_id":"DS_C63","chunk_text":"Approximation algorithms provide near-optimal solutions for NP-hard problems with guaranteed bounds.","label":1}
+{"idx":494,"topic_id":"DS_T23","topic_text":"Approximation algorithms","chunk_id":"DS_C64","chunk_text":"Exact algorithms find optimal solutions.","label":0}
+{"idx":495,"topic_id":"DS_T23","topic_text":"Approximation algorithms","chunk_id":"DS_C65","chunk_text":"Heuristics find good solutions.","label":0}
+
+{"idx":496,"topic_id":"DS_T24","topic_text":"Randomized algorithms","chunk_id":"DS_C66","chunk_text":"Randomized algorithms use random choices to achieve good expected performance.","label":1}
+{"idx":497,"topic_id":"DS_T24","topic_text":"Randomized algorithms","chunk_id":"DS_C67","chunk_text":"Deterministic algorithms follow fixed rules.","label":0}
+{"idx":498,"topic_id":"DS_T24","topic_text":"Randomized algorithms","chunk_id":"DS_C68","chunk_text":"Monte Carlo methods estimate results.","label":0}
+
+{"idx":499,"topic_id":"CO_T14","topic_text":"Instruction set architecture concepts","chunk_id":"CO_C39","chunk_text":"Instruction set architecture defines supported instructions, registers and addressing modes of a processor.","label":1}
+{"idx":500,"topic_id":"CO_T14","topic_text":"Instruction set architecture concepts","chunk_id":"CO_C40","chunk_text":"Microarchitecture implements ISA.","label":0}

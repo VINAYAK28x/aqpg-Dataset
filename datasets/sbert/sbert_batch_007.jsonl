@@ -1,0 +1,133 @@
+{"idx":601,"topic_id":"DS_T31","topic_text":"Red-black tree properties","chunk_id":"DS_C85","chunk_text":"Red-black trees maintain balance using coloring rules that ensure logarithmic height after insertions and deletions.","label":1}
+{"idx":602,"topic_id":"DS_T31","topic_text":"Red-black tree properties","chunk_id":"DS_C86","chunk_text":"AVL trees use strict height balancing.","label":0}
+{"idx":603,"topic_id":"DS_T31","topic_text":"Red-black tree properties","chunk_id":"DS_C87","chunk_text":"Binary search trees store ordered keys.","label":0}
+
+{"idx":604,"topic_id":"DS_T32","topic_text":"B-tree and B+ tree comparison","chunk_id":"DS_C88","chunk_text":"B-trees and B+ trees are multiway search trees optimized for disk access, differing mainly in data storage at internal nodes.","label":1}
+{"idx":605,"topic_id":"DS_T32","topic_text":"B-tree and B+ tree comparison","chunk_id":"DS_C89","chunk_text":"Hash indexes provide direct access.","label":0}
+{"idx":606,"topic_id":"DS_T32","topic_text":"B-tree and B+ tree comparison","chunk_id":"DS_C90","chunk_text":"Binary trees have at most two children.","label":0}
+
+{"idx":607,"topic_id":"OS_T24","topic_text":"Preemptive vs non-preemptive scheduling","chunk_id":"OS_C70","chunk_text":"Preemptive scheduling allows the operating system to interrupt running processes, while non-preemptive scheduling does not.","label":1}
+{"idx":608,"topic_id":"OS_T24","topic_text":"Preemptive vs non-preemptive scheduling","chunk_id":"OS_C71","chunk_text":"Context switching saves process state.","label":0}
+{"idx":609,"topic_id":"OS_T24","topic_text":"Preemptive vs non-preemptive scheduling","chunk_id":"OS_C72","chunk_text":"Priority scheduling selects based on priority.","label":0}
+
+{"idx":610,"topic_id":"OS_T25","topic_text":"Real-time scheduling algorithms","chunk_id":"OS_C73","chunk_text":"Real-time scheduling algorithms such as Rate Monotonic and EDF schedule tasks to meet strict deadlines.","label":1}
+{"idx":611,"topic_id":"OS_T25","topic_text":"Real-time scheduling algorithms","chunk_id":"OS_C74","chunk_text":"Round robin shares CPU time.","label":0}
+{"idx":612,"topic_id":"OS_T25","topic_text":"Real-time scheduling algorithms","chunk_id":"OS_C75","chunk_text":"Batch scheduling runs jobs sequentially.","label":0}
+
+{"idx":613,"topic_id":"DBMS_T24","topic_text":"Query processing steps","chunk_id":"DB_C70","chunk_text":"Query processing involves parsing, optimization and execution to retrieve results efficiently.","label":1}
+{"idx":614,"topic_id":"DBMS_T24","topic_text":"Query processing steps","chunk_id":"DB_C71","chunk_text":"Indexes speed up lookups.","label":0}
+{"idx":615,"topic_id":"DBMS_T24","topic_text":"Query processing steps","chunk_id":"DB_C72","chunk_text":"Normalization structures relations.","label":0}
+
+{"idx":616,"topic_id":"DBMS_T25","topic_text":"Materialized views","chunk_id":"DB_C73","chunk_text":"Materialized views store query results physically to improve query performance at the cost of maintenance overhead.","label":1}
+{"idx":617,"topic_id":"DBMS_T25","topic_text":"Materialized views","chunk_id":"DB_C74","chunk_text":"Logical views provide abstraction.","label":0}
+{"idx":618,"topic_id":"DBMS_T25","topic_text":"Materialized views","chunk_id":"DB_C75","chunk_text":"Indexes optimize access paths.","label":0}
+
+{"idx":619,"topic_id":"CN_T24","topic_text":"TCP connection establishment","chunk_id":"CN_C70","chunk_text":"TCP connection establishment uses a three-way handshake to synchronize sequence numbers between hosts.","label":1}
+{"idx":620,"topic_id":"CN_T24","topic_text":"TCP connection establishment","chunk_id":"CN_C71","chunk_text":"TCP termination uses four segments.","label":0}
+{"idx":621,"topic_id":"CN_T24","topic_text":"TCP connection establishment","chunk_id":"CN_C72","chunk_text":"UDP is connectionless.","label":0}
+
+{"idx":622,"topic_id":"CN_T25","topic_text":"Congestion control algorithms comparison","chunk_id":"CN_C73","chunk_text":"Congestion control algorithms such as Tahoe and Reno differ in how they handle packet loss and recovery.","label":1}
+{"idx":623,"topic_id":"CN_T25","topic_text":"Congestion control algorithms comparison","chunk_id":"CN_C74","chunk_text":"Flow control prevents buffer overflow.","label":0}
+{"idx":624,"topic_id":"CN_T25","topic_text":"Congestion control algorithms comparison","chunk_id":"CN_C75","chunk_text":"Routing protocols compute paths.","label":0}
+
+{"idx":625,"topic_id":"SE_T23","topic_text":"Software maintenance types","chunk_id":"SE_C67","chunk_text":"Software maintenance types include corrective, adaptive, perfective and preventive maintenance.","label":1}
+{"idx":626,"topic_id":"SE_T23","topic_text":"Software maintenance types","chunk_id":"SE_C68","chunk_text":"Maintenance occurs after deployment.","label":0}
+{"idx":627,"topic_id":"SE_T23","topic_text":"Software maintenance types","chunk_id":"SE_C69","chunk_text":"Testing validates changes.","label":0}
+
+{"idx":628,"topic_id":"SE_T24","topic_text":"Project scheduling techniques","chunk_id":"SE_C70","chunk_text":"Project scheduling techniques such as PERT and CPM help plan tasks and manage project timelines.","label":1}
+{"idx":629,"topic_id":"SE_T24","topic_text":"Project scheduling techniques","chunk_id":"SE_C71","chunk_text":"Estimation predicts effort.","label":0}
+{"idx":630,"topic_id":"SE_T24","topic_text":"Project scheduling techniques","chunk_id":"SE_C72","chunk_text":"Risk management mitigates threats.","label":0}
+
+{"idx":631,"topic_id":"CO_T17","topic_text":"Out-of-order execution","chunk_id":"CO_C47","chunk_text":"Out-of-order execution allows instructions to execute as operands become available rather than strictly in program order.","label":1}
+{"idx":632,"topic_id":"CO_T17","topic_text":"Out-of-order execution","chunk_id":"CO_C48","chunk_text":"In-order execution follows program sequence.","label":0}
+{"idx":633,"topic_id":"CO_T17","topic_text":"Out-of-order execution","chunk_id":"CO_C49","chunk_text":"Superscalar processors issue multiple instructions.","label":0}
+
+{"idx":634,"topic_id":"AI_T16","topic_text":"Means-ends analysis","chunk_id":"AI_C45","chunk_text":"Means-ends analysis reduces the difference between current state and goal state by applying operators.","label":1}
+{"idx":635,"topic_id":"AI_T16","topic_text":"Means-ends analysis","chunk_id":"AI_C46","chunk_text":"Heuristic search uses evaluation functions.","label":0}
+{"idx":636,"topic_id":"AI_T16","topic_text":"Means-ends analysis","chunk_id":"AI_C47","chunk_text":"Planning sequences actions.","label":0}
+
+{"idx":637,"topic_id":"ML_T15","topic_text":"Support vector machines basics","chunk_id":"ML_C42","chunk_text":"Support vector machines find a maximum-margin hyperplane to separate classes in feature space.","label":1}
+{"idx":638,"topic_id":"ML_T15","topic_text":"Support vector machines basics","chunk_id":"ML_C43","chunk_text":"Logistic regression predicts probabilities.","label":0}
+{"idx":639,"topic_id":"ML_T15","topic_text":"Support vector machines basics","chunk_id":"ML_C44","chunk_text":"K-nearest neighbors uses distance.","label":0}
+
+{"idx":640,"topic_id":"WT_T13","topic_text":"Web caching mechanisms","chunk_id":"WT_C36","chunk_text":"Web caching mechanisms store responses to reduce latency and server load.","label":1}
+{"idx":641,"topic_id":"WT_T13","topic_text":"Web caching mechanisms","chunk_id":"WT_C37","chunk_text":"Load balancers distribute traffic.","label":0}
+{"idx":642,"topic_id":"WT_T13","topic_text":"Web caching mechanisms","chunk_id":"WT_C38","chunk_text":"Sessions maintain user state.","label":0}
+
+{"idx":643,"topic_id":"SEC_T14","topic_text":"Cryptographic hash functions","chunk_id":"SEC_C39","chunk_text":"Cryptographic hash functions map data to fixed-size digests ensuring integrity and collision resistance.","label":1}
+{"idx":644,"topic_id":"SEC_T14","topic_text":"Cryptographic hash functions","chunk_id":"SEC_C40","chunk_text":"Encryption ensures confidentiality.","label":0}
+{"idx":645,"topic_id":"SEC_T14","topic_text":"Cryptographic hash functions","chunk_id":"SEC_C41","chunk_text":"Digital signatures provide authentication.","label":0}
+
+{"idx":646,"topic_id":"CLOUD_T13","topic_text":"Container orchestration","chunk_id":"CL_C36","chunk_text":"Container orchestration platforms manage deployment, scaling and networking of containers.","label":1}
+{"idx":647,"topic_id":"CLOUD_T13","topic_text":"Container orchestration","chunk_id":"CL_C37","chunk_text":"Virtual machines run isolated OS instances.","label":0}
+{"idx":648,"topic_id":"CLOUD_T13","topic_text":"Container orchestration","chunk_id":"CL_C38","chunk_text":"Serverless executes functions.","label":0}
+
+{"idx":649,"topic_id":"DS_T33","topic_text":"String matching algorithms","chunk_id":"DS_C91","chunk_text":"String matching algorithms such as KMP and Rabin-Karp efficiently find patterns in text.","label":1}
+{"idx":650,"topic_id":"DS_T33","topic_text":"String matching algorithms","chunk_id":"DS_C92","chunk_text":"Sorting arranges elements.","label":0}
+
+{"idx":651,"topic_id":"DS_T34","topic_text":"Suffix tree applications","chunk_id":"DS_C93","chunk_text":"Suffix trees enable efficient pattern matching, longest common substring and text indexing operations.","label":1}
+{"idx":652,"topic_id":"DS_T34","topic_text":"Suffix tree applications","chunk_id":"DS_C94","chunk_text":"Trie data structures store strings.","label":0}
+{"idx":653,"topic_id":"DS_T34","topic_text":"Suffix tree applications","chunk_id":"DS_C95","chunk_text":"Hash tables map keys to values.","label":0}
+
+{"idx":654,"topic_id":"OS_T26","topic_text":"Scheduling criteria","chunk_id":"OS_C76","chunk_text":"Scheduling criteria include CPU utilization, throughput, turnaround time, waiting time and response time.","label":1}
+{"idx":655,"topic_id":"OS_T26","topic_text":"Scheduling criteria","chunk_id":"OS_C77","chunk_text":"Scheduling algorithms determine execution order.","label":0}
+{"idx":656,"topic_id":"OS_T26","topic_text":"Scheduling criteria","chunk_id":"OS_C78","chunk_text":"Context switching overhead impacts performance.","label":0}
+
+{"idx":657,"topic_id":"OS_T27","topic_text":"Memory compaction","chunk_id":"OS_C79","chunk_text":"Memory compaction reduces external fragmentation by relocating processes in memory.","label":1}
+{"idx":658,"topic_id":"OS_T27","topic_text":"Memory compaction","chunk_id":"OS_C80","chunk_text":"Paging avoids external fragmentation.","label":0}
+{"idx":659,"topic_id":"OS_T27","topic_text":"Memory compaction","chunk_id":"OS_C81","chunk_text":"Segmentation supports logical memory.","label":0}
+
+{"idx":660,"topic_id":"DBMS_T26","topic_text":"Index maintenance overhead","chunk_id":"DB_C76","chunk_text":"Index maintenance overhead arises due to updates, inserts and deletes affecting index structures.","label":1}
+{"idx":661,"topic_id":"DBMS_T26","topic_text":"Index maintenance overhead","chunk_id":"DB_C77","chunk_text":"Indexes speed up query performance.","label":0}
+{"idx":662,"topic_id":"DBMS_T26","topic_text":"Index maintenance overhead","chunk_id":"DB_C78","chunk_text":"Query optimization selects plans.","label":0}
+
+{"idx":663,"topic_id":"DBMS_T27","topic_text":"CAP theorem","chunk_id":"DB_C79","chunk_text":"CAP theorem states that a distributed system cannot simultaneously guarantee consistency, availability and partition tolerance.","label":1}
+{"idx":664,"topic_id":"DBMS_T27","topic_text":"CAP theorem","chunk_id":"DB_C80","chunk_text":"ACID properties ensure transaction reliability.","label":0}
+{"idx":665,"topic_id":"DBMS_T27","topic_text":"CAP theorem","chunk_id":"DB_C81","chunk_text":"Normalization structures relations.","label":0}
+
+{"idx":666,"topic_id":"CN_T26","topic_text":"IPv6 features","chunk_id":"CN_C76","chunk_text":"IPv6 features include larger address space, simplified header and improved security support.","label":1}
+{"idx":667,"topic_id":"CN_T26","topic_text":"IPv6 features","chunk_id":"CN_C77","chunk_text":"IPv4 uses 32-bit addresses.","label":0}
+{"idx":668,"topic_id":"CN_T26","topic_text":"IPv6 features","chunk_id":"CN_C78","chunk_text":"NAT conserves addresses.","label":0}
+
+{"idx":669,"topic_id":"CN_T27","topic_text":"Network virtualization","chunk_id":"CN_C79","chunk_text":"Network virtualization abstracts physical network resources to create logical networks.","label":1}
+{"idx":670,"topic_id":"CN_T27","topic_text":"Network virtualization","chunk_id":"CN_C80","chunk_text":"SDN separates control and data planes.","label":0}
+{"idx":671,"topic_id":"CN_T27","topic_text":"Network virtualization","chunk_id":"CN_C81","chunk_text":"Overlay networks encapsulate traffic.","label":0}
+
+{"idx":672,"topic_id":"SE_T25","topic_text":"Software risk categories","chunk_id":"SE_C73","chunk_text":"Software risk categories include project, technical and business risks affecting development.","label":1}
+{"idx":673,"topic_id":"SE_T25","topic_text":"Software risk categories","chunk_id":"SE_C74","chunk_text":"Risk management mitigates threats.","label":0}
+{"idx":674,"topic_id":"SE_T25","topic_text":"Software risk categories","chunk_id":"SE_C75","chunk_text":"Estimation predicts effort.","label":0}
+
+{"idx":675,"topic_id":"SE_T26","topic_text":"Cost estimation models","chunk_id":"SE_C76","chunk_text":"Cost estimation models such as COCOMO predict software development effort based on project attributes.","label":1}
+{"idx":676,"topic_id":"SE_T26","topic_text":"Cost estimation models","chunk_id":"SE_C77","chunk_text":"Scheduling plans timelines.","label":0}
+{"idx":677,"topic_id":"SE_T26","topic_text":"Cost estimation models","chunk_id":"SE_C78","chunk_text":"Metrics measure quality.","label":0}
+
+{"idx":678,"topic_id":"CO_T18","topic_text":"Memory consistency models","chunk_id":"CO_C50","chunk_text":"Memory consistency models define the order in which memory operations appear to execute across processors.","label":1}
+{"idx":679,"topic_id":"CO_T18","topic_text":"Memory consistency models","chunk_id":"CO_C51","chunk_text":"Cache coherence maintains consistency.","label":0}
+{"idx":680,"topic_id":"CO_T18","topic_text":"Memory consistency models","chunk_id":"CO_C52","chunk_text":"Synchronization enforces ordering.","label":0}
+
+{"idx":681,"topic_id":"AI_T17","topic_text":"Knowledge representation schemes","chunk_id":"AI_C48","chunk_text":"Knowledge representation schemes such as semantic networks and frames encode information for reasoning.","label":1}
+{"idx":682,"topic_id":"AI_T17","topic_text":"Knowledge representation schemes","chunk_id":"AI_C49","chunk_text":"Inference engines derive conclusions.","label":0}
+{"idx":683,"topic_id":"AI_T17","topic_text":"Knowledge representation schemes","chunk_id":"AI_C50","chunk_text":"Search explores state spaces.","label":0}
+
+{"idx":684,"topic_id":"ML_T16","topic_text":"Decision tree learning","chunk_id":"ML_C45","chunk_text":"Decision tree learning builds tree structures by selecting attributes that maximize information gain.","label":1}
+{"idx":685,"topic_id":"ML_T16","topic_text":"Decision tree learning","chunk_id":"ML_C46","chunk_text":"Random forests combine trees.","label":0}
+{"idx":686,"topic_id":"ML_T16","topic_text":"Decision tree learning","chunk_id":"ML_C47","chunk_text":"Naive Bayes assumes independence.","label":0}
+
+{"idx":687,"topic_id":"WT_T14","topic_text":"Progressive web applications","chunk_id":"WT_C39","chunk_text":"Progressive web applications combine web and mobile features such as offline access and push notifications.","label":1}
+{"idx":688,"topic_id":"WT_T14","topic_text":"Progressive web applications","chunk_id":"WT_C40","chunk_text":"Single page applications update content dynamically.","label":0}
+{"idx":689,"topic_id":"WT_T14","topic_text":"Progressive web applications","chunk_id":"WT_C41","chunk_text":"Responsive design adapts layouts.","label":0}
+
+{"idx":690,"topic_id":"SEC_T15","topic_text":"Security audit and compliance","chunk_id":"SEC_C42","chunk_text":"Security audits and compliance ensure systems meet regulatory and security standards.","label":1}
+{"idx":691,"topic_id":"SEC_T15","topic_text":"Security audit and compliance","chunk_id":"SEC_C43","chunk_text":"Vulnerability assessment identifies weaknesses.","label":0}
+{"idx":692,"topic_id":"SEC_T15","topic_text":"Security audit and compliance","chunk_id":"SEC_C44","chunk_text":"Risk assessment evaluates threats.","label":0}
+
+{"idx":693,"topic_id":"CLOUD_T14","topic_text":"Hybrid cloud architecture","chunk_id":"CL_C39","chunk_text":"Hybrid cloud architecture integrates on-premise infrastructure with public cloud services.","label":1}
+{"idx":694,"topic_id":"CLOUD_T14","topic_text":"Hybrid cloud architecture","chunk_id":"CL_C40","chunk_text":"Private clouds offer dedicated resources.","label":0}
+{"idx":695,"topic_id":"CLOUD_T14","topic_text":"Hybrid cloud architecture","chunk_id":"CL_C41","chunk_text":"Multi-cloud uses multiple providers.","label":0}
+
+{"idx":696,"topic_id":"DS_T35","topic_text":"Computational geometry basics","chunk_id":"DS_C96","chunk_text":"Computational geometry studies algorithms for geometric problems such as convex hulls and line intersections.","label":1}
+{"idx":697,"topic_id":"DS_T35","topic_text":"Computational geometry basics","chunk_id":"DS_C97","chunk_text":"Graph algorithms handle networks.","label":0}
+{"idx":698,"topic_id":"DS_T35","topic_text":"Computational geometry basics","chunk_id":"DS_C98","chunk_text":"Sorting organizes data.","label":0}
+
+{"idx":699,"topic_id":"DS_T36","topic_text":"Parallel algorithms concepts","chunk_id":"DS_C99","chunk_text":"Parallel algorithms divide tasks across multiple processors to reduce execution time.","label":1}
+{"idx":700,"topic_id":"DS_T36","topic_text":"Parallel algorithms concepts","chunk_id":"DS_C100","chunk_text":"Sequential algorithms execute on one processor.","label":0}

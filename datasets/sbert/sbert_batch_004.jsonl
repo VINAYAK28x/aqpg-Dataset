@@ -1,0 +1,133 @@
+{"idx":301,"topic_id":"OS_T12","topic_text":"Memory allocation strategies","chunk_id":"OS_C34","chunk_text":"Memory allocation strategies such as first fit, best fit and worst fit allocate memory blocks to processes based on availability.","label":1}
+{"idx":302,"topic_id":"OS_T12","topic_text":"Memory allocation strategies","chunk_id":"OS_C35","chunk_text":"Paging divides memory into fixed-size pages.","label":0}
+{"idx":303,"topic_id":"OS_T12","topic_text":"Memory allocation strategies","chunk_id":"OS_C36","chunk_text":"Segmentation supports variable-sized memory segments.","label":0}
+
+{"idx":304,"topic_id":"OS_T13","topic_text":"Demand paging and page faults","chunk_id":"OS_C37","chunk_text":"Demand paging loads pages into memory only when required, leading to page faults when pages are not present.","label":1}
+{"idx":305,"topic_id":"OS_T13","topic_text":"Demand paging and page faults","chunk_id":"OS_C38","chunk_text":"Page replacement selects a victim page to evict.","label":0}
+{"idx":306,"topic_id":"OS_T13","topic_text":"Demand paging and page faults","chunk_id":"OS_C39","chunk_text":"Thrashing reduces system performance due to excessive paging.","label":0}
+
+{"idx":307,"topic_id":"DBMS_T12","topic_text":"Relational algebra operations","chunk_id":"DB_C34","chunk_text":"Relational algebra operations such as selection, projection, union and join form the basis of relational query processing.","label":1}
+{"idx":308,"topic_id":"DBMS_T12","topic_text":"Relational algebra operations","chunk_id":"DB_C35","chunk_text":"SQL provides a declarative query language.","label":0}
+{"idx":309,"topic_id":"DBMS_T12","topic_text":"Relational algebra operations","chunk_id":"DB_C36","chunk_text":"Relational calculus is based on predicate logic.","label":0}
+
+{"idx":310,"topic_id":"DBMS_T13","topic_text":"Indexing techniques","chunk_id":"DB_C37","chunk_text":"Indexing techniques such as B+ trees and hash indexes improve database query performance.","label":1}
+{"idx":311,"topic_id":"DBMS_T13","topic_text":"Indexing techniques","chunk_id":"DB_C38","chunk_text":"Normalization reduces redundancy.","label":0}
+{"idx":312,"topic_id":"DBMS_T13","topic_text":"Indexing techniques","chunk_id":"DB_C39","chunk_text":"Views provide logical abstraction.","label":0}
+
+{"idx":313,"topic_id":"CN_T12","topic_text":"Data link layer services","chunk_id":"CN_C34","chunk_text":"The data link layer provides framing, error detection and flow control for reliable node-to-node delivery.","label":1}
+{"idx":314,"topic_id":"CN_T12","topic_text":"Data link layer services","chunk_id":"CN_C35","chunk_text":"The network layer handles routing of packets.","label":0}
+{"idx":315,"topic_id":"CN_T12","topic_text":"Data link layer services","chunk_id":"CN_C36","chunk_text":"The transport layer ensures end-to-end delivery.","label":0}
+
+{"idx":316,"topic_id":"CN_T13","topic_text":"Medium access control protocols","chunk_id":"CN_C37","chunk_text":"Medium access control protocols such as CSMA/CD and CSMA/CA regulate access to shared communication channels.","label":1}
+{"idx":317,"topic_id":"CN_T13","topic_text":"Medium access control protocols","chunk_id":"CN_C38","chunk_text":"Ethernet is a LAN technology.","label":0}
+{"idx":318,"topic_id":"CN_T13","topic_text":"Medium access control protocols","chunk_id":"CN_C39","chunk_text":"ARP maps IP addresses to MAC addresses.","label":0}
+
+{"idx":319,"topic_id":"DS_T14","topic_text":"Heap data structure and operations","chunk_id":"DS_C39","chunk_text":"A heap is a complete binary tree that satisfies the heap property and supports efficient insertion and deletion.","label":1}
+{"idx":320,"topic_id":"DS_T14","topic_text":"Heap data structure and operations","chunk_id":"DS_C40","chunk_text":"Binary search trees maintain ordered data.","label":0}
+{"idx":321,"topic_id":"DS_T14","topic_text":"Heap data structure and operations","chunk_id":"DS_C41","chunk_text":"Graphs store vertices and edges.","label":0}
+
+{"idx":322,"topic_id":"DS_T15","topic_text":"Sorting algorithms comparison","chunk_id":"DS_C42","chunk_text":"Sorting algorithms such as quicksort, mergesort and heapsort differ in time complexity and stability.","label":1}
+{"idx":323,"topic_id":"DS_T15","topic_text":"Sorting algorithms comparison","chunk_id":"DS_C43","chunk_text":"Searching algorithms locate elements.","label":0}
+{"idx":324,"topic_id":"DS_T15","topic_text":"Sorting algorithms comparison","chunk_id":"DS_C44","chunk_text":"Hashing provides constant-time lookup.","label":0}
+
+{"idx":325,"topic_id":"SE_T11","topic_text":"Software estimation techniques","chunk_id":"SE_C31","chunk_text":"Software estimation techniques such as COCOMO estimate development effort and cost.","label":1}
+{"idx":326,"topic_id":"SE_T11","topic_text":"Software estimation techniques","chunk_id":"SE_C32","chunk_text":"Project scheduling allocates tasks.","label":0}
+{"idx":327,"topic_id":"SE_T11","topic_text":"Software estimation techniques","chunk_id":"SE_C33","chunk_text":"Risk management mitigates uncertainties.","label":0}
+
+{"idx":328,"topic_id":"SE_T12","topic_text":"Configuration management","chunk_id":"SE_C34","chunk_text":"Configuration management controls and tracks changes to software artifacts throughout the lifecycle.","label":1}
+{"idx":329,"topic_id":"SE_T12","topic_text":"Configuration management","chunk_id":"SE_C35","chunk_text":"Testing validates functionality.","label":0}
+{"idx":330,"topic_id":"SE_T12","topic_text":"Configuration management","chunk_id":"SE_C36","chunk_text":"Maintenance modifies delivered software.","label":0}
+
+{"idx":331,"topic_id":"CO_T10","topic_text":"Instruction formats","chunk_id":"CO_C27","chunk_text":"Instruction formats define the layout of operation codes and operands in machine instructions.","label":1}
+{"idx":332,"topic_id":"CO_T10","topic_text":"Instruction formats","chunk_id":"CO_C28","chunk_text":"Addressing modes specify operand access.","label":0}
+{"idx":333,"topic_id":"CO_T10","topic_text":"Instruction formats","chunk_id":"CO_C29","chunk_text":"Control unit coordinates CPU operations.","label":0}
+
+{"idx":334,"topic_id":"AI_T10","topic_text":"Search problem formulation","chunk_id":"AI_C27","chunk_text":"Search problem formulation defines initial state, actions, goal test and path cost for solving problems.","label":1}
+{"idx":335,"topic_id":"AI_T10","topic_text":"Search problem formulation","chunk_id":"AI_C28","chunk_text":"Heuristic functions guide informed search.","label":0}
+{"idx":336,"topic_id":"AI_T10","topic_text":"Search problem formulation","chunk_id":"AI_C29","chunk_text":"Agents perceive environments.","label":0}
+
+{"idx":337,"topic_id":"ML_T9","topic_text":"Training and test data split","chunk_id":"ML_C24","chunk_text":"Training and test data splits evaluate model generalization by separating learning and evaluation datasets.","label":1}
+{"idx":338,"topic_id":"ML_T9","topic_text":"Training and test data split","chunk_id":"ML_C25","chunk_text":"Cross-validation improves robustness.","label":0}
+{"idx":339,"topic_id":"ML_T9","topic_text":"Training and test data split","chunk_id":"ML_C26","chunk_text":"Feature scaling normalizes data.","label":0}
+
+{"idx":340,"topic_id":"WT_T7","topic_text":"Frontend vs backend development","chunk_id":"WT_C18","chunk_text":"Frontend development focuses on user interfaces while backend development handles server-side logic and databases.","label":1}
+{"idx":341,"topic_id":"WT_T7","topic_text":"Frontend vs backend development","chunk_id":"WT_C19","chunk_text":"REST APIs enable communication.","label":0}
+{"idx":342,"topic_id":"WT_T7","topic_text":"Frontend vs backend development","chunk_id":"WT_C20","chunk_text":"Authentication verifies users.","label":0}
+
+{"idx":343,"topic_id":"SEC_T8","topic_text":"Secure communication protocols","chunk_id":"SEC_C21","chunk_text":"Secure communication protocols such as TLS ensure confidentiality and integrity of data in transit.","label":1}
+{"idx":344,"topic_id":"SEC_T8","topic_text":"Secure communication protocols","chunk_id":"SEC_C22","chunk_text":"Firewalls filter network traffic.","label":0}
+{"idx":345,"topic_id":"SEC_T8","topic_text":"Secure communication protocols","chunk_id":"SEC_C23","chunk_text":"Access control restricts permissions.","label":0}
+
+{"idx":346,"topic_id":"CLOUD_T7","topic_text":"Auto-scaling mechanisms","chunk_id":"CL_C18","chunk_text":"Auto-scaling mechanisms automatically adjust cloud resources based on workload demand.","label":1}
+{"idx":347,"topic_id":"CLOUD_T7","topic_text":"Auto-scaling mechanisms","chunk_id":"CL_C19","chunk_text":"Load balancing distributes requests.","label":0}
+{"idx":348,"topic_id":"CLOUD_T7","topic_text":"Auto-scaling mechanisms","chunk_id":"CL_C20","chunk_text":"Virtual machines abstract hardware.","label":0}
+
+{"idx":349,"topic_id":"DS_T16","topic_text":"Backtracking technique","chunk_id":"DS_C45","chunk_text":"Backtracking explores solution spaces by recursively building candidates and abandoning invalid paths.","label":1}
+{"idx":350,"topic_id":"DS_T16","topic_text":"Backtracking technique","chunk_id":"DS_C46","chunk_text":"Dynamic programming stores subproblem results.","label":0}
+
+{"idx":351,"topic_id":"OS_T14","topic_text":"Page replacement algorithms comparison","chunk_id":"OS_C40","chunk_text":"Page replacement algorithms such as FIFO, LRU and Optimal differ in how they select victim pages during page faults.","label":1}
+{"idx":352,"topic_id":"OS_T14","topic_text":"Page replacement algorithms comparison","chunk_id":"OS_C41","chunk_text":"Demand paging loads pages on request.","label":0}
+{"idx":353,"topic_id":"OS_T14","topic_text":"Page replacement algorithms comparison","chunk_id":"OS_C42","chunk_text":"Thrashing degrades system performance.","label":0}
+
+{"idx":354,"topic_id":"OS_T15","topic_text":"File system allocation methods","chunk_id":"OS_C43","chunk_text":"File system allocation methods include contiguous, linked and indexed allocation for storing files on disk.","label":1}
+{"idx":355,"topic_id":"OS_T15","topic_text":"File system allocation methods","chunk_id":"OS_C44","chunk_text":"Directory structures organize files.","label":0}
+{"idx":356,"topic_id":"OS_T15","topic_text":"File system allocation methods","chunk_id":"OS_C45","chunk_text":"Disk scheduling optimizes head movement.","label":0}
+
+{"idx":357,"topic_id":"DBMS_T14","topic_text":"Relational calculus concepts","chunk_id":"DB_C40","chunk_text":"Relational calculus is a non-procedural query language based on predicate logic, specifying what data to retrieve.","label":1}
+{"idx":358,"topic_id":"DBMS_T14","topic_text":"Relational calculus concepts","chunk_id":"DB_C41","chunk_text":"Relational algebra specifies how to retrieve data.","label":0}
+{"idx":359,"topic_id":"DBMS_T14","topic_text":"Relational calculus concepts","chunk_id":"DB_C42","chunk_text":"SQL is a practical query language.","label":0}
+
+{"idx":360,"topic_id":"DBMS_T15","topic_text":"Data warehousing and OLAP","chunk_id":"DB_C43","chunk_text":"Data warehousing supports analytical processing using OLAP operations such as roll-up and drill-down.","label":1}
+{"idx":361,"topic_id":"DBMS_T15","topic_text":"Data warehousing and OLAP","chunk_id":"DB_C44","chunk_text":"Transaction processing supports day-to-day operations.","label":0}
+{"idx":362,"topic_id":"DBMS_T15","topic_text":"Data warehousing and OLAP","chunk_id":"DB_C45","chunk_text":"Indexes improve query speed.","label":0}
+
+{"idx":363,"topic_id":"CN_T14","topic_text":"IP addressing and subnetting","chunk_id":"CN_C40","chunk_text":"IP addressing assigns unique identifiers to network interfaces, while subnetting divides networks into smaller subnets.","label":1}
+{"idx":364,"topic_id":"CN_T14","topic_text":"IP addressing and subnetting","chunk_id":"CN_C41","chunk_text":"Routing protocols exchange reachability information.","label":0}
+{"idx":365,"topic_id":"CN_T14","topic_text":"IP addressing and subnetting","chunk_id":"CN_C42","chunk_text":"NAT translates private addresses.","label":0}
+
+{"idx":366,"topic_id":"CN_T15","topic_text":"Transport layer multiplexing","chunk_id":"CN_C43","chunk_text":"Transport layer multiplexing allows multiple application processes to share a single network connection using port numbers.","label":1}
+{"idx":367,"topic_id":"CN_T15","topic_text":"Transport layer multiplexing","chunk_id":"CN_C44","chunk_text":"Flow control regulates sender rate.","label":0}
+{"idx":368,"topic_id":"CN_T15","topic_text":"Transport layer multiplexing","chunk_id":"CN_C45","chunk_text":"Congestion control prevents overload.","label":0}
+
+{"idx":369,"topic_id":"DS_T17","topic_text":"Hash table performance analysis","chunk_id":"DS_C47","chunk_text":"Hash table performance depends on load factor and collision resolution techniques such as chaining and probing.","label":1}
+{"idx":370,"topic_id":"DS_T17","topic_text":"Hash table performance analysis","chunk_id":"DS_C48","chunk_text":"Balanced trees ensure logarithmic search time.","label":0}
+{"idx":371,"topic_id":"DS_T17","topic_text":"Hash table performance analysis","chunk_id":"DS_C49","chunk_text":"Sorting algorithms arrange elements.","label":0}
+
+{"idx":372,"topic_id":"DS_T18","topic_text":"Graph representation methods","chunk_id":"DS_C50","chunk_text":"Graphs can be represented using adjacency matrices or adjacency lists, each with different space requirements.","label":1}
+{"idx":373,"topic_id":"DS_T18","topic_text":"Graph representation methods","chunk_id":"DS_C51","chunk_text":"Tree traversals visit nodes.","label":0}
+{"idx":374,"topic_id":"DS_T18","topic_text":"Graph representation methods","chunk_id":"DS_C52","chunk_text":"Hashing maps keys to indices.","label":0}
+
+{"idx":375,"topic_id":"SE_T13","topic_text":"Software reuse and components","chunk_id":"SE_C37","chunk_text":"Software reuse leverages existing components and libraries to reduce development time and cost.","label":1}
+{"idx":376,"topic_id":"SE_T13","topic_text":"Software reuse and components","chunk_id":"SE_C38","chunk_text":"Requirement analysis gathers needs.","label":0}
+{"idx":377,"topic_id":"SE_T13","topic_text":"Software reuse and components","chunk_id":"SE_C39","chunk_text":"Testing verifies behavior.","label":0}
+
+{"idx":378,"topic_id":"SE_T14","topic_text":"User interface design principles","chunk_id":"SE_C40","chunk_text":"User interface design principles focus on usability, consistency and user-centered design.","label":1}
+{"idx":379,"topic_id":"SE_T14","topic_text":"User interface design principles","chunk_id":"SE_C41","chunk_text":"Backend development handles logic.","label":0}
+{"idx":380,"topic_id":"SE_T14","topic_text":"User interface design principles","chunk_id":"SE_C42","chunk_text":"Database design structures data.","label":0}
+
+{"idx":381,"topic_id":"CO_T11","topic_text":"Microprogrammed control unit","chunk_id":"CO_C30","chunk_text":"A microprogrammed control unit generates control signals using microinstructions stored in control memory.","label":1}
+{"idx":382,"topic_id":"CO_T11","topic_text":"Microprogrammed control unit","chunk_id":"CO_C31","chunk_text":"Hardwired control uses fixed logic.","label":0}
+{"idx":383,"topic_id":"CO_T11","topic_text":"Microprogrammed control unit","chunk_id":"CO_C32","chunk_text":"ALU performs arithmetic operations.","label":0}
+
+{"idx":384,"topic_id":"AI_T11","topic_text":"Constraint satisfaction problems","chunk_id":"AI_C30","chunk_text":"Constraint satisfaction problems require finding variable assignments that satisfy all constraints.","label":1}
+{"idx":385,"topic_id":"AI_T11","topic_text":"Constraint satisfaction problems","chunk_id":"AI_C31","chunk_text":"Search problems explore state spaces.","label":0}
+{"idx":386,"topic_id":"AI_T11","topic_text":"Constraint satisfaction problems","chunk_id":"AI_C32","chunk_text":"Planning generates action sequences.","label":0}
+
+{"idx":387,"topic_id":"ML_T10","topic_text":"Regularization techniques","chunk_id":"ML_C27","chunk_text":"Regularization techniques such as L1 and L2 reduce overfitting by penalizing large weights.","label":1}
+{"idx":388,"topic_id":"ML_T10","topic_text":"Regularization techniques","chunk_id":"ML_C28","chunk_text":"Feature scaling normalizes inputs.","label":0}
+{"idx":389,"topic_id":"ML_T10","topic_text":"Regularization techniques","chunk_id":"ML_C29","chunk_text":"Gradient descent optimizes models.","label":0}
+
+{"idx":390,"topic_id":"WT_T8","topic_text":"Cross-site scripting prevention","chunk_id":"WT_C21","chunk_text":"Cross-site scripting prevention involves input validation, output encoding and content security policies.","label":1}
+{"idx":391,"topic_id":"WT_T8","topic_text":"Cross-site scripting prevention","chunk_id":"WT_C22","chunk_text":"SQL injection targets databases.","label":0}
+{"idx":392,"topic_id":"WT_T8","topic_text":"Cross-site scripting prevention","chunk_id":"WT_C23","chunk_text":"CSRF exploits user sessions.","label":0}
+
+{"idx":393,"topic_id":"SEC_T9","topic_text":"Malware types and detection","chunk_id":"SEC_C24","chunk_text":"Malware types include viruses, worms and trojans, detected using signature and behavior-based methods.","label":1}
+{"idx":394,"topic_id":"SEC_T9","topic_text":"Malware types and detection","chunk_id":"SEC_C25","chunk_text":"Firewalls control access.","label":0}
+{"idx":395,"topic_id":"SEC_T9","topic_text":"Malware types and detection","chunk_id":"SEC_C26","chunk_text":"Encryption protects data.","label":0}
+
+{"idx":396,"topic_id":"CLOUD_T8","topic_text":"Cloud monitoring and logging","chunk_id":"CL_C21","chunk_text":"Cloud monitoring and logging track system performance and application behavior for reliability and troubleshooting.","label":1}
+{"idx":397,"topic_id":"CLOUD_T8","topic_text":"Cloud monitoring and logging","chunk_id":"CL_C22","chunk_text":"Auto-scaling adjusts resources.","label":0}
+{"idx":398,"topic_id":"CLOUD_T8","topic_text":"Cloud monitoring and logging","chunk_id":"CL_C23","chunk_text":"Virtual machines run workloads.","label":0}
+
+{"idx":399,"topic_id":"DS_T19","topic_text":"Algorithm correctness and invariants","chunk_id":"DS_C53","chunk_text":"Algorithm correctness is proven using invariants that hold true before and after each iteration.","label":1}
+{"idx":400,"topic_id":"DS_T19","topic_text":"Algorithm correctness and invariants","chunk_id":"DS_C54","chunk_text":"Time complexity measures efficiency.","label":0}
